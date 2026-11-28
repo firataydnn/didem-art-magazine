@@ -2,6 +2,19 @@
   "schema": 1,
   "items": [
     {
+      "id": "c4c6ee54a8cb3f106c55",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Jeff Koons’ ‘Rabbit’ Returns to the Macy’s Thanksgiving Day Parade",
+      "url": "https://www.artnews.com/art-news/news/jeff-koons-rabbit-returns-macys-thanksgiving-day-parade-1234808153/",
+      "published": "2026-11-28T20:21:14+00:00",
+      "summary": "A 53.5-foot-tall inflatable version of Jeff Koons’s Rabbit (1986) made its return to the Macy’s Thanksgiving Day Parade, which was pushed back two days after a storm brought heavy rain and high winds to New York.",
+      "discovered": "2026-11-28T22:50:40.013601+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "e4ecaca3c24f41d00e15",
       "source": "ARTnews",
       "category": "sanat-basini",
