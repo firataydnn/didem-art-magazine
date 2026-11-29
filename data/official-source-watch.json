@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T21:46:29.818887+00:00",
+  "generated_at": "2026-11-29T03:05:35.088683+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -355,60 +355,9 @@
       "url": "https://www.tate.org.uk/press/press-releases",
       "region": "UK",
       "access": "public",
-      "status": "reachable",
-      "candidates": [
-        {
-          "title": "Exhibitions And Displays",
-          "url": "https://www.tate.org.uk/whats-on?date_range=from_now&event_type=display&event_type=exhibition&source=nav",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Exhibitions Frida: The Making of an Icon Tate Modern Until 3 Jan 2027 FREE FOR MEMBERS",
-          "url": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Exhibitions Julio Le Parc: Light. Colour. Action. Tate Modern Until 3 May 2027 FREE FOR MEMBERS",
-          "url": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Tate Liverpool to reopen in autumn 2027 with landmark Surrealism exhibition",
-          "url": "https://www.tate.org.uk/press/press-releases/tate-liverpool-to-reopen-in-autumn-2027-with-landmark-surrealism-exhibition",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Sonia Boyce: 26 March - 22 August 2027",
-          "url": "https://www.tate.org.uk/press/press-releases/sonia-boyce",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "The Art of Gifting from Tate Shops",
-          "url": "https://www.tate.org.uk/press/press-releases/the-art-of-gifting-from-tate-shops",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Tate Publishing Releases Not Over Yet: A new zine captures the photographs, flyers and collective energy of Britain’s rave and club culture in the 1990s",
-          "url": "https://www.tate.org.uk/press/press-releases/tate-publishing-releases-not-over-yet",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "New Tate Publication Captures the Creative Energy of the 1990 s",
-          "url": "https://www.tate.org.uk/press/press-releases/new-tate-publication-captures-the-creative-energy-of-the-1990s",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Anawana Haloba selected to create Tate Modern’s Infinities Commission in 2027",
-          "url": "https://www.tate.org.uk/press/press-releases/anawana-haloba-selected-to-create-tate-moderns-infinities-commission-in-2027",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Tate Liverpool launches fundraising campaign to keep world-class art accessible for the next generation",
-          "url": "https://www.tate.org.uk/press/press-releases/tate-liverpool-launches-fundraising-campaign-to-keep-world-class-art-accessible-for-the-next-generation",
-          "status": "institutional_page_link_unverified_date"
-        }
-      ],
-      "page_title": "Press releases | Tate"
+      "status": "failed",
+      "candidates": [],
+      "error": "TimeoutError: The read operation timed out"
     }
   ]
 }
