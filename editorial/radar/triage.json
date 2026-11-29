@@ -52,18 +52,6 @@
       "publication_approved": false
     },
     {
-      "id": "c4c6ee54a8cb3f106c55",
-      "title": "Jeff Koons’ ‘Rabbit’ Returns to the Macy’s Thanksgiving Day Parade",
-      "url": "https://www.artnews.com/art-news/news/jeff-koons-rabbit-returns-macys-thanksgiving-day-parade-1234808153/",
-      "source": "ARTnews",
-      "published": "2026-11-28T20:21:14+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "47cfdc84248b8bffc072",
       "title": "Laura Hoptman Wins CCS Bard’s 2027 Audrey Irmas Award for Curatorial Excellence",
       "url": "https://www.artnews.com/art-news/news/laura-hoptman-winner-2027-audrey-irmas-award-ccs-bard-1234806705/",
@@ -268,18 +256,6 @@
       "publication_approved": false
     },
     {
-      "id": "be107fcb8c38f816f018",
-      "title": "At the Broad, Six Decades of Art Question the Myth of Progress",
-      "url": "https://www.artnews.com/art-news/news/has-the-myth-been-shattered-exhibition-the-broad-la-1234807846/",
-      "source": "ARTnews",
-      "published": "2026-11-26T15:30:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "bbc6001ead2c120f6150",
       "title": "Batima Zaurbekova’s Textiles Meld Traditional Kazakh Techniques with Modernist Influences, Defying Easy Categorization",
       "url": "https://www.artnews.com/art-news/artists/batima-zaurbekova-retrospective-almaty-kazakhstan-1234807853/",
@@ -328,6 +304,18 @@
       "publication_approved": false
     },
     {
+      "id": "c4c6ee54a8cb3f106c55",
+      "title": "Jeff Koons’ ‘Rabbit’ Returns to the Macy’s Thanksgiving Day Parade",
+      "url": "https://www.artnews.com/art-news/news/jeff-koons-rabbit-returns-macys-thanksgiving-day-parade-1234808153/",
+      "source": "ARTnews",
+      "published": "2026-11-28T20:21:14+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "bf52e25db716ddf5b681",
       "title": "Kate Jenkins Whips Up Delicious ‘Knitalian’ Dishes in an Immersive Exhibition",
       "url": "https://www.thisiscolossal.com/2026/11/kate-jenkins-knitalian-knitted-foods-sculpture-installation/",
@@ -345,30 +333,6 @@
       "url": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139/",
       "source": "ARTnews",
       "published": "2026-11-27T23:42:27+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "17b97400ccb91da54bba",
-      "title": "Kevin Love’s Miami Home Features Work by Antony Gormley, Rashid Johnson, Ed Ruscha and Richard Prince",
-      "url": "https://www.artnews.com/art-news/news/kevin-love-miami-home-artworks-rashid-johnson-ed-ruscha-1234808032/",
-      "source": "ARTnews",
-      "published": "2026-11-26T14:47:22+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "d8661c5534231fd996ff",
-      "title": "Lisa Marei Schmidt Appointed Director of Kunstmuseum Bern and Zentrum Paul Klee",
-      "url": "https://www.artnews.com/art-news/news/lisa-schmidt-director-kunstmuseum-bern-zentrum-paul-klee-1234808049/",
-      "source": "ARTnews",
-      "published": "2026-11-26T15:46:45+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -405,18 +369,6 @@
       "url": "https://www.artnews.com/art-news/news/rachel-whiteread-designed-2027-brit-awards-trophy-1234808097/",
       "source": "ARTnews",
       "published": "2026-11-27T15:33:46+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "f34c50cc24f4e2753919",
-      "title": "Rare Marie Antoinette ‘Breast Bowl’ Hammers for $2.47 M. in Paris, Surpassing Top Estimate",
-      "url": "https://www.artnews.com/art-news/market/marie-antoinette-breast-bowl-hammers-past-estimate-rare-1234808074/",
-      "source": "ARTnews",
-      "published": "2026-11-26T18:28:25+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1084,6 +1036,18 @@
       "publication_approved": false
     },
     {
+      "id": "be107fcb8c38f816f018",
+      "title": "At the Broad, Six Decades of Art Question the Myth of Progress",
+      "url": "https://www.artnews.com/art-news/news/has-the-myth-been-shattered-exhibition-the-broad-la-1234807846/",
+      "source": "ARTnews",
+      "published": "2026-11-26T15:30:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "402e25e12e8205cadbe9",
       "title": "Au Revoir, Art Basel Paris",
       "url": "https://hyperallergic.com/au-revoir-art-basel-paris/",
@@ -1612,6 +1576,18 @@
       "publication_approved": false
     },
     {
+      "id": "17b97400ccb91da54bba",
+      "title": "Kevin Love’s Miami Home Features Work by Antony Gormley, Rashid Johnson, Ed Ruscha and Richard Prince",
+      "url": "https://www.artnews.com/art-news/news/kevin-love-miami-home-artworks-rashid-johnson-ed-ruscha-1234808032/",
+      "source": "ARTnews",
+      "published": "2026-11-26T14:47:22+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "fa5a08ed9f235cd45e2c",
       "title": "Leah Ke Yi Zheng Joins Antenna Space, Pérez Art Museum Miami to Honor Nicolas Berggruen, and More: Industry Moves for October 28, 2026",
       "url": "https://www.artnews.com/art-news/market/leah-ke-yi-zheng-nicolas-berggruen-industry-moves-1234804150/",
@@ -1653,6 +1629,18 @@
       "url": "https://www.artnews.com/art-news/news/star-wars-lightsaber-sale-heritage-auctions-1234805883/",
       "source": "ARTnews",
       "published": "2026-11-13T18:34:54+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "d8661c5534231fd996ff",
+      "title": "Lisa Marei Schmidt Appointed Director of Kunstmuseum Bern and Zentrum Paul Klee",
+      "url": "https://www.artnews.com/art-news/news/lisa-schmidt-director-kunstmuseum-bern-zentrum-paul-klee-1234808049/",
+      "source": "ARTnews",
+      "published": "2026-11-26T15:46:45+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1893,6 +1881,18 @@
       "url": "https://www.artnews.com/art-news/news/national-museum-of-colombia-protests-1234802997/",
       "source": "ARTnews",
       "published": "2026-10-19T19:19:36+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "f34c50cc24f4e2753919",
+      "title": "Rare Marie Antoinette ‘Breast Bowl’ Hammers for $2.47 M. in Paris, Surpassing Top Estimate",
+      "url": "https://www.artnews.com/art-news/market/marie-antoinette-breast-bowl-hammers-past-estimate-rare-1234808074/",
+      "source": "ARTnews",
+      "published": "2026-11-26T18:28:25+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -9129,7 +9129,7 @@
       "url": "https://www.artnews.com/artnews/news/marie-antoinette-breast-bowl-hammers-past-estimate-rare-1234808074/",
       "source": "ARTnews",
       "published": "2026-11-26T18:28:25+00:00",
-      "priority_score": 5,
+      "priority_score": 3,
       "possible_duplicate_of": "f34c50cc24f4e2753919",
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
