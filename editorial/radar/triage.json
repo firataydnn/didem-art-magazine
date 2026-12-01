@@ -1,20 +1,8 @@
 {
   "schema": 1,
-  "count": 771,
+  "count": 780,
   "possible_duplicates": 1,
   "items": [
-    {
-      "id": "149f36bd131ec5a5c7c6",
-      "title": "Hoor Al Qasimi Named Curator of 2028 Venice Biennale, Report Details Limited Damage to Bayeux Tapestry Following Transport to the British Museum, and More: Morning Links for November 27, 2026",
-      "url": "https://www.artnews.com/art-news/news/breakfast-with-artnews-morning-links-for-november-27-2026-1234808138/",
-      "source": "ARTnews",
-      "published": "2026-11-27T18:46:52+00:00",
-      "priority_score": 10,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
     {
       "id": "eec12e411d4998248e68",
       "title": "38 Museum Exhibitions and Biennials to See This Winter",
@@ -40,11 +28,83 @@
       "publication_approved": false
     },
     {
+      "id": "df2f97f6aa4c88db9375",
+      "title": "At Union’s Urging, Victoria and Albert Museum Commits to Pursue London Living Wage Accreditation in 2027",
+      "url": "https://www.artnews.com/art-news/news/victoria-and-albert-museum-union-london-living-wage-accreditation-1234808334/",
+      "source": "ARTnews",
+      "published": "2026-11-30T20:31:44+00:00",
+      "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3bb63b273c6c44de6bc2",
+      "title": "Billionaire Philanthropist MacKenzie Scott Gives $20 M. to Phoenix’s Heard Museum",
+      "url": "https://www.artnews.com/art-news/news/mackenzie-scott-heard-museum-gift-1234808304/",
+      "source": "ARTnews",
+      "published": "2026-11-30T20:23:57+00:00",
+      "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "a182d72436bcf20c3bc6",
+      "title": "Derrick Adams Will Build a LEGO Unicorn Pool Float During Art Basel Miami Beach",
+      "url": "https://www.artnews.com/art-news/news/derrick-adams-lego-unicorn-pool-float-art-basel-miami-beach-1234808340/",
+      "source": "ARTnews",
+      "published": "2026-11-30T21:06:14+00:00",
+      "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "149f36bd131ec5a5c7c6",
+      "title": "Hoor Al Qasimi Named Curator of 2028 Venice Biennale, Report Details Limited Damage to Bayeux Tapestry Following Transport to the British Museum, and More: Morning Links for November 27, 2026",
+      "url": "https://www.artnews.com/art-news/news/breakfast-with-artnews-morning-links-for-november-27-2026-1234808138/",
+      "source": "ARTnews",
+      "published": "2026-11-27T18:46:52+00:00",
+      "priority_score": 8,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "28f300f42b423bacf522",
       "title": "A Rare, Monumental Fra Bartolommeo Coming to Christie’s May Be Among the Renaissance Master’s Priciest Works",
       "url": "https://www.artnews.com/art-news/market/fra-bartolommeo-christies-among-renaissance-master-priciest-1234807872/",
       "source": "ARTnews",
       "published": "2026-11-30T13:30:00+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7501a6ed16cab050ed1e",
+      "title": "After 50 Years in Federal Prison, Leonard Peltier’s Career as an Artist Is Just Beginning",
+      "url": "https://www.artnews.com/art-news/artists/leonard-peltier-activist-artist-netflix-documentary-1234808306/",
+      "source": "ARTnews",
+      "published": "2026-11-30T19:30:00+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "07b0dbbc98f0138ec6c8",
+      "title": "Ancient Egyptian Cemetery Filled With Gold Artifacts and Ornate Coffins Unearthed",
+      "url": "https://www.artnews.com/art-news/news/ancient-egyptian-cemetery-gold-artifacts-coffins-discovered-1234808229/",
+      "source": "ARTnews",
+      "published": "2026-11-30T17:59:23+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -64,6 +124,18 @@
       "publication_approved": false
     },
     {
+      "id": "b1dd44f4adbad5323d42",
+      "title": "Could These Two Authenticated Vermeers in Fact Be Imitations?",
+      "url": "https://www.artnews.com/art-news/news/vermeer-expert-questions-authenticity-two-paintings-1234808295/",
+      "source": "ARTnews",
+      "published": "2026-11-30T19:23:10+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "98ec081a5903b58d9ba2",
       "title": "Drawing Center's Laura Hoptman Wins Curatorial Excellence Award",
       "url": "https://hyperallergic.com/drawing-centers-laura-hoptman-wins-curatorial-excellence-award/",
@@ -76,11 +148,11 @@
       "publication_approved": false
     },
     {
-      "id": "e2a3f6e4e3aea0ca77c2",
-      "title": "French Athletes Arrested for Running on Ancient Chilean Geoglyph, Expert Doubts Two Famous Vermeers Are by the Dutch Old Master, and More: Morning Links for November 30, 2026",
-      "url": "https://www.artnews.com/art-news/news/french-athletes-arrested-running-ancient-chilean-geoglyph-1234808178/",
+      "id": "2544a729bf59dd63d7fa",
+      "title": "Fourteen French Athletes Arrested on Accusations of Trespassing on Ancient Chilean Geoglyph",
+      "url": "https://www.artnews.com/art-news/news/french-athletes-arrested-trespassing-chilean-geoglyph-1234808282/",
       "source": "ARTnews",
-      "published": "2026-11-30T14:29:03+00:00",
+      "published": "2026-11-30T18:01:11+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -88,11 +160,11 @@
       "publication_approved": false
     },
     {
-      "id": "61ce5cce76e968111a0b",
-      "title": "German Museum Transforms Permanent Collection Galleries into Gym to Attract Youth",
-      "url": "https://www.artnews.com/art-news/news/german-museum-transforms-collection-galleries-into-gym-1234808112/",
+      "id": "e2a3f6e4e3aea0ca77c2",
+      "title": "French Athletes Arrested for Running on Ancient Chilean Geoglyph, Expert Doubts Two Famous Vermeers Are by the Dutch Old Master, and More: Morning Links for November 30, 2026",
+      "url": "https://www.artnews.com/art-news/news/french-athletes-arrested-running-ancient-chilean-geoglyph-1234808178/",
       "source": "ARTnews",
-      "published": "2026-11-27T18:23:54+00:00",
+      "published": "2026-11-30T14:29:03+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -153,6 +225,30 @@
       "url": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch/",
       "source": "Colossal",
       "published": "2026-11-30T16:17:23+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "e03271cab6b58d60a562",
+      "title": "Please Be Seeded: Stained Glass Fruits and Veggies Illuminate Mary Tsai’s Wooden Stools",
+      "url": "https://www.thisiscolossal.com/2026/11/mary-tsai-stained-glass-wooden-stools/",
+      "source": "Colossal",
+      "published": "2026-11-30T19:12:55+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "b5977385f7b7c8c52816",
+      "title": "Storm-Blown Kennedy Center Tarp Reveals Trump’s Name Was Removed",
+      "url": "https://www.artnews.com/art-news/news/kennedy-center-tarp-reveals-trump-name-removed-1234808330/",
+      "source": "ARTnews",
+      "published": "2026-11-30T20:26:46+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -340,18 +436,6 @@
       "publication_approved": false
     },
     {
-      "id": "9a45d1d6a77b1d16bc7c",
-      "title": "Faurschou Ends Its Public Exhibition Program as Its New York Space Heads for Demolition",
-      "url": "https://www.artnews.com/art-news/news/faurschou-foundation-ends-shows-sells-new-york-building-1234807321/",
-      "source": "ARTnews",
-      "published": "2026-11-23T20:10:42+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "04dc70ca6ed008889202",
       "title": "Final Report Details Minor, But Visible Damage to the Bayeux Tapestry Following Trip to the British Museum",
       "url": "https://www.artnews.com/art-news/news/report-details-minor-damage-bayeux-tapestry-following-journey-1234808106/",
@@ -369,6 +453,18 @@
       "url": "https://www.artnews.com/art-news/market/frieze-los-angeles-2027-exhibitor-list-1234807432/",
       "source": "ARTnews",
       "published": "2026-11-24T14:00:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "61ce5cce76e968111a0b",
+      "title": "German Museum Transforms Permanent Collection Galleries into Gym to Attract Youth",
+      "url": "https://www.artnews.com/art-news/news/german-museum-transforms-collection-galleries-into-gym-1234808112/",
+      "source": "ARTnews",
+      "published": "2026-11-27T18:23:54+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -400,18 +496,6 @@
       "publication_approved": false
     },
     {
-      "id": "9035bdd174353cdea44c",
-      "title": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
-      "url": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139/",
-      "source": "ARTnews",
-      "published": "2026-11-27T23:42:27+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "662095d8d1978b3737f8",
       "title": "London’s New Museum Needs a Better Reason to Exist",
       "url": "https://www.artnews.com/art-news/reviews/do-we-actually-need-a-london-museum-city-1234807887/",
@@ -429,18 +513,6 @@
       "url": "https://www.artnews.com/art-news/news/jehovahs-witnesses-military-history-museum-dresden-family-archive-nazi-era-1234807616/",
       "source": "ARTnews",
       "published": "2026-11-24T21:20:01+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "394008b2a8f17e20acfb",
-      "title": "Russia Is Erasing Memories of the Gulag and Reframing Stalin’s History",
-      "url": "https://www.artnews.com/art-news/news/russia-erasing-memories-gulag-and-reframing-stalin-history-1234808113/",
-      "source": "ARTnews",
-      "published": "2026-11-27T18:35:57+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -838,18 +910,6 @@
       "source": "ARTnews",
       "published": "2026-10-29T21:37:11+00:00",
       "priority_score": 4,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "54fecc413c25426e905a",
-      "title": "13th-Century Carving Stolen by Art Thief ‘Eric the Belgian’ Recovered in the UK",
-      "url": "https://www.artnews.com/art-news/news/13th-century-carving-stolen-art-thief-eric-the-belgian-recovered-uk-1234807344/",
-      "source": "ARTnews",
-      "published": "2026-11-23T19:08:45+00:00",
-      "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -1384,6 +1444,18 @@
       "publication_approved": false
     },
     {
+      "id": "9a45d1d6a77b1d16bc7c",
+      "title": "Faurschou Ends Its Public Exhibition Program as Its New York Space Heads for Demolition",
+      "url": "https://www.artnews.com/art-news/news/faurschou-foundation-ends-shows-sells-new-york-building-1234807321/",
+      "source": "ARTnews",
+      "published": "2026-11-23T20:10:42+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "5bf95af39608b4eb05cc",
       "title": "Five Questions for Advisors on the November Marquee Sales: Guarantees, Spotty Bidding, and a $190 M. Van Gogh",
       "url": "https://www.artnews.com/list/art-news/market/questions-advisors-november-marquee-sales-van-gogh-1234807599/",
@@ -1485,18 +1557,6 @@
       "url": "https://www.artnews.com/art-news/news/french-museum-wanted-poster-campaign-for-stolen-paintings-successful-1234804603/",
       "source": "ARTnews",
       "published": "2026-11-03T20:36:23+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "e0255a4ccaffc415d8da",
-      "title": "Friedrich Christian Flick, Art Collector and Scion of German Industrialists with Nazi Past, Dies at 82",
-      "url": "https://www.artnews.com/art-news/news/friedrich-christian-flick-collection-dead-82-1234807322/",
-      "source": "ARTnews",
-      "published": "2026-11-23T19:03:52+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1624,6 +1684,18 @@
       "publication_approved": false
     },
     {
+      "id": "9035bdd174353cdea44c",
+      "title": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
+      "url": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139/",
+      "source": "ARTnews",
+      "published": "2026-11-27T23:42:27+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "17b97400ccb91da54bba",
       "title": "Kevin Love’s Miami Home Features Work by Antony Gormley, Rashid Johnson, Ed Ruscha and Richard Prince",
       "url": "https://www.artnews.com/art-news/news/kevin-love-miami-home-artworks-rashid-johnson-ed-ruscha-1234808032/",
@@ -1708,18 +1780,6 @@
       "publication_approved": false
     },
     {
-      "id": "9a101b2663eafa76fd37",
-      "title": "Lynette Yiadom-Boakye and Anne Imhof Make Vogue’s 2026 Best-Dressed List",
-      "url": "https://www.artnews.com/art-news/news/lynette-yiadom-boakye-anne-imhof-vogue-best-dressed-list-1234807360/",
-      "source": "ARTnews",
-      "published": "2026-11-23T20:08:13+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "0c44d645721823375f1d",
       "title": "Michelangelo’s Secret to Vibrant Colors of the Sistine Chapel Revealed, Sydney’s New Powerhouse Museum to Open Amid Controversy, and More: Morning Links for November 4, 2026",
       "url": "https://www.artnews.com/art-news/news/michelangelo-secret-to-vibrant-colors-of-the-sistine-chapel-1234804638/",
@@ -1737,18 +1797,6 @@
       "url": "https://www.artnews.com/art-news/news/milwaukee-art-museum-10-million-gift-quadracci-pavilion-1234803847/",
       "source": "ARTnews",
       "published": "2026-10-26T20:22:28+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "3180337144c580b12632",
-      "title": "Mohamed bin Zayed University of Artificial Intelligence Launches $250,000 Art Commission Program",
-      "url": "https://www.artnews.com/art-news/news/mbzuai-launches-inaugural-250000-commission-1234807312/",
-      "source": "ARTnews",
-      "published": "2026-11-23T17:20:49+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1960,6 +2008,18 @@
       "publication_approved": false
     },
     {
+      "id": "394008b2a8f17e20acfb",
+      "title": "Russia Is Erasing Memories of the Gulag and Reframing Stalin’s History",
+      "url": "https://www.artnews.com/art-news/news/russia-erasing-memories-gulag-and-reframing-stalin-history-1234808113/",
+      "source": "ARTnews",
+      "published": "2026-11-27T18:35:57+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "258c03e7e536905d0b4f",
       "title": "Scientists Say They’ve Rediscovered How the Romans Made the British Museum’s Color-Shifting Lycurgus Cup",
       "url": "https://www.artnews.com/art-news/news/british-museum-roman-color-changing-glass-1234803825/",
@@ -1989,18 +2049,6 @@
       "url": "https://hyperallergic.com/shuttering-early-art-basel-paris-also-removes-public-sculptures/",
       "source": "Hyperallergic",
       "published": "2026-10-22T18:03:47+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "d58c2741f80b5b16cb9c",
-      "title": "Since 2020, the Canon Has Grown Bigger Than Ever Before. Will Museums and the Market Continue to Listen?",
-      "url": "https://www.artnews.com/art-news/news/2020s-expanding-canon-art-week-nyc-1234807332/",
-      "source": "ARTnews",
-      "published": "2026-11-23T21:19:24+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2073,18 +2121,6 @@
       "url": "https://hyperallergic.com/studio-museum-announces-new-artists-in-residence/",
       "source": "Hyperallergic",
       "published": "2026-10-22T22:08:23+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "3e77e58beffb1490fbbf",
-      "title": "Su Blackwell Enchants with Folkloric Stories That Spring from Vintage Books",
-      "url": "https://www.thisiscolossal.com/2026/11/su-blackwell-vintage-books/",
-      "source": "Colossal",
-      "published": "2026-11-23T20:33:23+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2320,18 +2356,6 @@
       "publication_approved": false
     },
     {
-      "id": "60ac4deaed0161ed911b",
-      "title": "With MoMA, M+, and the Centre Pompidou’s Alliance, Museums Enter a New Era of Collaboration",
-      "url": "https://www.artnews.com/art-news/opinion/moma-m-plus-centre-pompidou-alliance-collaboration-1234807316/",
-      "source": "ARTnews",
-      "published": "2026-11-23T17:16:58+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "d5d575d59da721e98387",
       "title": "Yayoi Kusama ‘Infinity Net’ Painting Sells for $15.1 M. at Sotheby’s, Setting a Record",
       "url": "https://www.artnews.com/art-news/market/yayoi-kusama-infinity-net-painting-record-sale-sothebys-1234806198/",
@@ -2433,6 +2457,18 @@
       "url": "https://hyperallergic.com/12-must-read-books-on-textiles-and-fiber-art/",
       "source": "Hyperallergic",
       "published": "2026-10-15T21:04:15+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "54fecc413c25426e905a",
+      "title": "13th-Century Carving Stolen by Art Thief ‘Eric the Belgian’ Recovered in the UK",
+      "url": "https://www.artnews.com/art-news/news/13th-century-carving-stolen-art-thief-eric-the-belgian-recovered-uk-1234807344/",
+      "source": "ARTnews",
+      "published": "2026-11-23T19:08:45+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -4672,6 +4708,18 @@
       "publication_approved": false
     },
     {
+      "id": "e0255a4ccaffc415d8da",
+      "title": "Friedrich Christian Flick, Art Collector and Scion of German Industrialists with Nazi Past, Dies at 82",
+      "url": "https://www.artnews.com/art-news/news/friedrich-christian-flick-collection-dead-82-1234807322/",
+      "source": "ARTnews",
+      "published": "2026-11-23T19:03:52+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "570616136c6f746ce6eb",
       "title": "From Paris, In Solidarity",
       "url": "https://hyperallergic.com/from-paris-in-solidarity/",
@@ -5992,6 +6040,18 @@
       "publication_approved": false
     },
     {
+      "id": "9a101b2663eafa76fd37",
+      "title": "Lynette Yiadom-Boakye and Anne Imhof Make Vogue’s 2026 Best-Dressed List",
+      "url": "https://www.artnews.com/art-news/news/lynette-yiadom-boakye-anne-imhof-vogue-best-dressed-list-1234807360/",
+      "source": "ARTnews",
+      "published": "2026-11-23T20:08:13+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "822a5804d94d15f47cac",
       "title": "MFA Boston to Allow Visitors to Watch Live Conservation of Dutch Painting",
       "url": "https://hyperallergic.com/mfa-boston-to-allow-visitors-to-watch-live-conservation-of-dutch-painting/",
@@ -6369,6 +6429,18 @@
       "url": "https://www.artnews.com/art-news/news/moab-petroglyphs-vandalized-utah-1234805350/",
       "source": "ARTnews",
       "published": "2026-11-09T21:50:31+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3180337144c580b12632",
+      "title": "Mohamed bin Zayed University of Artificial Intelligence Launches $250,000 Art Commission Program",
+      "url": "https://www.artnews.com/art-news/news/mbzuai-launches-inaugural-250000-commission-1234807312/",
+      "source": "ARTnews",
+      "published": "2026-11-23T17:20:49+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -7516,6 +7588,18 @@
       "publication_approved": false
     },
     {
+      "id": "d58c2741f80b5b16cb9c",
+      "title": "Since 2020, the Canon Has Grown Bigger Than Ever Before. Will Museums and the Market Continue to Listen?",
+      "url": "https://www.artnews.com/art-news/news/2020s-expanding-canon-art-week-nyc-1234807332/",
+      "source": "ARTnews",
+      "published": "2026-11-23T21:19:24+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "668342f7dfe00d98118e",
       "title": "Six Stolen Picassos Found Under Pile of Clothes in French Home",
       "url": "https://hyperallergic.com/six-stolen-picassos-found-under-pile-of-clothes-in-french-home/",
@@ -7725,6 +7809,18 @@
       "url": "https://hyperallergic.com/studying-contemporary-art-at-sothebys-institute/",
       "source": "Hyperallergic",
       "published": "2026-10-27T15:00:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3e77e58beffb1490fbbf",
+      "title": "Su Blackwell Enchants with Folkloric Stories That Spring from Vintage Books",
+      "url": "https://www.thisiscolossal.com/2026/11/su-blackwell-vintage-books/",
+      "source": "Colossal",
+      "published": "2026-11-23T20:33:23+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -8925,6 +9021,18 @@
       "url": "https://www.artnews.com/art-news/artists/alice-diop-miu-miu-commission-interview-1234803570/",
       "source": "ARTnews",
       "published": "2026-10-22T17:58:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "60ac4deaed0161ed911b",
+      "title": "With MoMA, M+, and the Centre Pompidou’s Alliance, Museums Enter a New Era of Collaboration",
+      "url": "https://www.artnews.com/art-news/opinion/moma-m-plus-centre-pompidou-alliance-collaboration-1234807316/",
+      "source": "ARTnews",
+      "published": "2026-11-23T17:16:58+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
