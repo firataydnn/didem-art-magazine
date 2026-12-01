@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T15:39:15.590883+00:00",
+  "generated_at": "2026-12-01T06:58:51.272727+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -234,6 +234,21 @@
       "status": "reachable",
       "candidates": [
         {
+          "title": "Type: story Category: Press Release TADEJ POGAČAR's Historic Colnago Bikes Come To Auction at Sotheby's Abu Dhabi",
+          "url": "https://www.sothebys.com/articles/tadej-pogacars-historic-colnago-bikes-come-to-auction-at-sothebys-abu-dhabi",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Type: story Category: Press Release Last Chance Auction - The Greatest Collection of Vintage Cartier Watches: Final Sale at Sotheby's Abu Dhabi",
+          "url": "https://www.sothebys.com/articles/last-chance-auction-the-greatest-collection-of-vintage-cartier-watches-final-sale-at-sothebys-abu-dhabi",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Type: story Category: Press Release Les Lalanne Take Over the Breuer: Sotheby's Announces First-Ever Dedicated Auction",
+          "url": "https://www.sothebys.com/articles/les-lalanne-take-over-the-breuer-sothebys-announces-first-ever-dedicated-auction",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Type: story Category: Press Release Sotheby’s New York Marquee Auctions Key Takeaways",
           "url": "https://www.sothebys.com/articles/sothebys-new-york-marquee-auctions-key-takeaways",
           "status": "institutional_page_link_unverified_date"
@@ -266,21 +281,6 @@
         {
           "title": "Type: story Category: Press Release RESULTS Surprise Donor Takes 'Presidents’ Barrel Funds to €1m in €14.4m Hospices de Beaune Wine Sale",
           "url": "https://www.sothebys.com/articles/results-surprise-donor-takes-presidents-barrel-funds-to-1m-in-14-4m-hospices-de-beaune-wine-sale",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Sotheby's Important Watches Sale Breaks New Records in Geneva",
-          "url": "https://www.sothebys.com/articles/sothebys-important-watches-sale-breaks-new-records-in-geneva",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release One of the Earliest Landscapes in Western Art History to Make Auction Debut",
-          "url": "https://www.sothebys.com/articles/one-of-the-earliest-landscapes-in-western-art-history-to-make-auction-debut",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release A Strong Start for H.H. Sheikh Hamad bin Abdullah Al Thani's Collection at Sotheby's Paris",
-          "url": "https://www.sothebys.com/articles/a-strong-start-for-h-h-sheikh-hamad-bin-abdullah-al-thanis-collection-at-sothebys-paris",
           "status": "institutional_page_link_unverified_date"
         }
       ],
