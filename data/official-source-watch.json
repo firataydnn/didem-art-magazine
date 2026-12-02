@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T06:58:51.272727+00:00",
+  "generated_at": "2026-12-02T05:53:15.610772+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -179,7 +179,7 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "documenta Documenta 16: Invitation in Twelve Cities with Ströer Press",
+          "title": "documenta Press Documenta 16: Invitation in Twelve Cities with Ströer",
           "url": "https://documenta.de/en/news/documenta-sixteen-einladung-in-zwoelf-staedten-mit-stroeer",
           "status": "institutional_page_link_unverified_date"
         },
@@ -199,7 +199,7 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "documenta DOCUMENTA SIXTEEN takes shape Press",
+          "title": "documenta Press DOCUMENTA SIXTEEN takes shape",
           "url": "https://documenta.de/en/news/documenta-16-nimmt-gestalt-an",
           "status": "institutional_page_link_unverified_date"
         },
@@ -333,6 +333,11 @@
       "status": "reachable",
       "candidates": [
         {
+          "title": "Read more La Biennale 1 December 2026 La scomparsa del grande attore Michael Caine Presente più volte alla Biennale Cinema. Applaudito nel 2017 per il documenta",
+          "url": "https://www.labiennale.org/en/news/la-scomparsa-del-grande-attore-michael-caine",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Read more La Biennale 27 November 2026 Episode fifteen of the Podcast “La Biennale on Air” Available for listening on the major platforms and on our website.",
           "url": "https://www.labiennale.org/en/news/episode-fifteen-podcast-%E2%80%9Cla-biennale-air%E2%80%9D",
           "status": "institutional_page_link_unverified_date"
@@ -373,6 +378,11 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
+          "title": "Ink: Life Upon Life: 22 April - 30 August 2026",
+          "url": "https://www.tate.org.uk/press/press-releases/ink-life-upon-life",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Tate Liverpool to reopen in autumn 2027 with landmark Surrealism exhibition",
           "url": "https://www.tate.org.uk/press/press-releases/tate-liverpool-to-reopen-in-autumn-2027-with-landmark-surrealism-exhibition",
           "status": "institutional_page_link_unverified_date"
@@ -400,11 +410,6 @@
         {
           "title": "Anawana Haloba selected to create Tate Modern’s Infinities Commission in 2027",
           "url": "https://www.tate.org.uk/press/press-releases/anawana-haloba-selected-to-create-tate-moderns-infinities-commission-in-2027",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Tate Liverpool launches fundraising campaign to keep world-class art accessible for the next generation",
-          "url": "https://www.tate.org.uk/press/press-releases/tate-liverpool-launches-fundraising-campaign-to-keep-world-class-art-accessible-for-the-next-generation",
           "status": "institutional_page_link_unverified_date"
         }
       ],
