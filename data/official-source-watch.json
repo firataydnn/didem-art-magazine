@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T06:52:00.953524+00:00",
+  "generated_at": "2026-12-04T17:05:34.771957+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -12,17 +12,17 @@
       "candidates": [
         {
           "title": "Read Full Press Release",
+          "url": "https://www.artbasel.com/stories/art-basel-reveals-2026-gold-awardees-at-second-annual-awards-night",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Read Full Press Release",
           "url": "https://www.artbasel.com/stories/art-basel-unveils-gallery-line-up-for-its-2027-hong-kong-edition",
           "status": "institutional_page_link_unverified_date"
         },
         {
           "title": "Read Full Press Release",
           "url": "https://www.artbasel.com/stories/art-basel-qatar-unveils-reimagined-public-program-for-its-second-edition",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Read Full Press Release",
-          "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1",
           "status": "institutional_page_link_unverified_date"
         }
       ],
@@ -234,6 +234,11 @@
       "status": "reachable",
       "candidates": [
         {
+          "title": "Type: story Category: Press Release Sotheby's Collectors' Week in Abu Dhabi Now Open",
+          "url": "https://www.sothebys.com/en/articles/sothebys-collectors-week-in-abu-dhabi-now-open",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Type: story Category: Press Release TADEJ POGAČAR's Historic Colnago Bikes Come To Auction at Sotheby's Abu Dhabi",
           "url": "https://www.sothebys.com/articles/tadej-pogacars-historic-colnago-bikes-come-to-auction-at-sothebys-abu-dhabi",
           "status": "institutional_page_link_unverified_date"
@@ -276,11 +281,6 @@
         {
           "title": "Type: story Category: Press Release Sotheby's Reveals All of the Art Heading to Abu Dhabi Auction this December",
           "url": "https://www.sothebys.com/articles/sothebys-reveals-all-of-the-art-heading-to-abu-dhabi-auction-this-december",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release RESULTS Surprise Donor Takes 'Presidents’ Barrel Funds to €1m in €14.4m Hospices de Beaune Wine Sale",
-          "url": "https://www.sothebys.com/articles/results-surprise-donor-takes-presidents-barrel-funds-to-1m-in-14-4m-hospices-de-beaune-wine-sale",
           "status": "institutional_page_link_unverified_date"
         }
       ],
@@ -332,11 +332,6 @@
       "access": "public",
       "status": "reachable",
       "candidates": [
-        {
-          "title": "Read more La Biennale 27 November 2026 Episode fifteen of the Podcast “La Biennale on Air” Available for listening on the major platforms and on our website.",
-          "url": "https://www.labiennale.org/en/news/episode-fifteen-podcast-%E2%80%9Cla-biennale-air%E2%80%9D",
-          "status": "institutional_page_link_unverified_date"
-        },
         {
           "title": "Exhibitions and activities",
           "url": "https://www.labiennale.org/en/asac/exhibitions-and-activities",
