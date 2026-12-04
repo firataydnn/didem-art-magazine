@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T07:42:06.194430+00:00",
+  "generated_at": "2026-12-04T06:52:00.953524+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -373,7 +373,12 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Ink: Life Upon Life: 22 April - 30 August 2026",
+          "title": "Tate Modern announces Monet-inspired menu by chef Henry Harris",
+          "url": "https://www.tate.org.uk/press/press-releases/tate-modern-announces-monet-inspired-menu-by-chef-henry-harris",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Ink: Life Upon Life: 22 April - 30 August 2027",
           "url": "https://www.tate.org.uk/press/press-releases/ink-life-upon-life",
           "status": "institutional_page_link_unverified_date"
         },
@@ -400,11 +405,6 @@
         {
           "title": "New Tate Publication Captures the Creative Energy of the 1990 s",
           "url": "https://www.tate.org.uk/press/press-releases/new-tate-publication-captures-the-creative-energy-of-the-1990s",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Anawana Haloba selected to create Tate Modern’s Infinities Commission in 2027",
-          "url": "https://www.tate.org.uk/press/press-releases/anawana-haloba-selected-to-create-tate-moderns-infinities-commission-in-2027",
           "status": "institutional_page_link_unverified_date"
         }
       ],
