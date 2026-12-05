@@ -2,6 +2,19 @@
   "schema": 1,
   "items": [
     {
+      "id": "7d82e0e6177e5c9ace97",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Pioneer Works Cancels Annual Book Fair Press Play As Palantir Fallout Mounts",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-cancels-annual-book-fair-press-play-palantir-1234809433/",
+      "published": "2026-12-05T21:12:57+00:00",
+      "summary": "The fair was scheduled for next weekend, December 12–13.",
+      "discovered": "2026-12-05T23:17:27.283158+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "d9b5313f49bbe986d50b",
       "source": "ARTnews",
       "category": "sanat-basini",
