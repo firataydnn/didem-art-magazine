@@ -2,6 +2,32 @@
   "schema": 1,
   "items": [
     {
+      "id": "d9b5313f49bbe986d50b",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
+      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
+      "published": "2026-12-05T14:12:09+00:00",
+      "summary": "From champagne receptions and exclusive dinners to stand-up comedy and a humiliating chess defeat, three nights on the art world's most exhausting social circuit.",
+      "discovered": "2026-12-05T14:29:25.140748+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "f751ec2b5617b0900406",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Two Surrealist Book Shows Set the Pleasure of Print Against Our Digital Doldrums",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/surrealist-book-moma-mfa-boston-man-ray-1234809077/",
+      "published": "2026-12-05T10:00:00+00:00",
+      "summary": "Books formed one of the foremost vehicles of Surrealist collaboration.",
+      "discovered": "2026-12-05T14:29:25.140748+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "18e950970f4df445f56d",
       "source": "ARTnews",
       "category": "sanat-basini",

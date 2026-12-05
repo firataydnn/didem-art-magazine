@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 830,
+  "count": 832,
   "possible_duplicates": 2,
   "items": [
     {
@@ -52,23 +52,11 @@
       "publication_approved": false
     },
     {
-      "id": "97ffeed4689890d35254",
-      "title": "Settling One Vacancy, Smithsonian Taps Insider to Lead African American History Museum",
-      "url": "https://www.artnews.com/art-news/news/smithsonian-african-american-history-museum-director-shanita-brackett-1234809003/",
+      "id": "d9b5313f49bbe986d50b",
+      "title": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
+      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
       "source": "ARTnews",
-      "published": "2026-12-03T21:03:17+00:00",
-      "priority_score": 9,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "06005a2d616843ee3c95",
-      "title": "Zero 10: Somewhere Between the Matrix and Disneyland at Art Basel Miami Beach",
-      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-zero-10-digital-ai-art-1234809019/",
-      "source": "ARTnews",
-      "published": "2026-12-03T20:38:42+00:00",
+      "published": "2026-12-05T14:12:09+00:00",
       "priority_score": 9,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -129,30 +117,6 @@
       "url": "https://www.artnews.com/art-news/news/leslie-roberts-warhol-art-crime-miami-skipped-sentencing-1234809216/",
       "source": "ARTnews",
       "published": "2026-12-04T18:52:52+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "cc98e5b18e8d2877da45",
-      "title": "British Family Returns 2,350-Year-Old Sarcophagus Lid to Egypt",
-      "url": "https://www.artnews.com/art-news/news/uk-family-returns-sarcophagus-lid-egypt-1234809022/",
-      "source": "ARTnews",
-      "published": "2026-12-03T20:01:43+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "accc8458b31552da92fa",
-      "title": "Collectors Dorothee and Kurt von Storch Plan $108.5 M. Private Museum in Cologne",
-      "url": "https://www.artnews.com/art-news/news/dorothee-kurt-von-storch-private-museum-cologne-1234808525/",
-      "source": "ARTnews",
-      "published": "2026-12-01T21:52:35+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -256,11 +220,23 @@
       "publication_approved": false
     },
     {
-      "id": "4c3d679e16304d1c2d14",
-      "title": "Take a ‘Heat Check’ in Jorge Mañes Rubio’s Game of Basketball Made of Glass",
-      "url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/",
-      "source": "Colossal",
-      "published": "2026-12-03T20:00:00+00:00",
+      "id": "97ffeed4689890d35254",
+      "title": "Settling One Vacancy, Smithsonian Taps Insider to Lead African American History Museum",
+      "url": "https://www.artnews.com/art-news/news/smithsonian-african-american-history-museum-director-shanita-brackett-1234809003/",
+      "source": "ARTnews",
+      "published": "2026-12-03T21:03:17+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "f751ec2b5617b0900406",
+      "title": "Two Surrealist Book Shows Set the Pleasure of Print Against Our Digital Doldrums",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/surrealist-book-moma-mfa-boston-man-ray-1234809077/",
+      "source": "ARTnews",
+      "published": "2026-12-05T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -280,11 +256,11 @@
       "publication_approved": false
     },
     {
-      "id": "6c26482e1a4fefccdd31",
-      "title": "Why Do Dealers Rank So Low on ArtReview’s ‘Power 100’ List?",
-      "url": "https://www.artnews.com/art-news/news/artreview-power-100-list-dealers-rank-low-1234809014/",
+      "id": "06005a2d616843ee3c95",
+      "title": "Zero 10: Somewhere Between the Matrix and Disneyland at Art Basel Miami Beach",
+      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-zero-10-digital-ai-art-1234809019/",
       "source": "ARTnews",
-      "published": "2026-12-03T19:58:43+00:00",
+      "published": "2026-12-03T20:38:42+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -496,6 +472,30 @@
       "publication_approved": false
     },
     {
+      "id": "cc98e5b18e8d2877da45",
+      "title": "British Family Returns 2,350-Year-Old Sarcophagus Lid to Egypt",
+      "url": "https://www.artnews.com/art-news/news/uk-family-returns-sarcophagus-lid-egypt-1234809022/",
+      "source": "ARTnews",
+      "published": "2026-12-03T20:01:43+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "accc8458b31552da92fa",
+      "title": "Collectors Dorothee and Kurt von Storch Plan $108.5 M. Private Museum in Cologne",
+      "url": "https://www.artnews.com/art-news/news/dorothee-kurt-von-storch-private-museum-cologne-1234808525/",
+      "source": "ARTnews",
+      "published": "2026-12-01T21:52:35+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "a182d72436bcf20c3bc6",
       "title": "Derrick Adams Will Build a LEGO Unicorn Pool Float During Art Basel Miami Beach",
       "url": "https://www.artnews.com/art-news/news/derrick-adams-lego-unicorn-pool-float-art-basel-miami-beach-1234808340/",
@@ -508,47 +508,11 @@
       "publication_approved": false
     },
     {
-      "id": "2588af7284c7f5f06ac3",
-      "title": "Gold George Washington Statue Appears in the Oval Office",
-      "url": "https://www.artnews.com/art-news/news/gold-george-washington-statue-appears-in-the-oval-office-1234808524/",
-      "source": "ARTnews",
-      "published": "2026-12-01T20:24:21+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "7d777bdeb67cb9a694bd",
       "title": "Ibrahim Mahama Retains Top Ranking on ArtReview’s Power 100 List, Joined by Hoor Al Qasimi, Yana Peel, Theaster Gates, Miuccia Prada, and Nathan Fielder",
       "url": "https://www.artnews.com/art-news/news/ibrahim-mahama-top-ranking-on-artreviews-power-100-list-1234808885/",
       "source": "ARTnews",
       "published": "2026-12-03T13:13:11+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "19e0417b5eb125344c47",
-      "title": "Israeli Settlers Attack 4th-Century Monastery and 5th-Century Church in West Bank",
-      "url": "https://www.artnews.com/art-news/news/israeli-settlers-attack-monastery-church-west-bank-1234808537/",
-      "source": "ARTnews",
-      "published": "2026-12-01T21:50:22+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "4df828aaf8afaed970f3",
-      "title": "Italian Court Fines Netflix for Film Mocking Anatomy in Michelangelo’s David, Artworks Recovered from Malaysia 1MDB Scandal Exhibited, and More: Morning Links for December 1, 2026",
-      "url": "https://www.artnews.com/art-news/news/italian-court-fines-netflix-film-michelangelo-david-1234808405/",
-      "source": "ARTnews",
-      "published": "2026-12-01T20:58:35+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -640,6 +604,18 @@
       "publication_approved": false
     },
     {
+      "id": "4c3d679e16304d1c2d14",
+      "title": "Take a ‘Heat Check’ in Jorge Mañes Rubio’s Game of Basketball Made of Glass",
+      "url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/",
+      "source": "Colossal",
+      "published": "2026-12-03T20:00:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "ff8dcc1e816948c308c3",
       "title": "The Anonymous Project Celebrates the Amateur Snapshot",
       "url": "https://www.thisiscolossal.com/2026/12/the-anonymous-project-lee-shulman-martin-parr-amateur-photography/",
@@ -657,18 +633,6 @@
       "url": "https://www.artnews.com/list/art-news/news/best-art-exhibitions-2026-new-york-1234808718/",
       "source": "ARTnews",
       "published": "2026-12-03T16:53:15+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "e4ecaca3c24f41d00e15",
-      "title": "The Met’s Orientalism Exhibition Puts Edward Said on Display—and His Critique Aside",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/",
-      "source": "ARTnews",
-      "published": "2026-11-28T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -724,11 +688,11 @@
       "publication_approved": false
     },
     {
-      "id": "1cbcc868d817fb653053",
-      "title": "‘La Cicciolina,’ Ex-Wife and Collaborator to Jeff Koons, Runs for Mayor of Rome",
-      "url": "https://www.artnews.com/art-news/news/la-cicciolina-jeff-koons-ex-wife-collaborator-mayor-rome-1234808518/",
+      "id": "6c26482e1a4fefccdd31",
+      "title": "Why Do Dealers Rank So Low on ArtReview’s ‘Power 100’ List?",
+      "url": "https://www.artnews.com/art-news/news/artreview-power-100-list-dealers-rank-low-1234809014/",
       "source": "ARTnews",
-      "published": "2026-12-01T20:17:14+00:00",
+      "published": "2026-12-03T19:58:43+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1900,6 +1864,18 @@
       "publication_approved": false
     },
     {
+      "id": "2588af7284c7f5f06ac3",
+      "title": "Gold George Washington Statue Appears in the Oval Office",
+      "url": "https://www.artnews.com/art-news/news/gold-george-washington-statue-appears-in-the-oval-office-1234808524/",
+      "source": "ARTnews",
+      "published": "2026-12-01T20:24:21+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "12edc9991791fa2fdbb5",
       "title": "Have Fashion Folk Ruined the Frieze London Experience?",
       "url": "https://www.artnews.com/art-news/opinion/frieze-london-fashion-industry-experience-1234802660/",
@@ -1972,11 +1948,35 @@
       "publication_approved": false
     },
     {
+      "id": "19e0417b5eb125344c47",
+      "title": "Israeli Settlers Attack 4th-Century Monastery and 5th-Century Church in West Bank",
+      "url": "https://www.artnews.com/art-news/news/israeli-settlers-attack-monastery-church-west-bank-1234808537/",
+      "source": "ARTnews",
+      "published": "2026-12-01T21:50:22+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "3b379abd5b7b6ad7bc80",
       "title": "Italian Court Fines Netflix Over Penis Joke About Michelangelo’s David in Michael Bay Thriller",
       "url": "https://www.artnews.com/art-news/news/netflix-fined-michelangelo-david-penis-joke-michael-bay-6-underground-1234808499/",
       "source": "ARTnews",
       "published": "2026-12-01T18:22:58+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "4df828aaf8afaed970f3",
+      "title": "Italian Court Fines Netflix for Film Mocking Anatomy in Michelangelo’s David, Artworks Recovered from Malaysia 1MDB Scandal Exhibited, and More: Morning Links for December 1, 2026",
+      "url": "https://www.artnews.com/art-news/news/italian-court-fines-netflix-film-michelangelo-david-1234808405/",
+      "source": "ARTnews",
+      "published": "2026-12-01T20:58:35+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2025,18 +2025,6 @@
       "url": "https://www.thisiscolossal.com/2026/11/kate-jenkins-knitalian-knitted-foods-sculpture-installation/",
       "source": "Colossal",
       "published": "2026-11-24T20:30:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "9035bdd174353cdea44c",
-      "title": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
-      "url": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139/",
-      "source": "ARTnews",
-      "published": "2026-11-27T23:42:27+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2500,6 +2488,18 @@
       "publication_approved": false
     },
     {
+      "id": "e4ecaca3c24f41d00e15",
+      "title": "The Met’s Orientalism Exhibition Puts Edward Said on Display—and His Critique Aside",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/",
+      "source": "ARTnews",
+      "published": "2026-11-28T10:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "875a3c41ba820487a8d6",
       "title": "Thelma Golden To Step Down From Role as Director of Studio Museum in Harlem",
       "url": "https://www.artnews.com/art-news/artists/thelma-golden-to-step-down-director-studio-museum-in-harlem-1234807621/",
@@ -2649,6 +2649,18 @@
       "url": "https://www.artnews.com/art-news/market/zona-maco-2027-exhibitor-list-1234808170/",
       "source": "ARTnews",
       "published": "2026-11-30T14:43:22+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "1cbcc868d817fb653053",
+      "title": "‘La Cicciolina,’ Ex-Wife and Collaborator to Jeff Koons, Runs for Mayor of Rome",
+      "url": "https://www.artnews.com/art-news/news/la-cicciolina-jeff-koons-ex-wife-collaborator-mayor-rome-1234808518/",
+      "source": "ARTnews",
+      "published": "2026-12-01T20:17:14+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -6117,6 +6129,18 @@
       "url": "https://www.artnews.com/art-news/news/bic-heirs-fra-angelico-lawsuit-feigen-estate-ruling-1234807135/",
       "source": "ARTnews",
       "published": "2026-11-20T21:03:44+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "9035bdd174353cdea44c",
+      "title": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
+      "url": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139/",
+      "source": "ARTnews",
+      "published": "2026-11-27T23:42:27+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
