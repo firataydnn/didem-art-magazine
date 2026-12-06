@@ -1,38 +1,14 @@
 {
   "schema": 1,
-  "count": 833,
+  "count": 834,
   "possible_duplicates": 2,
   "items": [
-    {
-      "id": "962b4f7c97e8b8f053bd",
-      "title": "Art Basel Miami Beach Opens With Familiar Art, a Slow Pace, and a Different Kind of Buyer",
-      "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/",
-      "source": "ARTnews",
-      "published": "2026-12-03T01:34:35+00:00",
-      "priority_score": 9,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
     {
       "id": "8adeb31eae9af85ac30d",
       "title": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
       "url": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/",
       "source": "ARTnews",
       "published": "2026-12-04T19:41:55+00:00",
-      "priority_score": 9,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "d9b5313f49bbe986d50b",
-      "title": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
-      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
-      "source": "ARTnews",
-      "published": "2026-12-05T14:12:09+00:00",
       "priority_score": 9,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -64,18 +40,6 @@
       "publication_approved": false
     },
     {
-      "id": "dc443a9439913d8d1ec6",
-      "title": "The Most Expensive Old Masters Artworks Ever Sold at Auction",
-      "url": "https://www.artnews.com/list/art-news/artists/most-expensive-old-masters-works-1234581432/",
-      "source": "ARTnews",
-      "published": "2026-12-03T13:00:00+00:00",
-      "priority_score": 8,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "f65c3786886071c77a93",
       "title": "60+ Artists Ignite Joy Machine’s Annual Matchbox Exhibition",
       "url": "https://www.thisiscolossal.com/2026/12/general-strike-2-matchbox-exhibition-joy-machine/",
@@ -100,6 +64,18 @@
       "publication_approved": false
     },
     {
+      "id": "962b4f7c97e8b8f053bd",
+      "title": "Art Basel Miami Beach Opens With Familiar Art, a Slow Pace, and a Different Kind of Buyer",
+      "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/",
+      "source": "ARTnews",
+      "published": "2026-12-03T01:34:35+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "98ec081a5903b58d9ba2",
       "title": "Drawing Center's Laura Hoptman Wins Curatorial Excellence Award",
       "url": "https://hyperallergic.com/drawing-centers-laura-hoptman-wins-curatorial-excellence-award/",
@@ -112,11 +88,35 @@
       "publication_approved": false
     },
     {
+      "id": "223892f213c5aff27e74",
+      "title": "Is the Left Finally Funny?",
+      "url": "https://www.artnews.com/art-in-america/features/trump-epstien-secret-handshake-guerilla-gold-statues-1234809202/",
+      "source": "ARTnews",
+      "published": "2026-12-06T10:00:00+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "47cfdc84248b8bffc072",
       "title": "Laura Hoptman Wins CCS Bard’s 2027 Audrey Irmas Award for Curatorial Excellence",
       "url": "https://www.artnews.com/art-news/news/laura-hoptman-winner-2027-audrey-irmas-award-ccs-bard-1234806705/",
       "source": "ARTnews",
       "published": "2026-11-19T14:19:17+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "d9b5313f49bbe986d50b",
+      "title": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
+      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
+      "source": "ARTnews",
+      "published": "2026-12-05T14:12:09+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -141,18 +141,6 @@
       "url": "https://www.artnews.com/art-news/news/smithsonian-african-american-history-museum-director-shanita-brackett-1234809003/",
       "source": "ARTnews",
       "published": "2026-12-03T21:03:17+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "f751ec2b5617b0900406",
-      "title": "Two Surrealist Book Shows Set the Pleasure of Print Against Our Digital Doldrums",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/surrealist-book-moma-mfa-boston-man-ray-1234809077/",
-      "source": "ARTnews",
-      "published": "2026-12-05T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -249,6 +237,18 @@
       "url": "https://www.artnews.com/art-news/news/sothebys-hedreen-auction-proceeds-will-repay-loan-not-fund-university-museum-report-1234805958/",
       "source": "ARTnews",
       "published": "2026-11-13T21:36:03+00:00",
+      "priority_score": 6,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "dc443a9439913d8d1ec6",
+      "title": "The Most Expensive Old Masters Artworks Ever Sold at Auction",
+      "url": "https://www.artnews.com/list/art-news/artists/most-expensive-old-masters-works-1234581432/",
+      "source": "ARTnews",
+      "published": "2026-12-03T13:00:00+00:00",
       "priority_score": 6,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -436,18 +436,6 @@
       "publication_approved": false
     },
     {
-      "id": "7d777bdeb67cb9a694bd",
-      "title": "Ibrahim Mahama Retains Top Ranking on ArtReview’s Power 100 List, Joined by Hoor Al Qasimi, Yana Peel, Theaster Gates, Miuccia Prada, and Nathan Fielder",
-      "url": "https://www.artnews.com/art-news/news/ibrahim-mahama-top-ranking-on-artreviews-power-100-list-1234808885/",
-      "source": "ARTnews",
-      "published": "2026-12-03T13:13:11+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "a1f06dc9516198e2b503",
       "title": "Immersive Spatialized-Sound Festival Comes to Brooklyn’s Powerhouse Arts",
       "url": "https://www.artnews.com/art-news/news/maximum-sound-powerhouse-arts-1234809168/",
@@ -561,6 +549,18 @@
       "url": "https://www.artnews.com/art-news/news/trump-library-foundation-red-cross-building-1234808996/",
       "source": "ARTnews",
       "published": "2026-12-03T18:03:41+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "f751ec2b5617b0900406",
+      "title": "Two Surrealist Book Shows Set the Pleasure of Print Against Our Digital Doldrums",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/surrealist-book-moma-mfa-boston-man-ray-1234809077/",
+      "source": "ARTnews",
+      "published": "2026-12-05T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1833,6 +1833,18 @@
       "url": "https://hyperallergic.com/hundreds-protest-in-colombia-after-far-right-president-removes-works-from-national-museum/",
       "source": "Hyperallergic",
       "published": "2026-10-19T21:14:08+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7d777bdeb67cb9a694bd",
+      "title": "Ibrahim Mahama Retains Top Ranking on ArtReview’s Power 100 List, Joined by Hoor Al Qasimi, Yana Peel, Theaster Gates, Miuccia Prada, and Nathan Fielder",
+      "url": "https://www.artnews.com/art-news/news/ibrahim-mahama-top-ranking-on-artreviews-power-100-list-1234808885/",
+      "source": "ARTnews",
+      "published": "2026-12-03T13:13:11+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
