@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 834,
+  "count": 840,
   "possible_duplicates": 2,
   "items": [
     {
@@ -9,6 +9,18 @@
       "url": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/",
       "source": "ARTnews",
       "published": "2026-12-04T19:41:55+00:00",
+      "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "1e883712aa859848910e",
+      "title": "Nan Goldin Calls Gaza Disclaimer at New London Exhibition ‘Outrageous and Unnecessary’",
+      "url": "https://www.artnews.com/art-news/news/nan-goldin-gaza-disclaimer-southbank-centre-exhibition-outrageous-1234809466/",
+      "source": "ARTnews",
+      "published": "2026-12-07T17:09:46+00:00",
       "priority_score": 9,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -28,11 +40,11 @@
       "publication_approved": false
     },
     {
-      "id": "825fec213d09891f8393",
-      "title": "Art Basel Miami Beach May Have Dropped Meridians, But Thankfully Not Monumental Art",
-      "url": "https://www.artnews.com/list/art-news/market/art-basel-miami-beach-2026-monumental-sculpture-meridians-1234809108/",
+      "id": "962b4f7c97e8b8f053bd",
+      "title": "Art Basel Miami Beach Opens With Familiar Art, a Slow Pace, and a Different Kind of Buyer",
+      "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/",
       "source": "ARTnews",
-      "published": "2026-12-04T16:34:31+00:00",
+      "published": "2026-12-03T01:34:35+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -40,11 +52,11 @@
       "publication_approved": false
     },
     {
-      "id": "962b4f7c97e8b8f053bd",
-      "title": "Art Basel Miami Beach Opens With Familiar Art, a Slow Pace, and a Different Kind of Buyer",
-      "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/",
-      "source": "ARTnews",
-      "published": "2026-12-03T01:34:35+00:00",
+      "id": "ca1520e40c35c11b39f0",
+      "title": "Doris Salcedo’s Spectral, Life-Size House Is a Web of Human Hair and Wire",
+      "url": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation/",
+      "source": "Colossal",
+      "published": "2026-12-07T14:17:59+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -64,11 +76,11 @@
       "publication_approved": false
     },
     {
-      "id": "223892f213c5aff27e74",
-      "title": "Is the Left Finally Funny?",
-      "url": "https://www.artnews.com/art-in-america/features/trump-epstien-secret-handshake-guerilla-gold-statues-1234809202/",
+      "id": "9d5e9973bdc20b35f66e",
+      "title": "La Monte Young Has Died at 91, Notre-Dame de Paris Unveils Stained-Glass Windows by Claire Tabouret, and More: Morning Links for December 7, 2026",
+      "url": "https://www.artnews.com/art-news/news/la-monte-young-has-died-notre-dame-de-paris-unveils-windows-1234809455/",
       "source": "ARTnews",
-      "published": "2026-12-06T10:00:00+00:00",
+      "published": "2026-12-07T14:32:23+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -88,11 +100,47 @@
       "publication_approved": false
     },
     {
+      "id": "b882d169715e4c490175",
+      "title": "Mexico City’s OMR to Relocate to Atlantis Development in San Miguel Chapultepec in February During Zona Maco",
+      "url": "https://www.artnews.com/art-news/news/omr-gallery-relocation-atlantis-development-mexico-city-1234809442/",
+      "source": "ARTnews",
+      "published": "2026-12-07T15:05:28+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "d9b5313f49bbe986d50b",
       "title": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
       "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
       "source": "ARTnews",
       "published": "2026-12-05T14:12:09+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "fa8fc047046c90200fb5",
+      "title": "Pioneer Works’s ‘Unacceptable’ Palantir Party Denounced by Dozens of Artists in Open Letter",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-party-artists-open-letter-1234809456/",
+      "source": "ARTnews",
+      "published": "2026-12-07T15:56:35+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "1a6e45d12202ae5a0de2",
+      "title": "Sacred Trees Yield Hundreds of Clay Tiles in RojoNegro’s Tribute to Indigenous Knowledge",
+      "url": "https://www.thisiscolossal.com/2026/12/rojonegro-la-asamblea-del-barro-public-sculpture/",
+      "source": "Colossal",
+      "published": "2026-12-07T17:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -232,18 +280,6 @@
       "publication_approved": false
     },
     {
-      "id": "eec12e411d4998248e68",
-      "title": "38 Museum Exhibitions and Biennials to See This Winter",
-      "url": "https://www.artnews.com/list/art-news/news/winter-art-preview-1234807456/",
-      "source": "ARTnews",
-      "published": "2026-11-30T09:00:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "f65c3786886071c77a93",
       "title": "60+ Artists Ignite Joy Machine’s Annual Matchbox Exhibition",
       "url": "https://www.thisiscolossal.com/2026/12/general-strike-2-matchbox-exhibition-joy-machine/",
@@ -268,6 +304,18 @@
       "publication_approved": false
     },
     {
+      "id": "825fec213d09891f8393",
+      "title": "Art Basel Miami Beach May Have Dropped Meridians, But Thankfully Not Monumental Art",
+      "url": "https://www.artnews.com/list/art-news/market/art-basel-miami-beach-2026-monumental-sculpture-meridians-1234809108/",
+      "source": "ARTnews",
+      "published": "2026-12-04T16:34:31+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "499d4d6cd437bbdcec5c",
       "title": "Art Basel Paris Opens Avant Première with ‘Good Energy,’ a Smattering of Sales, and One $100 M. Work",
       "url": "https://www.artnews.com/art-news/market/art-basel-paris-avant-premiere-2026-sales-1234803150/",
@@ -285,18 +333,6 @@
       "url": "https://www.artnews.com/art-news/news/leslie-roberts-warhol-art-crime-miami-skipped-sentencing-1234809216/",
       "source": "ARTnews",
       "published": "2026-12-04T18:52:52+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "6c2e11fcb713b7ab8d78",
-      "title": "At This Year’s Art Basel Miami Beach, You Can Find a $32 M. de Kooning and a $10 M. Joan Mitchell—and Play Ping-Pong by the Water",
-      "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-de-kooning-joan-mitchell-ping-pong-1234807750/",
-      "source": "ARTnews",
-      "published": "2026-11-30T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -388,11 +424,11 @@
       "publication_approved": false
     },
     {
-      "id": "764579c1366f4d76e93a",
-      "title": "In Miami Beach, Marcel Dzama Asks, ‘Who Loves the Moon?’",
-      "url": "https://www.artnews.com/art-news/artists/marcel-dzama-capital-one-cultivist-miami-commission-1234809103/",
+      "id": "223892f213c5aff27e74",
+      "title": "Is the Left Finally Funny?",
+      "url": "https://www.artnews.com/art-in-america/features/trump-epstien-secret-handshake-guerilla-gold-statues-1234809202/",
       "source": "ARTnews",
-      "published": "2026-12-04T17:00:00+00:00",
+      "published": "2026-12-06T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -477,18 +513,6 @@
       "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-zero-10-digital-ai-art-1234809019/",
       "source": "ARTnews",
       "published": "2026-12-03T20:38:42+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "758e2b8754b608280995",
-      "title": "‘Vanguardistas’ Celebrates 70+ Women Artists Across 100 Years of Latin American History",
-      "url": "https://www.thisiscolossal.com/2026/12/vanguardistas-latin-american-women-artists-book/",
-      "source": "Colossal",
-      "published": "2026-12-04T16:43:41+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -892,6 +916,18 @@
       "publication_approved": false
     },
     {
+      "id": "eec12e411d4998248e68",
+      "title": "38 Museum Exhibitions and Biennials to See This Winter",
+      "url": "https://www.artnews.com/list/art-news/news/winter-art-preview-1234807456/",
+      "source": "ARTnews",
+      "published": "2026-11-30T09:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "cf6e95e2485ed6e55a50",
       "title": "880-Pound Bronze Statue of Orpheus Stolen From Public Park in France",
       "url": "https://www.artnews.com/art-news/news/bronze-statue-orpheus-stolen-park-grenoble-france-1234809007/",
@@ -909,18 +945,6 @@
       "url": "https://www.artnews.com/art-news/news/kvareli-foundation-for-contemporary-art-georgia-opening-1234807297/",
       "source": "ARTnews",
       "published": "2026-11-24T12:26:01+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "28f300f42b423bacf522",
-      "title": "A Rare, Monumental Fra Bartolommeo Coming to Christie’s May Be Among the Renaissance Master’s Priciest Works",
-      "url": "https://www.artnews.com/art-news/market/fra-bartolommeo-christies-among-renaissance-master-priciest-1234807872/",
-      "source": "ARTnews",
-      "published": "2026-11-30T13:30:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1240,11 +1264,11 @@
       "publication_approved": false
     },
     {
-      "id": "402e25e12e8205cadbe9",
-      "title": "Au Revoir, Art Basel Paris",
-      "url": "https://hyperallergic.com/au-revoir-art-basel-paris/",
-      "source": "Hyperallergic",
-      "published": "2026-10-23T10:00:00+00:00",
+      "id": "6c2e11fcb713b7ab8d78",
+      "title": "At This Year’s Art Basel Miami Beach, You Can Find a $32 M. de Kooning and a $10 M. Joan Mitchell—and Play Ping-Pong by the Water",
+      "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-de-kooning-joan-mitchell-ping-pong-1234807750/",
+      "source": "ARTnews",
+      "published": "2026-11-30T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1252,11 +1276,11 @@
       "publication_approved": false
     },
     {
-      "id": "cdd5311c0cc1e24d0960",
-      "title": "Author and Artist Edmund de Waal Shares Five Recent Obsessions",
-      "url": "https://www.artnews.com/list/art-in-america/columns/edmund-de-waal-shares-obsessions-1234807790/",
-      "source": "ARTnews",
-      "published": "2026-11-30T16:34:57+00:00",
+      "id": "402e25e12e8205cadbe9",
+      "title": "Au Revoir, Art Basel Paris",
+      "url": "https://hyperallergic.com/au-revoir-art-basel-paris/",
+      "source": "Hyperallergic",
+      "published": "2026-10-23T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1612,18 +1636,6 @@
       "publication_approved": false
     },
     {
-      "id": "e2a3f6e4e3aea0ca77c2",
-      "title": "French Athletes Arrested for Running on Ancient Chilean Geoglyph, Expert Doubts Two Famous Vermeers Are by the Dutch Old Master, and More: Morning Links for November 30, 2026",
-      "url": "https://www.artnews.com/art-news/news/french-athletes-arrested-running-ancient-chilean-geoglyph-1234808178/",
-      "source": "ARTnews",
-      "published": "2026-11-30T14:29:03+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "a873d9761c927e31f137",
       "title": "French Galleries Accuse Art Basel Paris of \"Disrespect, Even Contempt\"",
       "url": "https://hyperallergic.com/french-galleries-accuse-art-basel-paris-of-disrespect-even-contempt/",
@@ -1732,18 +1744,6 @@
       "publication_approved": false
     },
     {
-      "id": "7525d320a38b2f3dafde",
-      "title": "How a Dealer Was Key in Getting the Art Right in the Antic Satire ‘The Gallerist’",
-      "url": "https://www.artnews.com/art-news/issue/how-dealer-art-world-satire-gallerist-natalie-portman-1234807899/",
-      "source": "ARTnews",
-      "published": "2026-11-30T15:07:49+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "7856725b248ba182e915",
       "title": "Hundreds Protest in Colombia After Far-Right President Removes Works From National Museum",
       "url": "https://hyperallergic.com/hundreds-protest-in-colombia-after-far-right-president-removes-works-from-national-museum/",
@@ -1761,6 +1761,18 @@
       "url": "https://www.artnews.com/art-news/news/ibrahim-mahama-top-ranking-on-artreviews-power-100-list-1234808885/",
       "source": "ARTnews",
       "published": "2026-12-03T13:13:11+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "764579c1366f4d76e93a",
+      "title": "In Miami Beach, Marcel Dzama Asks, ‘Who Loves the Moon?’",
+      "url": "https://www.artnews.com/art-news/artists/marcel-dzama-capital-one-cultivist-miami-commission-1234809103/",
+      "source": "ARTnews",
+      "published": "2026-12-04T17:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1845,18 +1857,6 @@
       "url": "https://www.thisiscolossal.com/2026/12/joost-vandebrug-photography-emulsion-transfers-landscapes-memory/",
       "source": "Colossal",
       "published": "2026-12-02T19:08:10+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "297117e6322e42874de4",
-      "title": "Journey Through Taipei with a Curator’s Eye",
-      "url": "https://www.thisiscolossal.com/2026/11/journey-through-taipei-with-a-curators-eye/",
-      "source": "Colossal",
-      "published": "2026-11-30T12:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2068,18 +2068,6 @@
       "publication_approved": false
     },
     {
-      "id": "727899a3503173848875",
-      "title": "NASA Sends Tony Oursler Embroidered Patch, Light Installation to Space",
-      "url": "https://www.artnews.com/art-news/news/nasa-sends-tony-oursler-artwork-space-1234808172/",
-      "source": "ARTnews",
-      "published": "2026-11-30T14:38:47+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "1172ae97c1c2c1fd62b9",
       "title": "National Museum of Korea Director Apologizes for Misattribution of a Work on Display",
       "url": "https://www.artnews.com/art-news/news/national-museum-of-korea-director-private-collection-1234802510/",
@@ -2181,18 +2169,6 @@
       "url": "https://www.artnews.com/art-news/news/notre-dame-de-paris-unveil-stained-glass-windows-claire-tabouret-1234808830/",
       "source": "ARTnews",
       "published": "2026-12-02T22:55:03+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "cb8fabc144b16d9392ea",
-      "title": "Omens and Otherworldly Phenomena Fill the 16th-Century ‘Book of Miracles’",
-      "url": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch/",
-      "source": "Colossal",
-      "published": "2026-11-30T16:17:23+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2656,11 +2632,11 @@
       "publication_approved": false
     },
     {
-      "id": "970594b689e82199c5e7",
-      "title": "Zona Maco Will Bring Together 200-Plus Galleries for 2027 Edition",
-      "url": "https://www.artnews.com/art-news/market/zona-maco-2027-exhibitor-list-1234808170/",
+      "id": "1cbcc868d817fb653053",
+      "title": "‘La Cicciolina,’ Ex-Wife and Collaborator to Jeff Koons, Runs for Mayor of Rome",
+      "url": "https://www.artnews.com/art-news/news/la-cicciolina-jeff-koons-ex-wife-collaborator-mayor-rome-1234808518/",
       "source": "ARTnews",
-      "published": "2026-11-30T14:43:22+00:00",
+      "published": "2026-12-01T20:17:14+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2668,11 +2644,11 @@
       "publication_approved": false
     },
     {
-      "id": "1cbcc868d817fb653053",
-      "title": "‘La Cicciolina,’ Ex-Wife and Collaborator to Jeff Koons, Runs for Mayor of Rome",
-      "url": "https://www.artnews.com/art-news/news/la-cicciolina-jeff-koons-ex-wife-collaborator-mayor-rome-1234808518/",
-      "source": "ARTnews",
-      "published": "2026-12-01T20:17:14+00:00",
+      "id": "758e2b8754b608280995",
+      "title": "‘Vanguardistas’ Celebrates 70+ Women Artists Across 100 Years of Latin American History",
+      "url": "https://www.thisiscolossal.com/2026/12/vanguardistas-latin-american-women-artists-book/",
+      "source": "Colossal",
+      "published": "2026-12-04T16:43:41+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2973,6 +2949,18 @@
       "url": "https://www.thisiscolossal.com/2026/10/everything-twice-cy-kuckenbaker-film/",
       "source": "Colossal",
       "published": "2026-10-30T16:37:54+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "28f300f42b423bacf522",
+      "title": "A Rare, Monumental Fra Bartolommeo Coming to Christie’s May Be Among the Renaissance Master’s Priciest Works",
+      "url": "https://www.artnews.com/art-news/market/fra-bartolommeo-christies-among-renaissance-master-priciest-1234807872/",
+      "source": "ARTnews",
+      "published": "2026-11-30T13:30:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -3921,6 +3909,18 @@
       "url": "https://www.artnews.com/art-news/news/has-the-myth-been-shattered-exhibition-the-broad-la-1234807846/",
       "source": "ARTnews",
       "published": "2026-11-26T15:30:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "cdd5311c0cc1e24d0960",
+      "title": "Author and Artist Edmund de Waal Shares Five Recent Obsessions",
+      "url": "https://www.artnews.com/list/art-in-america/columns/edmund-de-waal-shares-obsessions-1234807790/",
+      "source": "ARTnews",
+      "published": "2026-11-30T16:34:57+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -5092,6 +5092,18 @@
       "publication_approved": false
     },
     {
+      "id": "e2a3f6e4e3aea0ca77c2",
+      "title": "French Athletes Arrested for Running on Ancient Chilean Geoglyph, Expert Doubts Two Famous Vermeers Are by the Dutch Old Master, and More: Morning Links for November 30, 2026",
+      "url": "https://www.artnews.com/art-news/news/french-athletes-arrested-running-ancient-chilean-geoglyph-1234808178/",
+      "source": "ARTnews",
+      "published": "2026-11-30T14:29:03+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "a4883541399f59440f17",
       "title": "French Students Take to the Monuments",
       "url": "https://hyperallergic.com/french-students-take-to-the-monuments/",
@@ -5620,6 +5632,18 @@
       "publication_approved": false
     },
     {
+      "id": "7525d320a38b2f3dafde",
+      "title": "How a Dealer Was Key in Getting the Art Right in the Antic Satire ‘The Gallerist’",
+      "url": "https://www.artnews.com/art-news/issue/how-dealer-art-world-satire-gallerist-natalie-portman-1234807899/",
+      "source": "ARTnews",
+      "published": "2026-11-30T15:07:49+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "c998c17a5d1556bc6231",
       "title": "How do Artworks Acquire Value? New York Art Dealers David Nolan and Anton Svyatsky Weigh In.",
       "url": "https://www.artnews.com/art-news/news/david-nolan-anton-svyatsky-art-week-nyc-2026-1234806643/",
@@ -6141,6 +6165,18 @@
       "url": "https://hyperallergic.com/jordan-poorman-cockers-vision-of-global-indigeneity/",
       "source": "Hyperallergic",
       "published": "2026-11-06T16:56:02+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "297117e6322e42874de4",
+      "title": "Journey Through Taipei with a Curator’s Eye",
+      "url": "https://www.thisiscolossal.com/2026/11/journey-through-taipei-with-a-curators-eye/",
+      "source": "Colossal",
+      "published": "2026-11-30T12:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -7000,6 +7036,18 @@
       "publication_approved": false
     },
     {
+      "id": "727899a3503173848875",
+      "title": "NASA Sends Tony Oursler Embroidered Patch, Light Installation to Space",
+      "url": "https://www.artnews.com/art-news/news/nasa-sends-tony-oursler-artwork-space-1234808172/",
+      "source": "ARTnews",
+      "published": "2026-11-30T14:38:47+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "3dc75730dcea00fd350e",
       "title": "NFL COLOR FIELD Program to Debut With Jammie Holmes Artwork Before First Football Game in France",
       "url": "https://www.artnews.com/art-news/news/nfl-color-field-jammie-holmes-paris-1234803226/",
@@ -7185,6 +7233,18 @@
       "url": "https://hyperallergic.com/olivia-reaveys-impromptu-sensuality/",
       "source": "Hyperallergic",
       "published": "2026-11-17T21:15:03+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "cb8fabc144b16d9392ea",
+      "title": "Omens and Otherworldly Phenomena Fill the 16th-Century ‘Book of Miracles’",
+      "url": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch/",
+      "source": "Colossal",
+      "published": "2026-11-30T16:17:23+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -9789,6 +9849,18 @@
       "url": "https://www.artnews.com/art-news/news/zohran-mamdani-moma-west-african-architecture-kader-attia-1234805397/",
       "source": "ARTnews",
       "published": "2026-11-10T14:41:21+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "970594b689e82199c5e7",
+      "title": "Zona Maco Will Bring Together 200-Plus Galleries for 2027 Edition",
+      "url": "https://www.artnews.com/art-news/market/zona-maco-2027-exhibitor-list-1234808170/",
+      "source": "ARTnews",
+      "published": "2026-11-30T14:43:22+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
