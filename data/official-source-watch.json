@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T21:55:53.161443+00:00",
+  "generated_at": "2026-12-07T03:34:23.213944+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -12,17 +12,17 @@
       "candidates": [
         {
           "title": "Read Full Press Release",
+          "url": "https://www.artbasel.com/stories/art-basel-miami-beach-concludes-its-24th-edition-with-strong-sales-and-widespread-acclaim-for-its-reimagined-showfloor",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Read Full Press Release",
           "url": "https://www.artbasel.com/stories/art-basel-reveals-2026-gold-awardees-at-second-annual-awards-night",
           "status": "institutional_page_link_unverified_date"
         },
         {
           "title": "Read Full Press Release",
           "url": "https://www.artbasel.com/stories/art-basel-unveils-gallery-line-up-for-its-2027-hong-kong-edition",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Read Full Press Release",
-          "url": "https://www.artbasel.com/stories/art-basel-qatar-unveils-reimagined-public-program-for-its-second-edition",
           "status": "institutional_page_link_unverified_date"
         }
       ],
