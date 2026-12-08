@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T05:07:36.921274+00:00",
+  "generated_at": "2026-12-08T18:41:49.394050+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -140,18 +140,18 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Institutionnel Centre Pompidou 2030 28 octobre 2026 Dossier de presse",
-          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/le-centre-pompidou-2030",
+          "title": "Exposition Cezanne et nous 23 septembre 2026 - 17 janvier 2027 Grand Palais | Galerie 3 et 4 Communiqué de presse",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/cezanne-et-nous",
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Avant-première Centre Pompidou Francilien - fabrique de l'art Massy, Île-de-France 12 octobre 2026 Dossier de presse",
-          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/le-centre-pompidou-francilien-fabrique-de-lart",
+          "title": "Exposition Marcel Duchamp. Portrait possible 23 mars – 1 er août 2027 Grand Palais | Galerie 3 et 4 Communiqué de presse",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/marcel-duchamp",
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Institutionnel Le Centre Pompidou annonce les rapporteur·euse·s de la 11e édition des Prix AWARE 2027 Communiqué de presse",
-          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/le-centre-pompidou-annonce-les-rapporteureuses-de-la-11e-edition-des-prix-aware-2027",
+          "title": "Exposition Chagall 6 octobre 2027 - 16 janvier 2028 Grand Palais Communiqué de presse",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/marc-chagall-monteur-dhistoires",
           "status": "institutional_page_link_unverified_date"
         }
       ],
@@ -173,6 +173,11 @@
       "access": "public",
       "status": "reachable",
       "candidates": [
+        {
+          "title": "documenta Art Education Program for D16: Tour Guide Educators Wanted",
+          "url": "https://documenta.de/en/news/kunstvermittlung-bei-der-d16-tour-guide-educators-gesucht",
+          "status": "institutional_page_link_unverified_date"
+        },
         {
           "title": "Fridericianum Maurin Dietrich and Julia Grosse appointed new co-directors of the Fridericianum, Kassel Press",
           "url": "https://documenta.de/en/news/new-directors-fridericianum",
@@ -216,11 +221,6 @@
         {
           "title": "documenta documenta archiv Fabrizio Plessi (1940–2026)",
           "url": "https://documenta.de/en/news/fabrizio-plessi-1940-2026",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "documenta archiv Goethe-Fellowship 2026: Alexandra Zidariu",
-          "url": "https://documenta.de/en/news/goethe-fellowship-2026-alexandra-zidariu",
           "status": "institutional_page_link_unverified_date"
         }
       ],
@@ -330,9 +330,20 @@
       "url": "https://www.labiennale.org/en/news",
       "region": "ITALY",
       "access": "public",
-      "status": "failed",
-      "candidates": [],
-      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "reachable",
+      "candidates": [
+        {
+          "title": "Exhibitions and activities",
+          "url": "https://www.labiennale.org/en/asac/exhibitions-and-activities",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Virtual Exhibitions",
+          "url": "https://www.labiennale.org/en/asac/virtual-exhibitiions",
+          "status": "institutional_page_link_unverified_date"
+        }
+      ],
+      "page_title": "News"
     },
     {
       "name": "Tate",
