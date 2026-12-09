@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T18:41:49.394050+00:00",
+  "generated_at": "2026-12-09T04:51:32.653792+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -234,6 +234,16 @@
       "status": "reachable",
       "candidates": [
         {
+          "title": "Type: story Category: Press Release A Champion Result: DeLorenzo Sale Achieves $10M, 100% Sold at Sotheby's",
+          "url": "https://www.sothebys.com/articles/a-champion-result-delorenzo-sale-achieves-10m-100-sold-at-sothebys",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Type: story Category: Press Release Les Lalanne Rule the Concrete Jungle: $41.6M Sale Caps Record $133.4M Year at Sotheby's",
+          "url": "https://www.sothebys.com/articles/les-lalanne-rule-the-concrete-jungle-41-6m-sale-caps-record-133-4m-year-at-sothebys",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Type: story Category: Press Release Sotheby's Collectors' Week in Abu Dhabi Now Open",
           "url": "https://www.sothebys.com/en/articles/sothebys-collectors-week-in-abu-dhabi-now-open",
           "status": "institutional_page_link_unverified_date"
@@ -271,16 +281,6 @@
         {
           "title": "Type: story Category: Press Release Sotheby's Sales of Contemporary Art Realizes $378.7M | More than Double November 2025",
           "url": "https://www.sothebys.com/articles/sothebys-sales-of-contemporary-art-realizes-378-7m-more-than-double-november-2025",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Van Gogh's Châtaigniers en fleurs - Agreement Reached Ahead of 18 November Sale",
-          "url": "https://www.sothebys.com/articles/van-goghs-chataigniers-en-fleurs-agreement-reached-ahead-of-18-november-sale",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Sotheby's Reveals All of the Art Heading to Abu Dhabi Auction this December",
-          "url": "https://www.sothebys.com/articles/sothebys-reveals-all-of-the-art-heading-to-abu-dhabi-auction-this-december",
           "status": "institutional_page_link_unverified_date"
         }
       ],
