@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 863,
+  "count": 874,
   "possible_duplicates": 2,
   "items": [
     {
@@ -16,12 +16,48 @@
       "publication_approved": false
     },
     {
+      "id": "cc6d2ce76323d05e07de",
+      "title": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
+      "url": "https://www.artnews.com/art-news/news/mark-leckey-british-pavilion-2028-venice-biennale-1234810078/",
+      "source": "ARTnews",
+      "published": "2026-12-09T15:55:59+00:00",
+      "priority_score": 10,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3f083f55bf10622f5f6d",
+      "title": "Mark Leckey Selected to Represent Britain at 2028 Venice Biennale, Frank Miller, Legendary Comic-Book Creator, Has Died at 69, and More: Morning Links for December 9, 2026",
+      "url": "https://www.artnews.com/art-news/news/frank-miller-comic-book-creator-died-at-69-morning-links-1234810082/",
+      "source": "ARTnews",
+      "published": "2026-12-09T14:25:00+00:00",
+      "priority_score": 10,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "dfe8b444b4334e565680",
       "title": "The Toronto Biennial Keeps the Beat, Nearly In Time",
       "url": "https://www.artnews.com/art-news/reviews/things-fall-apart-toronoto-biennial-1234808659/",
       "source": "ARTnews",
       "published": "2026-12-08T20:28:55+00:00",
       "priority_score": 10,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "d3b7ce550d3e67875608",
+      "title": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
+      "url": "https://www.artnews.com/art-news/market/princess-diana-revenge-dress-sothebys-record-fashion-1234810113/",
+      "source": "ARTnews",
+      "published": "2026-12-09T17:58:16+00:00",
+      "priority_score": 9,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -100,11 +136,11 @@
       "publication_approved": false
     },
     {
-      "id": "fedc4901b6eef76f03f8",
-      "title": "El Anatsui, Ugo Rondinone, and Monika Sosnowska Among 12 New Monumental Public Commissions for Riyadh",
-      "url": "https://www.artnews.com/art-news/news/riyadh-commissions-el-anatsui-ugo-rondinone-1234809841/",
+      "id": "794c65f9fede2137e5d8",
+      "title": "Findings at 1,500-Year-Old Royal Tombs and Burial Pit in Guatemala Hint at ‘Hostile Takeover’ of the Maya",
+      "url": "https://www.artnews.com/art-news/news/intact-royal-tombs-discovery-guatemala-cremation-pit-1234809852/",
       "source": "ARTnews",
-      "published": "2026-12-08T18:14:31+00:00",
+      "published": "2026-12-08T20:48:38+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -112,11 +148,11 @@
       "publication_approved": false
     },
     {
-      "id": "794c65f9fede2137e5d8",
-      "title": "Findings at 1,500-Year-Old Royal Tombs and Burial Pit in Guatemala Hint at ‘Hostile Takeover’ of the Maya",
-      "url": "https://www.artnews.com/art-news/news/intact-royal-tombs-discovery-guatemala-cremation-pit-1234809852/",
+      "id": "86b00b17c4e72ae17597",
+      "title": "Jean-Michel Basquiat Biopic ‘Samo Lives’ Lands at Indie Film Studio Neon",
+      "url": "https://www.artnews.com/art-news/news/jean-michel-basquiat-biopic-samo-lives-neon-1234810100/",
       "source": "ARTnews",
-      "published": "2026-12-08T20:48:38+00:00",
+      "published": "2026-12-09T16:57:17+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -148,6 +184,18 @@
       "publication_approved": false
     },
     {
+      "id": "785517009add769ab095",
+      "title": "Marine Le Pen Vows to Remove New Stained-Glass Windows in Notre-Dame if Elected President",
+      "url": "https://www.artnews.com/art-news/news/marine-le-pen-restore-19th-century-original-stained-glass-notre-dame-1234810063/",
+      "source": "ARTnews",
+      "published": "2026-12-09T18:03:20+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "8adeb31eae9af85ac30d",
       "title": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
       "url": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/",
@@ -160,11 +208,11 @@
       "publication_approved": false
     },
     {
-      "id": "c7a64cfd6f241c0e2efe",
-      "title": "NASA’s Nancy Grace Roman Telescope Unveils Its First Billion-Pixel Images of Space",
-      "url": "https://www.thisiscolossal.com/2026/12/nasa-nancy-grace-roman-telescope-first-images/",
-      "source": "Colossal",
-      "published": "2026-12-08T16:43:26+00:00",
+      "id": "bb34cf3a5cfe0ca94e64",
+      "title": "Munich’s Pinakothek Hangs an Empty Frame Where a Contested Picasso Painting Should Be",
+      "url": "https://www.artnews.com/art-news/news/pinakothek-munich-picasso-madame-soler-1234810102/",
+      "source": "ARTnews",
+      "published": "2026-12-09T18:06:28+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -184,11 +232,11 @@
       "publication_approved": false
     },
     {
-      "id": "15bb563d6c7e7ae22808",
-      "title": "Pioneer Works Founder Dustin Yellin Pledges to Give $85,000 Palantir Fee to Charity",
-      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-dustin-yellin-fee-charity-1234809830/",
+      "id": "f8d2b554f9ee86dc0a22",
+      "title": "Netflix’s Basquiat Documentary Doesn’t Want You to Know the Full Truth",
+      "url": "https://www.artnews.com/art-news/reviews/netflix-basquiat-documentary-jean-michel-review-1234809894/",
       "source": "ARTnews",
-      "published": "2026-12-08T18:05:34+00:00",
+      "published": "2026-12-09T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -208,11 +256,11 @@
       "publication_approved": false
     },
     {
-      "id": "43cfa5ad96a321e22a61",
-      "title": "Ratur’s Monumental Still-Life Murals Nod to Nature, Place, and Cultural Identity",
-      "url": "https://www.thisiscolossal.com/2026/12/ratur-monumental-still-life-murals/",
-      "source": "Colossal",
-      "published": "2026-12-08T17:17:43+00:00",
+      "id": "838415fbfc188e0e66e3",
+      "title": "Takashi Murakami Debuts New Watch Brand Time Objects With ‘Skull Flowers’ Tourbillon",
+      "url": "https://www.artnews.com/art-news/news/takashi-murakami-watch-brand-time-objects-1234809950/",
+      "source": "ARTnews",
+      "published": "2026-12-08T20:45:13+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -220,11 +268,11 @@
       "publication_approved": false
     },
     {
-      "id": "838415fbfc188e0e66e3",
-      "title": "Takashi Murakami Debuts New Watch Brand Time Objects With ‘Skull Flowers’ Tourbillon",
-      "url": "https://www.artnews.com/art-news/news/takashi-murakami-watch-brand-time-objects-1234809950/",
-      "source": "ARTnews",
-      "published": "2026-12-08T20:45:13+00:00",
+      "id": "16d072516cded9a20ef9",
+      "title": "The 2026 Northern Lights Photographer of the Year Winners Capture a World Aglow",
+      "url": "https://www.thisiscolossal.com/2026/12/2026-northern-lights-photographer-of-the-year-winners/",
+      "source": "Colossal",
+      "published": "2026-12-09T15:59:57+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -244,11 +292,11 @@
       "publication_approved": false
     },
     {
-      "id": "d073b18a0a66e4baa6fe",
-      "title": "Through Ethereal Paintings, Ian Beck Balances Dappled Light and Soft Shadows",
-      "url": "https://www.thisiscolossal.com/2026/12/ian-beck-paintings/",
-      "source": "Colossal",
-      "published": "2026-12-07T23:01:30+00:00",
+      "id": "63511a0b4ded512913fe",
+      "title": "The Defining Artworks of 2026",
+      "url": "https://www.artnews.com/list/art-news/news/2026-defining-artworks-1234809482/",
+      "source": "ARTnews",
+      "published": "2026-12-09T12:41:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -256,11 +304,11 @@
       "publication_approved": false
     },
     {
-      "id": "39136595e372dd1d2f29",
-      "title": "Trump Plans to Spend $300 Million TikTok Settlement on Triumphal Arch, Ballroom and Other Construction Projects",
-      "url": "https://www.artnews.com/art-news/news/trump-plans-spend-300-million-tiktok-settlement-interiors-1234809807/",
+      "id": "1ce36a70646c5e07e2b9",
+      "title": "The Pollock-Krasner Foundation’s 2026 Grants, Totaling $2.5 M., Recognize Judith Bernstein and Taryn Simon with Namesake Awards",
+      "url": "https://www.artnews.com/art-news/news/the-pollock-krasner-foundations-2026-grants-totaling-2-5-m-recognize-judith-bernstein-and-taryn-simon-with-namesake-awards-1234809595/",
       "source": "ARTnews",
-      "published": "2026-12-08T18:13:24+00:00",
+      "published": "2026-12-09T15:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -285,6 +333,18 @@
       "url": "https://www.artnews.com/art-news/news/pipilotti-rist-wins-mit-arts-award-1234806214/",
       "source": "ARTnews",
       "published": "2026-11-16T20:37:01+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "cdec74da274c4a48c6f0",
+      "title": "Your Winter Guide: 19 Art World Highlights Not to Miss",
+      "url": "https://www.artnews.com/list/art-in-america/columns/winter-guide-art-world-datebook-1234809732/",
+      "source": "ARTnews",
+      "published": "2026-12-09T15:39:35+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -496,11 +556,11 @@
       "publication_approved": false
     },
     {
-      "id": "c3f23f553dd4da94571b",
-      "title": "Ex-Christie’s Head Guillaume Cerutti Reportedly Got a $5.7 M. Payout On His Way Out the Door",
-      "url": "https://www.artnews.com/art-news/news/christies-guillaume-cerutti-payout-1234809470/",
+      "id": "fedc4901b6eef76f03f8",
+      "title": "El Anatsui, Ugo Rondinone, and Monika Sosnowska Among 12 New Monumental Public Commissions for Riyadh",
+      "url": "https://www.artnews.com/art-news/news/riyadh-commissions-el-anatsui-ugo-rondinone-1234809841/",
       "source": "ARTnews",
-      "published": "2026-12-07T17:20:04+00:00",
+      "published": "2026-12-08T18:14:31+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -508,11 +568,11 @@
       "publication_approved": false
     },
     {
-      "id": "223892f213c5aff27e74",
-      "title": "Is the Left Finally Funny?",
-      "url": "https://www.artnews.com/art-in-america/features/trump-epstien-secret-handshake-guerilla-gold-statues-1234809202/",
+      "id": "c3f23f553dd4da94571b",
+      "title": "Ex-Christie’s Head Guillaume Cerutti Reportedly Got a $5.7 M. Payout On His Way Out the Door",
+      "url": "https://www.artnews.com/art-news/news/christies-guillaume-cerutti-payout-1234809470/",
       "source": "ARTnews",
-      "published": "2026-12-06T10:00:00+00:00",
+      "published": "2026-12-07T17:20:04+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -556,6 +616,18 @@
       "publication_approved": false
     },
     {
+      "id": "c7a64cfd6f241c0e2efe",
+      "title": "NASA’s Nancy Grace Roman Telescope Unveils Its First Billion-Pixel Images of Space",
+      "url": "https://www.thisiscolossal.com/2026/12/nasa-nancy-grace-roman-telescope-first-images/",
+      "source": "Colossal",
+      "published": "2026-12-08T16:43:26+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "d9b5313f49bbe986d50b",
       "title": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
       "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
@@ -568,11 +640,35 @@
       "publication_approved": false
     },
     {
+      "id": "15bb563d6c7e7ae22808",
+      "title": "Pioneer Works Founder Dustin Yellin Pledges to Give $85,000 Palantir Fee to Charity",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-dustin-yellin-fee-charity-1234809830/",
+      "source": "ARTnews",
+      "published": "2026-12-08T18:05:34+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "fa8fc047046c90200fb5",
       "title": "Pioneer Works’s ‘Unacceptable’ Palantir Party Denounced by Dozens of Artists in Open Letter",
       "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-party-artists-open-letter-1234809456/",
       "source": "ARTnews",
       "published": "2026-12-07T15:56:35+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "43cfa5ad96a321e22a61",
+      "title": "Ratur’s Monumental Still-Life Murals Nod to Nature, Place, and Cultural Identity",
+      "url": "https://www.thisiscolossal.com/2026/12/ratur-monumental-still-life-murals/",
+      "source": "Colossal",
+      "published": "2026-12-08T17:17:43+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -609,6 +705,30 @@
       "url": "https://www.artnews.com/art-news/news/smithsonian-submits-slate-of-board-replacements-to-congress-1234809650/",
       "source": "ARTnews",
       "published": "2026-12-07T22:02:51+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "d073b18a0a66e4baa6fe",
+      "title": "Through Ethereal Paintings, Ian Beck Balances Dappled Light and Soft Shadows",
+      "url": "https://www.thisiscolossal.com/2026/12/ian-beck-paintings/",
+      "source": "Colossal",
+      "published": "2026-12-07T23:01:30+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "39136595e372dd1d2f29",
+      "title": "Trump Plans to Spend $300 Million TikTok Settlement on Triumphal Arch, Ballroom and Other Construction Projects",
+      "url": "https://www.artnews.com/art-news/news/trump-plans-spend-300-million-tiktok-settlement-interiors-1234809807/",
+      "source": "ARTnews",
+      "published": "2026-12-08T18:13:24+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1185,18 +1305,6 @@
       "url": "https://www.artnews.com/art-news/news/marble-torso-sothebys-roman-antiquity-record-magnum-opus-1234803482/",
       "source": "ARTnews",
       "published": "2026-10-22T14:50:40+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "9a232f962c5848a48d54",
-      "title": "Andy Warhol Foundation Awards Over $1 M. in Grants to 31 Arts Writers",
-      "url": "https://www.artnews.com/art-news/news/andy-warhol-foundation-arts-writer-grants-2026-1234808610/",
-      "source": "ARTnews",
-      "published": "2026-12-02T18:34:09+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1912,6 +2020,18 @@
       "publication_approved": false
     },
     {
+      "id": "223892f213c5aff27e74",
+      "title": "Is the Left Finally Funny?",
+      "url": "https://www.artnews.com/art-in-america/features/trump-epstien-secret-handshake-guerilla-gold-statues-1234809202/",
+      "source": "ARTnews",
+      "published": "2026-12-06T10:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "3e5ac58aeaf5eeeb7d08",
       "title": "Joost Vandebrug’s Enigmatic Photo-Emulsion Transfers Capture the Slipperiness of Memory",
       "url": "https://www.thisiscolossal.com/2026/12/joost-vandebrug-photography-emulsion-transfers-landscapes-memory/",
@@ -2044,18 +2164,6 @@
       "publication_approved": false
     },
     {
-      "id": "9a7978f249502fc0371d",
-      "title": "Michael Caine, Actor and Art Collector, Has Died at 93",
-      "url": "https://www.artnews.com/art-news/news/michael-caine-actor-art-collector-died-93-1234808608/",
-      "source": "ARTnews",
-      "published": "2026-12-02T18:38:09+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "0c44d645721823375f1d",
       "title": "Michelangelo’s Secret to Vibrant Colors of the Sistine Chapel Revealed, Sydney’s New Powerhouse Museum to Open Amid Controversy, and More: Morning Links for November 4, 2026",
       "url": "https://www.artnews.com/art-news/news/michelangelo-secret-to-vibrant-colors-of-the-sistine-chapel-1234804638/",
@@ -2181,18 +2289,6 @@
       "url": "https://www.artnews.com/art-news/news/newark-museum-of-art-david-drake-ownership-transfer-1234805709/",
       "source": "ARTnews",
       "published": "2026-11-12T17:57:59+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "3d23bdc77d98f7d09276",
-      "title": "Nicola Delicately Carves Plump Pigeons and Peppy Parrots from Magnolia Wood",
-      "url": "https://www.thisiscolossal.com/2026/12/nicola-carved-wood-bird-sculptures/",
-      "source": "Colossal",
-      "published": "2026-12-02T15:46:22+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -3573,6 +3669,18 @@
       "url": "https://www.artnews.com/art-news/artists/andrea-bowers-salutes-hidden-climate-change-activists-1980s-1234804684/",
       "source": "ARTnews",
       "published": "2026-11-04T22:07:45+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "9a232f962c5848a48d54",
+      "title": "Andy Warhol Foundation Awards Over $1 M. in Grants to 31 Arts Writers",
+      "url": "https://www.artnews.com/art-news/news/andy-warhol-foundation-arts-writer-grants-2026-1234808610/",
+      "source": "ARTnews",
+      "published": "2026-12-02T18:34:09+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -7084,6 +7192,18 @@
       "publication_approved": false
     },
     {
+      "id": "9a7978f249502fc0371d",
+      "title": "Michael Caine, Actor and Art Collector, Has Died at 93",
+      "url": "https://www.artnews.com/art-news/news/michael-caine-actor-art-collector-died-93-1234808608/",
+      "source": "ARTnews",
+      "published": "2026-12-02T18:38:09+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "e851b243b6fd2f62b84d",
       "title": "Miquel Navarro, Sculptor of Cities Real and Imagined, Dies at 81",
       "url": "https://hyperallergic.com/miquel-navarro-sculptor-of-cities-real-and-imagined-dies-at-81/",
@@ -7413,6 +7533,18 @@
       "url": "https://www.artnews.com/art-news/news/massey-klein-gallery-closes-1234802982/",
       "source": "ARTnews",
       "published": "2026-10-19T18:24:24+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3d23bdc77d98f7d09276",
+      "title": "Nicola Delicately Carves Plump Pigeons and Peppy Parrots from Magnolia Wood",
+      "url": "https://www.thisiscolossal.com/2026/12/nicola-carved-wood-bird-sculptures/",
+      "source": "Colossal",
+      "published": "2026-12-02T15:46:22+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
