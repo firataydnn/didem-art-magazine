@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T10:29:35.340745+00:00",
+  "generated_at": "2026-12-11T05:57:16.515042+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -234,6 +234,16 @@
       "status": "reachable",
       "candidates": [
         {
+          "title": "Type: story Category: Press Release Sotheby's Second Edition of Collectors' Week in Abu Dhabi Draws to a Close",
+          "url": "https://www.sothebys.com/articles/sothebys-second-edition-of-collectors-week-in-abu-dhabi-draws-to-a-close",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Type: story Category: Press Release Record Night for Old Masters at Sotheby's London",
+          "url": "https://www.sothebys.com/articles/record-night-for-old-masters-at-sothebys-london",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Type: story Category: Press Release Princess Diana's \"Revenge Dress\" Soars to $7.2 Million at Sotheby's New York | Sold to an Institution",
           "url": "https://www.sothebys.com/articles/princess-dianas-revenge-dress-soars-to-7-2-million-at-sothebys-new-york-sold-to-an-institution",
           "status": "institutional_page_link_unverified_date"
@@ -271,16 +281,6 @@
         {
           "title": "Type: story Category: Press Release Les Lalanne Take Over the Breuer: Sotheby's Announces First-Ever Dedicated Auction",
           "url": "https://www.sothebys.com/articles/les-lalanne-take-over-the-breuer-sothebys-announces-first-ever-dedicated-auction",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Sotheby’s New York Marquee Auctions Key Takeaways",
-          "url": "https://www.sothebys.com/articles/sothebys-new-york-marquee-auctions-key-takeaways",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Pioneering 20th-Century Design Dealer Anthony DeLorenzo's Collection Comes to Sotheby's",
-          "url": "https://www.sothebys.com/articles/pioneering-20th-century-design-dealer-anthony-delorenzos-collection-comes-to-sothebys",
           "status": "institutional_page_link_unverified_date"
         }
       ],
@@ -368,6 +368,11 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
+          "title": "Simeon Barclay wins Turner Prize 2026",
+          "url": "https://www.tate.org.uk/press/press-releases/simeon-barclay-wins-turner-prize-2026",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Tate Modern announces Monet-inspired menu by chef Henry Harris",
           "url": "https://www.tate.org.uk/press/press-releases/tate-modern-announces-monet-inspired-menu-by-chef-henry-harris",
           "status": "institutional_page_link_unverified_date"
@@ -395,11 +400,6 @@
         {
           "title": "Tate Publishing Releases Not Over Yet: A new zine captures the photographs, flyers and collective energy of Britain’s rave and club culture in the 1990s",
           "url": "https://www.tate.org.uk/press/press-releases/tate-publishing-releases-not-over-yet",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "New Tate Publication Captures the Creative Energy of the 1990 s",
-          "url": "https://www.tate.org.uk/press/press-releases/new-tate-publication-captures-the-creative-energy-of-the-1990s",
           "status": "institutional_page_link_unverified_date"
         }
       ],
