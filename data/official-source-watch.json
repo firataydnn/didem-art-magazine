@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T05:57:16.515042+00:00",
+  "generated_at": "2026-12-11T23:41:43.960779+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -130,11 +130,6 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Œuvres de la collection",
-          "url": "https://www.centrepompidou.fr/fr/recherche/oeuvres?display=Grid",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
           "title": "English Press Area",
           "url": "https://www.centrepompidou.fr/en/offer-to-professionals/press-area",
           "status": "institutional_page_link_unverified_date"
@@ -145,13 +140,18 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Exposition Marcel Duchamp. Portrait possible 23 mars – 1 er août 2027 Grand Palais | Galerie 3 et 4 Communiqué de presse",
+          "title": "Exposition Marcel Duchamp. Portrait possible 24 mars – 1 er août 2027 Grand Palais | Galerie 3 et 4 Communiqué de presse",
           "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/marcel-duchamp",
           "status": "institutional_page_link_unverified_date"
         },
         {
           "title": "Exposition Chagall 6 octobre 2027 - 16 janvier 2028 Grand Palais Communiqué de presse",
           "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/marc-chagall-monteur-dhistoires",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Exposition Louise Bourgeois, extrême tension Dessins et gravures 20 octobre 2026 - 21 février 2027 Bibliothèque nationale de France | Site Richelieu Communiqué ",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/louise-bourgeois",
           "status": "institutional_page_link_unverified_date"
         }
       ],
@@ -353,11 +353,6 @@
       "status": "reachable",
       "candidates": [
         {
-          "title": "Exhibitions And Displays",
-          "url": "https://www.tate.org.uk/whats-on?date_range=from_now&event_type=display&event_type=exhibition&source=nav",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
           "title": "Exhibitions Frida: The Making of an Icon Tate Modern Until 3 Jan 2027 FREE FOR MEMBERS",
           "url": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
           "status": "institutional_page_link_unverified_date"
@@ -400,6 +395,11 @@
         {
           "title": "Tate Publishing Releases Not Over Yet: A new zine captures the photographs, flyers and collective energy of Britain’s rave and club culture in the 1990s",
           "url": "https://www.tate.org.uk/press/press-releases/tate-publishing-releases-not-over-yet",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "New Tate Publication Captures the Creative Energy of the 1990 s",
+          "url": "https://www.tate.org.uk/press/press-releases/new-tate-publication-captures-the-creative-energy-of-the-1990s",
           "status": "institutional_page_link_unverified_date"
         }
       ],
