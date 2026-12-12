@@ -2,6 +2,45 @@
   "schema": 1,
   "items": [
     {
+      "id": "7865bcceb4e7bc17c032",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
+      "url": "https://www.artnews.com/art-in-america/features/stephen-shore-unhinged-mental-image-nypl-1234810360/",
+      "published": "2026-12-11T23:22:05+00:00",
+      "summary": "“I’m sure there are some people who are too polite to say you’re nuts ” Shore told the audience.",
+      "discovered": "2026-12-12T20:51:32.157988+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "2983ec64726bb091ebf9",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Germany’s Federal Government Returns Nazi-Looted Drawing to Original Owners’ Heirs",
+      "url": "https://www.artnews.com/art-news/news/germany-returns-nazi-looted-drawing-to-heirs-berlin-dealer-1234810447/",
+      "published": "2026-12-11T23:00:10+00:00",
+      "summary": "The drawing’s original owner was forced to sell it during the Nazi era",
+      "discovered": "2026-12-12T20:51:32.157988+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "243920ec79317a1bad3d",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
+      "url": "https://www.artnews.com/art-news/market/saber-sale-sothebys-doubts-napoleon-attribution-1234810452/",
+      "published": "2026-12-11T22:51:53+00:00",
+      "summary": "The auction house affirms Napoleon Bonaparte took the saber on the Battle of Marengo in 1800, but it sold for $3.4 million with fees, bellow a $5.39 million \"price upon request.\"",
+      "discovered": "2026-12-12T20:51:32.157988+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "e556a310c884e2e5e564",
       "source": "ARTnews",
       "category": "sanat-basini",
