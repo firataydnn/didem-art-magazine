@@ -1,8 +1,32 @@
 {
   "schema": 1,
-  "count": 902,
+  "count": 913,
   "possible_duplicates": 2,
   "items": [
+    {
+      "id": "66f195037005b880f18a",
+      "title": "The Most Expensive Works by Paul Cezanne Ever Sold at Auction",
+      "url": "https://www.artnews.com/list/art-news/artists/paul-cezanne-most-expensive-works-ever-auctioned-1234809632/",
+      "source": "ARTnews",
+      "published": "2026-12-14T10:00:00+00:00",
+      "priority_score": 10,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "999394bfbf43ff093f0c",
+      "title": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
+      "url": "https://www.artnews.com/art-news/market/sothebys-achieves-record-design-total-with-276-7-m-2026-1234810620/",
+      "source": "ARTnews",
+      "published": "2026-12-14T21:14:54+00:00",
+      "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
     {
       "id": "bfb20c886cab9568a176",
       "title": "Fidelis Joseph Wins 2027 Frieze Los Angeles Impact Prize: Industry Moves for December 10, 2026",
@@ -16,11 +40,23 @@
       "publication_approved": false
     },
     {
-      "id": "8e222e07501b09c2ffe4",
-      "title": "Christie’s Reports Record $8.5 B. in Sales in 2026 as Art Market Recovery Gains Ground",
-      "url": "https://www.artnews.com/art-news/market/christies-2026-year-end-sales-results-art-market-recovery-1234810296/",
+      "id": "02baac6842630311aa7e",
+      "title": "Andrea Carlson Challenges Historical Narratives and Landscapes in ‘A Constant Sky’",
+      "url": "https://www.thisiscolossal.com/2026/12/andrea-carlson-a-constant-sky-paintings/",
+      "source": "Colossal",
+      "published": "2026-12-14T19:02:21+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "31595247fdcdecfd70a4",
+      "title": "Beeple’s Next Generation of Robots Just Wants You to Feel Good About Yourself",
+      "url": "https://www.artnews.com/art-news/market/beeple-regular-humans-robots-art-basel-qatar-2027-1234810504/",
       "source": "ARTnews",
-      "published": "2026-12-11T10:00:00+00:00",
+      "published": "2026-12-14T12:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -40,6 +76,42 @@
       "publication_approved": false
     },
     {
+      "id": "677b19448778236e945a",
+      "title": "Guggenheim Abu Dhabi Used Valuable Resources at the Expense of the Brand, Bayeux Tapestry Fuels Plans to Forensically Test William the Conqueror’s Remains, and More:Morning Links for December 14, 2026",
+      "url": "https://www.artnews.com/art-news/news/art-news-morning-links-for-december-14-2026-1234810573/",
+      "source": "ARTnews",
+      "published": "2026-12-14T13:30:00+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "2860f66b7d342a722872",
+      "title": "In an Era of Digital Abundance and AI, ‘Analog’ Follows the Photographers Returning to Film",
+      "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
+      "source": "Colossal",
+      "published": "2026-12-14T22:48:00+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "f1c6eb15e561bb25a1d7",
+      "title": "Incoming House Sub-Committee Chair: ‘No Question’ Democrats Will Hold Hearings on Smithsonian Interference",
+      "url": "https://www.artnews.com/art-news/news/democrats-congress-hearings-smithsonian-1234810577/",
+      "source": "ARTnews",
+      "published": "2026-12-14T17:48:34+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "47cfdc84248b8bffc072",
       "title": "Laura Hoptman Wins CCS Bard’s 2027 Audrey Irmas Award for Curatorial Excellence",
       "url": "https://www.artnews.com/art-news/news/laura-hoptman-winner-2027-audrey-irmas-award-ccs-bard-1234806705/",
@@ -52,11 +124,11 @@
       "publication_approved": false
     },
     {
-      "id": "b206f07d5fdada930bd0",
-      "title": "Lubaina Himid Installation Vandalized, Christie’s Closing 2026 with $8.6 B. Global Sales, Pierre-Olivier Costa Ousted from Marseille Museum, and More: Morning Links for December 11, 2026",
-      "url": "https://www.artnews.com/art-news/news/lubaina-himid-art-vandalized-pierre-olivier-costa-ousted-1234810352/",
+      "id": "e11e6dbc9797b023d4f5",
+      "title": "New Louvre Director Takes to ‘60 Minutes’ to Talk Security Upgrades As He Trots the Globe to Raise Funds",
+      "url": "https://www.artnews.com/art-news/news/louvre-director-60-minutes-security-upgrades-interview-1234810578/",
       "source": "ARTnews",
-      "published": "2026-12-11T15:30:00+00:00",
+      "published": "2026-12-14T17:37:01+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -64,11 +136,23 @@
       "publication_approved": false
     },
     {
-      "id": "e56c1e537b7b050c1681",
-      "title": "The Memphis Art Museum Has Opened Its Remarkable New Herzog & de Meuron–Designed Home. It’s Time for a Visit.",
-      "url": "https://www.artnews.com/art-news/reviews/memphis-art-museum-new-campus-opening-1234810011/",
+      "id": "49c34599abf1bc32cd00",
+      "title": "Senate Democrats Say They Will Investigate Trump’s Use of $300 M. TikTok Fund to Pay for Triumphal Arch",
+      "url": "https://www.artnews.com/art-news/news/senate-democrats-investigate-trump-arch-1234810601/",
       "source": "ARTnews",
-      "published": "2026-12-11T13:45:00+00:00",
+      "published": "2026-12-14T20:50:43+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "450befa29a1caeb8ed00",
+      "title": "Submerged Bronze Age Structures Found off the Mediterranean Coast in Israel",
+      "url": "https://www.artnews.com/art-news/news/submerged-bronze-age-structures-found-mediterranean-coast-1234810593/",
+      "source": "ARTnews",
+      "published": "2026-12-14T19:02:03+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -81,6 +165,18 @@
       "url": "https://www.artnews.com/art-news/news/pipilotti-rist-wins-mit-arts-award-1234806214/",
       "source": "ARTnews",
       "published": "2026-11-16T20:37:01+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3c4ebf2b690b0840154c",
+      "title": "Visit the Planet’s Most Striking Terrain with the Landscape Photographer of the Year",
+      "url": "https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest/",
+      "source": "Colossal",
+      "published": "2026-12-14T14:48:16+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -172,18 +268,6 @@
       "publication_approved": false
     },
     {
-      "id": "59c778c09259114c1aa3",
-      "title": "Phillips Stages Priciest U.S. Watch Auction Ever, at $110.1 M., Led by an F.P.Journe That Fetched $8.8 M.",
-      "url": "https://www.artnews.com/art-news/market/phillips-stages-priciest-watch-auction-ever-1234809516/",
-      "source": "ARTnews",
-      "published": "2026-12-07T19:15:36+00:00",
-      "priority_score": 6,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "63d206de05b539e937cd",
       "title": "Sotheby’s Hedreen Auction Proceeds Will Repay Loan, Not Fund University Museum: Report",
       "url": "https://www.artnews.com/art-news/news/sothebys-hedreen-auction-proceeds-will-repay-loan-not-fund-university-museum-report-1234805958/",
@@ -225,18 +309,6 @@
       "url": "https://www.artnews.com/art-news/news/weekend-protests-paris-raise-question-early-art-basel-clos-1234803470/",
       "source": "ARTnews",
       "published": "2026-10-22T12:28:42+00:00",
-      "priority_score": 6,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "62823894551daac26b35",
-      "title": "Why Collector Catherine Petitgas Launched Mexico’s First International Biennial",
-      "url": "https://www.artnews.com/art-news/news/catherine-petitgas-bienal-de-yucatan-interview-1234809625/",
-      "source": "ARTnews",
-      "published": "2026-12-07T21:19:02+00:00",
       "priority_score": 6,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -292,59 +364,11 @@
       "publication_approved": false
     },
     {
-      "id": "edec4f4c3464713bd763",
-      "title": "Before the Palantir Party, Pioneer Works’s Dustin Yellin Spent a Decade Courting Silicon Valley",
-      "url": "https://www.artnews.com/art-news/news/palantir-party-pioneer-workss-dustin-yellin-silicon-valley-1234810385/",
+      "id": "8e222e07501b09c2ffe4",
+      "title": "Christie’s Reports Record $8.5 B. in Sales in 2026 as Art Market Recovery Gains Ground",
+      "url": "https://www.artnews.com/art-news/market/christies-2026-year-end-sales-results-art-market-recovery-1234810296/",
       "source": "ARTnews",
-      "published": "2026-12-11T15:52:06+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "7ea90010f267188bef09",
-      "title": "Billionaire Philanthropist MacKenzie Scott Gifts $1.5 M. to Another Indigenous Arts Museum",
-      "url": "https://www.artnews.com/art-news/news/mackenzie-scott-tomaquag-museum-gift-1234809541/",
-      "source": "ARTnews",
-      "published": "2026-12-07T19:28:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "a1264170d92871f17fba",
-      "title": "Chris Wolston’s Cheeky Wicker Chairs Have a Flair for Drama",
-      "url": "https://www.thisiscolossal.com/2026/12/chris-wolston-wicker-chairs/",
-      "source": "Colossal",
-      "published": "2026-12-10T21:39:22+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "8e7d966d341ea3cded1b",
-      "title": "Christina Keith’s ‘Ancestral Inheritance’ Superimposes Vivid Portraits Atop Astral Maps",
-      "url": "https://www.thisiscolossal.com/2026/12/christina-keith-ancestral-inheritance-paintings/",
-      "source": "Colossal",
-      "published": "2026-12-11T16:13:43+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "730c57a2cc8f893558e2",
-      "title": "Emmanuel Macron Fires President of Marseille’s MuCEM After Official Investigations Put the Institution ‘at Risk’",
-      "url": "https://www.artnews.com/art-news/news/emmanuel-macron-fires-president-marseilles-mucem-museum-1234810421/",
-      "source": "ARTnews",
-      "published": "2026-12-11T19:16:50+00:00",
+      "published": "2026-12-11T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -364,35 +388,11 @@
       "publication_approved": false
     },
     {
-      "id": "651abb5812d968d4fbb6",
-      "title": "Gold Ritual Offerings Made by Indigenous Musica People Revealed to Have Been Made by Multiple People Over Generations",
-      "url": "https://www.artnews.com/art-news/news/gold-ritual-offerings-indigenous-musica-people-discovery-1234810278/",
+      "id": "b206f07d5fdada930bd0",
+      "title": "Lubaina Himid Installation Vandalized, Christie’s Closing 2026 with $8.6 B. Global Sales, Pierre-Olivier Costa Ousted from Marseille Museum, and More: Morning Links for December 11, 2026",
+      "url": "https://www.artnews.com/art-news/news/lubaina-himid-art-vandalized-pierre-olivier-costa-ousted-1234810352/",
       "source": "ARTnews",
-      "published": "2026-12-10T20:52:29+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "1c7ecc5d35a71dd13227",
-      "title": "In the 19th Century, This Overlooked Artist Pioneered 3D Printing",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/francois-willeme-cantor-stanford-photosculpture-solid-pictures-rodin-1234810174/",
-      "source": "ARTnews",
-      "published": "2026-12-11T10:00:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "8bbfabe703487252bf62",
-      "title": "Kennedy Center Offered Donors Access to Trump Administration, Documents Show",
-      "url": "https://www.artnews.com/art-news/news/kennedy-center-trump-administration-donor-access-1234810418/",
-      "source": "ARTnews",
-      "published": "2026-12-11T19:13:09+00:00",
+      "published": "2026-12-11T15:30:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -412,47 +412,11 @@
       "publication_approved": false
     },
     {
-      "id": "1e883712aa859848910e",
-      "title": "Nan Goldin Calls Gaza Disclaimer at New London Exhibition ‘Outrageous and Unnecessary’",
-      "url": "https://www.artnews.com/art-news/news/nan-goldin-gaza-disclaimer-southbank-centre-exhibition-outrageous-1234809466/",
-      "source": "ARTnews",
-      "published": "2026-12-07T17:09:46+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "d3b7ce550d3e67875608",
       "title": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
       "url": "https://www.artnews.com/art-news/market/princess-diana-revenge-dress-sothebys-record-fashion-1234810113/",
       "source": "ARTnews",
       "published": "2026-12-09T17:58:16+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "285ca12521893710a61c",
-      "title": "Religious Extremists Vandalize a Lubaina Himid Installation in Paris",
-      "url": "https://www.artnews.com/art-news/news/religious-extremists-vandalize-lubaina-himid-installation-paris-1234810430/",
-      "source": "ARTnews",
-      "published": "2026-12-11T19:23:33+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "243920ec79317a1bad3d",
-      "title": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
-      "url": "https://www.artnews.com/art-news/market/saber-sale-sothebys-doubts-napoleon-attribution-1234810452/",
-      "source": "ARTnews",
-      "published": "2026-12-11T22:51:53+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -472,18 +436,6 @@
       "publication_approved": false
     },
     {
-      "id": "48493356daa59ffa7cc3",
-      "title": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Collectors’ Week",
-      "url": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440/",
-      "source": "ARTnews",
-      "published": "2026-12-11T19:59:24+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "7865bcceb4e7bc17c032",
       "title": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
       "url": "https://www.artnews.com/art-in-america/features/stephen-shore-unhinged-mental-image-nypl-1234810360/",
@@ -496,23 +448,11 @@
       "publication_approved": false
     },
     {
-      "id": "e556a310c884e2e5e564",
-      "title": "Two Decades and a Dizzying Building Later, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’",
-      "url": "https://www.artnews.com/art-news/reviews/guggenheim-abu-dhabi-review-frank-gehry-1234810348/",
+      "id": "e56c1e537b7b050c1681",
+      "title": "The Memphis Art Museum Has Opened Its Remarkable New Herzog & de Meuron–Designed Home. It’s Time for a Visit.",
+      "url": "https://www.artnews.com/art-news/reviews/memphis-art-museum-new-campus-opening-1234810011/",
       "source": "ARTnews",
-      "published": "2026-12-11T20:33:43+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "d2fd734b46b6fd81e0c1",
-      "title": "Vandal Scratches Baroque Painting with Key at Italian Museum",
-      "url": "https://www.artnews.com/art-news/news/vandal-damages-17th-century-baroque-painting-bologna-museum-1234809507/",
-      "source": "ARTnews",
-      "published": "2026-12-07T18:39:07+00:00",
+      "published": "2026-12-11T13:45:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -844,6 +784,18 @@
       "publication_approved": false
     },
     {
+      "id": "59c778c09259114c1aa3",
+      "title": "Phillips Stages Priciest U.S. Watch Auction Ever, at $110.1 M., Led by an F.P.Journe That Fetched $8.8 M.",
+      "url": "https://www.artnews.com/art-news/market/phillips-stages-priciest-watch-auction-ever-1234809516/",
+      "source": "ARTnews",
+      "published": "2026-12-07T19:15:36+00:00",
+      "priority_score": 4,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "14674e3196ebb90d71dc",
       "title": "Rare Hilma af Klint Work Heads to Auction",
       "url": "https://hyperallergic.com/rare-hilma-af-klint-work-heads-to-auction/",
@@ -969,6 +921,18 @@
       "url": "https://www.artnews.com/art-news/news/u-s-pavilion-venice-biennale-1-million-short-alma-allen-1234804285/",
       "source": "ARTnews",
       "published": "2026-10-29T21:37:11+00:00",
+      "priority_score": 4,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "62823894551daac26b35",
+      "title": "Why Collector Catherine Petitgas Launched Mexico’s First International Biennial",
+      "url": "https://www.artnews.com/art-news/news/catherine-petitgas-bienal-de-yucatan-interview-1234809625/",
+      "source": "ARTnews",
+      "published": "2026-12-07T21:19:02+00:00",
       "priority_score": 4,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1336,11 +1300,35 @@
       "publication_approved": false
     },
     {
+      "id": "edec4f4c3464713bd763",
+      "title": "Before the Palantir Party, Pioneer Works’s Dustin Yellin Spent a Decade Courting Silicon Valley",
+      "url": "https://www.artnews.com/art-news/news/palantir-party-pioneer-workss-dustin-yellin-silicon-valley-1234810385/",
+      "source": "ARTnews",
+      "published": "2026-12-11T15:52:06+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "4af29484f5cac5976cb5",
       "title": "Billionaire Collector Ken Griffin Loans Three Dinosaur Fossils to Pittsburgh Museum",
       "url": "https://www.artnews.com/art-news/news/ken-griffin-dinosaur-fossil-loans-carnegie-museum-1234806632/",
       "source": "ARTnews",
       "published": "2026-11-18T16:08:18+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7ea90010f267188bef09",
+      "title": "Billionaire Philanthropist MacKenzie Scott Gifts $1.5 M. to Another Indigenous Arts Museum",
+      "url": "https://www.artnews.com/art-news/news/mackenzie-scott-tomaquag-museum-gift-1234809541/",
+      "source": "ARTnews",
+      "published": "2026-12-07T19:28:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1372,11 +1360,23 @@
       "publication_approved": false
     },
     {
-      "id": "7415efb517146942e688",
-      "title": "Claire Tabouret’s Stained-Glass Windows for Notre-Dame Are Finally Here",
-      "url": "https://www.artnews.com/art-news/reviews/notre-dame-stained-glass-windows-claire-tabouret-unveiled-1234809543/",
-      "source": "ARTnews",
-      "published": "2026-12-07T20:11:10+00:00",
+      "id": "a1264170d92871f17fba",
+      "title": "Chris Wolston’s Cheeky Wicker Chairs Have a Flair for Drama",
+      "url": "https://www.thisiscolossal.com/2026/12/chris-wolston-wicker-chairs/",
+      "source": "Colossal",
+      "published": "2026-12-10T21:39:22+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "8e7d966d341ea3cded1b",
+      "title": "Christina Keith’s ‘Ancestral Inheritance’ Superimposes Vivid Portraits Atop Astral Maps",
+      "url": "https://www.thisiscolossal.com/2026/12/christina-keith-ancestral-inheritance-paintings/",
+      "source": "Colossal",
+      "published": "2026-12-11T16:13:43+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1504,18 +1504,6 @@
       "publication_approved": false
     },
     {
-      "id": "ca1520e40c35c11b39f0",
-      "title": "Doris Salcedo’s Spectral, Life-Size House Is a Web of Human Hair and Wire",
-      "url": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation/",
-      "source": "Colossal",
-      "published": "2026-12-07T14:17:59+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "8660d8d8cd08e37d1a34",
       "title": "Dozens of Sculptures Dot Bondi Beach in the 2026 Sculpture by the Sea Exhibition",
       "url": "https://www.thisiscolossal.com/2026/10/bondi-beach-sculpture-by-the-sea-exhibition-2026/",
@@ -1552,6 +1540,18 @@
       "publication_approved": false
     },
     {
+      "id": "730c57a2cc8f893558e2",
+      "title": "Emmanuel Macron Fires President of Marseille’s MuCEM After Official Investigations Put the Institution ‘at Risk’",
+      "url": "https://www.artnews.com/art-news/news/emmanuel-macron-fires-president-marseilles-mucem-museum-1234810421/",
+      "source": "ARTnews",
+      "published": "2026-12-11T19:16:50+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "8fab26d132295d71c41a",
       "title": "Environmental Group Unveils Melting Statue of Florida Gov., New Beatles Museum Announced for Liverpool, V&A Unionized Staff to Strike Again, and More: Morning Links for October 21, 2026",
       "url": "https://www.artnews.com/art-news/news/environmental-group-unveils-melting-statue-of-florida-gov-1234803186/",
@@ -1569,18 +1569,6 @@
       "url": "https://www.artnews.com/art-news/news/europol-warns-of-more-aggressive-museum-heists-thieves-change-tactics-targets-1234805942/",
       "source": "ARTnews",
       "published": "2026-11-13T22:06:57+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "c3f23f553dd4da94571b",
-      "title": "Ex-Christie’s Head Guillaume Cerutti Reportedly Got a $5.7 M. Payout On His Way Out the Door",
-      "url": "https://www.artnews.com/art-news/news/christies-guillaume-cerutti-payout-1234809470/",
-      "source": "ARTnews",
-      "published": "2026-12-07T17:20:04+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1804,6 +1792,18 @@
       "publication_approved": false
     },
     {
+      "id": "651abb5812d968d4fbb6",
+      "title": "Gold Ritual Offerings Made by Indigenous Musica People Revealed to Have Been Made by Multiple People Over Generations",
+      "url": "https://www.artnews.com/art-news/news/gold-ritual-offerings-indigenous-musica-people-discovery-1234810278/",
+      "source": "ARTnews",
+      "published": "2026-12-10T20:52:29+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "12edc9991791fa2fdbb5",
       "title": "Have Fashion Folk Ruined the Frieze London Experience?",
       "url": "https://www.artnews.com/art-news/opinion/frieze-london-fashion-industry-experience-1234802660/",
@@ -1864,6 +1864,18 @@
       "publication_approved": false
     },
     {
+      "id": "1c7ecc5d35a71dd13227",
+      "title": "In the 19th Century, This Overlooked Artist Pioneered 3D Printing",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/francois-willeme-cantor-stanford-photosculpture-solid-pictures-rodin-1234810174/",
+      "source": "ARTnews",
+      "published": "2026-12-11T10:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "3c4cacf4db2639c95440",
       "title": "In the Shadow of War, Frieze Abu Dhabi Continues With ‘Business as Usual’",
       "url": "https://www.artnews.com/art-news/market/frieze-abu-dhabi-inaugural-edition-preview-1234806639/",
@@ -1912,23 +1924,11 @@
       "publication_approved": false
     },
     {
-      "id": "9d5e9973bdc20b35f66e",
-      "title": "La Monte Young Has Died at 91, Notre-Dame de Paris Unveils Stained-Glass Windows by Claire Tabouret, and More: Morning Links for December 7, 2026",
-      "url": "https://www.artnews.com/art-news/news/la-monte-young-has-died-notre-dame-de-paris-unveils-windows-1234809455/",
+      "id": "8bbfabe703487252bf62",
+      "title": "Kennedy Center Offered Donors Access to Trump Administration, Documents Show",
+      "url": "https://www.artnews.com/art-news/news/kennedy-center-trump-administration-donor-access-1234810418/",
       "source": "ARTnews",
-      "published": "2026-12-07T14:32:23+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "375ad48de2d0273d215e",
-      "title": "La Monte Young, ‘American Mystic’ Who Masterminded Minimalist Music, Dies at 91",
-      "url": "https://www.artnews.com/art-news/news/la-monte-young-composer-dead-1234809531/",
-      "source": "ARTnews",
-      "published": "2026-12-07T18:51:42+00:00",
+      "published": "2026-12-11T19:13:09+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2032,18 +2032,6 @@
       "publication_approved": false
     },
     {
-      "id": "b882d169715e4c490175",
-      "title": "Mexico City’s OMR to Relocate to Atlantis Development in San Miguel Chapultepec in February During Zona Maco",
-      "url": "https://www.artnews.com/art-news/news/omr-gallery-relocation-atlantis-development-mexico-city-1234809442/",
-      "source": "ARTnews",
-      "published": "2026-12-07T15:05:28+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "0c44d645721823375f1d",
       "title": "Michelangelo’s Secret to Vibrant Colors of the Sistine Chapel Revealed, Sydney’s New Powerhouse Museum to Open Amid Controversy, and More: Morning Links for November 4, 2026",
       "url": "https://www.artnews.com/art-news/news/michelangelo-secret-to-vibrant-colors-of-the-sistine-chapel-1234804638/",
@@ -2121,6 +2109,18 @@
       "url": "https://www.thisiscolossal.com/2026/12/nasa-nancy-grace-roman-telescope-first-images/",
       "source": "Colossal",
       "published": "2026-12-08T16:43:26+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "1e883712aa859848910e",
+      "title": "Nan Goldin Calls Gaza Disclaimer at New London Exhibition ‘Outrageous and Unnecessary’",
+      "url": "https://www.artnews.com/art-news/news/nan-goldin-gaza-disclaimer-southbank-centre-exhibition-outrageous-1234809466/",
+      "source": "ARTnews",
+      "published": "2026-12-07T17:09:46+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2284,18 +2284,6 @@
       "publication_approved": false
     },
     {
-      "id": "fa8fc047046c90200fb5",
-      "title": "Pioneer Works’s ‘Unacceptable’ Palantir Party Denounced by Dozens of Artists in Open Letter",
-      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-party-artists-open-letter-1234809456/",
-      "source": "ARTnews",
-      "published": "2026-12-07T15:56:35+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "46e6d3efa812414bdaff",
       "title": "President of South Africa Pledges to Repatriate Artifacts and Remains Inherited from Country’s Colonial Past",
       "url": "https://www.artnews.com/art-news/news/south-africaa-president-cyril-ramaphosa-pledges-repatriate-artifacts-colonial-past-1234809960/",
@@ -2356,6 +2344,18 @@
       "publication_approved": false
     },
     {
+      "id": "285ca12521893710a61c",
+      "title": "Religious Extremists Vandalize a Lubaina Himid Installation in Paris",
+      "url": "https://www.artnews.com/art-news/news/religious-extremists-vandalize-lubaina-himid-installation-paris-1234810430/",
+      "source": "ARTnews",
+      "published": "2026-12-11T19:23:33+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "1ac132248ebd100cb9cf",
       "title": "Rembrandt’s Ancient Obsessions Are Made Anew in Upcoming Met Exhibition",
       "url": "https://hyperallergic.com/rembrandts-ancient-obsessions-are-made-anew-in-upcoming-met-exhibition/",
@@ -2368,11 +2368,11 @@
       "publication_approved": false
     },
     {
-      "id": "1a6e45d12202ae5a0de2",
-      "title": "Sacred Trees Yield Hundreds of Clay Tiles in RojoNegro’s Tribute to Indigenous Knowledge",
-      "url": "https://www.thisiscolossal.com/2026/12/rojonegro-la-asamblea-del-barro-public-sculpture/",
-      "source": "Colossal",
-      "published": "2026-12-07T17:00:00+00:00",
+      "id": "243920ec79317a1bad3d",
+      "title": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
+      "url": "https://www.artnews.com/art-news/market/saber-sale-sothebys-doubts-napoleon-attribution-1234810452/",
+      "source": "ARTnews",
+      "published": "2026-12-11T22:51:53+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2428,11 +2428,11 @@
       "publication_approved": false
     },
     {
-      "id": "a10fb38b7f42b24c4816",
-      "title": "Smithsonian Submits Slate of Board Replacements to Congress Amid Wider Battle With Trump",
-      "url": "https://www.artnews.com/art-news/news/smithsonian-submits-slate-of-board-replacements-to-congress-1234809650/",
+      "id": "48493356daa59ffa7cc3",
+      "title": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Collectors’ Week",
+      "url": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440/",
       "source": "ARTnews",
-      "published": "2026-12-07T22:02:51+00:00",
+      "published": "2026-12-11T19:59:24+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2656,11 +2656,11 @@
       "publication_approved": false
     },
     {
-      "id": "268bb2f2cd3ecf1a0678",
-      "title": "Trump Releases Renderings Showing Proposed Changes to Kennedy Center and Lincoln Memorial",
-      "url": "https://www.artnews.com/art-news/news/trump-new-renderings-changes-kennedy-center-lincoln-memorial-1234809682/",
+      "id": "e556a310c884e2e5e564",
+      "title": "Two Decades and a Dizzying Building Later, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’",
+      "url": "https://www.artnews.com/art-news/reviews/guggenheim-abu-dhabi-review-frank-gehry-1234810348/",
       "source": "ARTnews",
-      "published": "2026-12-07T22:09:31+00:00",
+      "published": "2026-12-11T20:33:43+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2697,6 +2697,18 @@
       "url": "https://hyperallergic.com/v-a-museum-staff-set-to-strike-across-all-four-london-sites/",
       "source": "Hyperallergic",
       "published": "2026-10-20T19:27:24+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "d2fd734b46b6fd81e0c1",
+      "title": "Vandal Scratches Baroque Painting with Key at Italian Museum",
+      "url": "https://www.artnews.com/art-news/news/vandal-damages-17th-century-baroque-painting-bologna-museum-1234809507/",
+      "source": "ARTnews",
+      "published": "2026-12-07T18:39:07+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -4624,6 +4636,18 @@
       "publication_approved": false
     },
     {
+      "id": "7415efb517146942e688",
+      "title": "Claire Tabouret’s Stained-Glass Windows for Notre-Dame Are Finally Here",
+      "url": "https://www.artnews.com/art-news/reviews/notre-dame-stained-glass-windows-claire-tabouret-unveiled-1234809543/",
+      "source": "ARTnews",
+      "published": "2026-12-07T20:11:10+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "e751634b5e3f036943d8",
       "title": "Claire Valdez Will Be Your Artist in Congress",
       "url": "https://hyperallergic.com/claire-valdez-will-be-your-artist-in-congress/",
@@ -4996,6 +5020,18 @@
       "publication_approved": false
     },
     {
+      "id": "ca1520e40c35c11b39f0",
+      "title": "Doris Salcedo’s Spectral, Life-Size House Is a Web of Human Hair and Wire",
+      "url": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation/",
+      "source": "Colossal",
+      "published": "2026-12-07T14:17:59+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "627c669ce705aeae60be",
       "title": "Draconian Trump Executive Order Could Strip Art Orgs of Nonprofit Status",
       "url": "https://hyperallergic.com/draconian-trump-executive-order-could-strip-art-orgs-of-nonprofit-status/",
@@ -5193,6 +5229,18 @@
       "url": "https://www.thisiscolossal.com/2026/11/esoteric-rituals-meet-k-pop-in-a-stop-motion-music-video-for-balming-tigers-janjan/",
       "source": "Colossal",
       "published": "2026-11-17T19:26:31+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "c3f23f553dd4da94571b",
+      "title": "Ex-Christie’s Head Guillaume Cerutti Reportedly Got a $5.7 M. Payout On His Way Out the Door",
+      "url": "https://www.artnews.com/art-news/news/christies-guillaume-cerutti-payout-1234809470/",
+      "source": "ARTnews",
+      "published": "2026-12-07T17:20:04+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -6784,6 +6832,30 @@
       "publication_approved": false
     },
     {
+      "id": "9d5e9973bdc20b35f66e",
+      "title": "La Monte Young Has Died at 91, Notre-Dame de Paris Unveils Stained-Glass Windows by Claire Tabouret, and More: Morning Links for December 7, 2026",
+      "url": "https://www.artnews.com/art-news/news/la-monte-young-has-died-notre-dame-de-paris-unveils-windows-1234809455/",
+      "source": "ARTnews",
+      "published": "2026-12-07T14:32:23+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "375ad48de2d0273d215e",
+      "title": "La Monte Young, ‘American Mystic’ Who Masterminded Minimalist Music, Dies at 91",
+      "url": "https://www.artnews.com/art-news/news/la-monte-young-composer-dead-1234809531/",
+      "source": "ARTnews",
+      "published": "2026-12-07T18:51:42+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "79f079126caf08d88857",
       "title": "Laia Abril Photographs the Instruments of Rape Culture",
       "url": "https://hyperallergic.com/laia-abril-photographs-the-instruments-of-rape-culture/",
@@ -7317,6 +7389,18 @@
       "url": "https://hyperallergic.com/mexican-duo-rojonegro-installs-colossal-work-on-uc-san-diego-campus/",
       "source": "Hyperallergic",
       "published": "2026-11-10T21:46:17+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "b882d169715e4c490175",
+      "title": "Mexico City’s OMR to Relocate to Atlantis Development in San Miguel Chapultepec in February During Zona Maco",
+      "url": "https://www.artnews.com/art-news/news/omr-gallery-relocation-atlantis-development-mexico-city-1234809442/",
+      "source": "ARTnews",
+      "published": "2026-12-07T15:05:28+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -8116,6 +8200,18 @@
       "publication_approved": false
     },
     {
+      "id": "fa8fc047046c90200fb5",
+      "title": "Pioneer Works’s ‘Unacceptable’ Palantir Party Denounced by Dozens of Artists in Open Letter",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-party-artists-open-letter-1234809456/",
+      "source": "ARTnews",
+      "published": "2026-12-07T15:56:35+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "8217ae84959b75d5565c",
       "title": "Pipo Nguyen-duy, Beloved Photography Professor, Murdered at 64",
       "url": "https://hyperallergic.com/pipo-nguyen-duy-beloved-photography-professor-murdered-at-64/",
@@ -8620,6 +8716,18 @@
       "publication_approved": false
     },
     {
+      "id": "1a6e45d12202ae5a0de2",
+      "title": "Sacred Trees Yield Hundreds of Clay Tiles in RojoNegro’s Tribute to Indigenous Knowledge",
+      "url": "https://www.thisiscolossal.com/2026/12/rojonegro-la-asamblea-del-barro-public-sculpture/",
+      "source": "Colossal",
+      "published": "2026-12-07T17:00:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "7f474d5b9396b84777de",
       "title": "San Francisco’s Galleries Explore Alternative Routes for Survival",
       "url": "https://hyperallergic.com/san-franciscos-galleries-explore-alternative-routes-for-survival/",
@@ -8853,6 +8961,18 @@
       "url": "https://www.artnews.com/art-news/news/lonnie-bunch-smithsonian-staff-letter-white-house-overhaul-1234807831/",
       "source": "ARTnews",
       "published": "2026-11-25T20:44:50+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "a10fb38b7f42b24c4816",
+      "title": "Smithsonian Submits Slate of Board Replacements to Congress Amid Wider Battle With Trump",
+      "url": "https://www.artnews.com/art-news/news/smithsonian-submits-slate-of-board-replacements-to-congress-1234809650/",
+      "source": "ARTnews",
+      "published": "2026-12-07T22:02:51+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -9981,6 +10101,18 @@
       "url": "https://hyperallergic.com/trump-proclaims-gold-studded-oval-office-a-national-monument/",
       "source": "Hyperallergic",
       "published": "2026-11-10T20:47:26+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "268bb2f2cd3ecf1a0678",
+      "title": "Trump Releases Renderings Showing Proposed Changes to Kennedy Center and Lincoln Memorial",
+      "url": "https://www.artnews.com/art-news/news/trump-new-renderings-changes-kennedy-center-lincoln-memorial-1234809682/",
+      "source": "ARTnews",
+      "published": "2026-12-07T22:09:31+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
