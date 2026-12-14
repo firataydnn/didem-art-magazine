@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T23:53:17.579190+00:00",
+  "generated_at": "2026-12-14T14:24:27.782095+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -12,17 +12,17 @@
       "candidates": [
         {
           "title": "Read Full Press Release",
+          "url": "https://www.artbasel.com/stories/art-basel-brings-zero-10-to-qatar--marking-beeple-s-first-project-in-the-region",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Read Full Press Release",
           "url": "https://www.artbasel.com/stories/art-basel-miami-beach-concludes-its-24th-edition-with-strong-sales-and-widespread-acclaim-for-its-reimagined-showfloor",
           "status": "institutional_page_link_unverified_date"
         },
         {
           "title": "Read Full Press Release",
           "url": "https://www.artbasel.com/stories/art-basel-reveals-2026-gold-awardees-at-second-annual-awards-night",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Read Full Press Release",
-          "url": "https://www.artbasel.com/stories/art-basel-unveils-gallery-line-up-for-its-2027-hong-kong-edition",
           "status": "institutional_page_link_unverified_date"
         }
       ],
@@ -135,23 +135,23 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Exposition Cezanne et nous 23 septembre 2026 - 17 janvier 2027 Grand Palais | Galerie 3 et 4 Communiqué de presse",
-          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/cezanne-et-nous",
+          "title": "Anniversaire 1977 ►2027 50 ans du Centre Pompidou Dossier de presse",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/1977-2027-50-ans-du-centre-pompidou",
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Exposition Marcel Duchamp. Portrait possible 24 mars – 1 er août 2027 Grand Palais | Galerie 3 et 4 Communiqué de presse",
-          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/marcel-duchamp",
+          "title": "Exposition 150 000 ! La fabrique du musée 20 mars 2027- 16 janvier 2028 Centre Pompidou Francilien, Massy Communiqué de presse",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/150-000-la-fabrique-du-musee",
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Exposition Chagall 6 octobre 2027 - 16 janvier 2028 Grand Palais Communiqué de presse",
-          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/marc-chagall-monteur-dhistoires",
+          "title": "Exposition L'OBJET 17 février - 30 août 2027 musée du Louvre Communiqué de presse",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/lobjet",
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Exposition Louise Bourgeois, extrême tension Dessins et gravures 20 octobre 2026 - 21 février 2027 Bibliothèque nationale de France | Site Richelieu Communiqué ",
-          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/louise-bourgeois",
+          "title": "Exposition inaugurale A truly immense journey 28 novembre 2026 - 10 janvier 2028 KANAL-Centre Pompidou, Bruxelles (Belgique) Communiqué de presse",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/a-truly-immense-journey",
           "status": "institutional_page_link_unverified_date"
         }
       ],
@@ -330,9 +330,20 @@
       "url": "https://www.labiennale.org/en/news",
       "region": "ITALY",
       "access": "public",
-      "status": "failed",
-      "candidates": [],
-      "error": "URLError: <urlopen error timed out>"
+      "status": "reachable",
+      "candidates": [
+        {
+          "title": "Exhibitions and activities",
+          "url": "https://www.labiennale.org/en/asac/exhibitions-and-activities",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Virtual Exhibitions",
+          "url": "https://www.labiennale.org/en/asac/virtual-exhibitiions",
+          "status": "institutional_page_link_unverified_date"
+        }
+      ],
+      "page_title": "News"
     },
     {
       "name": "Tate",
@@ -342,13 +353,18 @@
       "status": "reachable",
       "candidates": [
         {
-          "title": "Exhibitions Frida: The Making of an Icon Tate Modern Until 3 Jan 2027 FREE FOR MEMBERS",
+          "title": "Exhibitions Frida: The Making of an Icon Tate Modern Until 3 Jan 2027 Free for Members",
           "url": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Exhibitions Julio Le Parc: Light. Colour. Action. Tate Modern Until 3 May 2027 FREE FOR MEMBERS",
+          "title": "Exhibitions Julio Le Parc: Light. Colour. Action. Tate Modern Until 3 May 2027 Free for Members",
           "url": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Tate Publishing announces new suite of Monet titles to mark the artist’s centenary and accompany Tate Modern’s landmark exhibition in 2027",
+          "url": "https://www.tate.org.uk/press/press-releases/tate-publishing-announces-new-suite-of-monet-titles-to-mark-the-artists-centenary-and-accompany-tate-moderns-landmark-exhibition-in-2027",
           "status": "institutional_page_link_unverified_date"
         },
         {
@@ -384,11 +400,6 @@
         {
           "title": "Tate Publishing Releases Not Over Yet: A new zine captures the photographs, flyers and collective energy of Britain’s rave and club culture in the 1990s",
           "url": "https://www.tate.org.uk/press/press-releases/tate-publishing-releases-not-over-yet",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "New Tate Publication Captures the Creative Energy of the 1990 s",
-          "url": "https://www.tate.org.uk/press/press-releases/new-tate-publication-captures-the-creative-energy-of-the-1990s",
           "status": "institutional_page_link_unverified_date"
         }
       ],
