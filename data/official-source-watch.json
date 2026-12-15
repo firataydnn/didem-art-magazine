@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T14:24:27.782095+00:00",
+  "generated_at": "2026-12-15T12:46:43.614475+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -234,6 +234,11 @@
       "status": "reachable",
       "candidates": [
         {
+          "title": "Type: story Category: Press Release Sotheby's December Design Sales Total Historic $73 Million in New York, Capping a Record-Breaking Year",
+          "url": "https://www.sothebys.com/articles/sothebys-december-design-sales-total-historic-73-million-in-new-york-capping-a-record-breaking-year",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Type: story Category: Press Release Sotheby's Second Edition of Collectors' Week in Abu Dhabi Draws to a Close",
           "url": "https://www.sothebys.com/articles/sothebys-second-edition-of-collectors-week-in-abu-dhabi-draws-to-a-close",
           "status": "institutional_page_link_unverified_date"
@@ -276,11 +281,6 @@
         {
           "title": "Type: story Category: Press Release Last Chance Auction - The Greatest Collection of Vintage Cartier Watches: Final Sale at Sotheby's Abu Dhabi",
           "url": "https://www.sothebys.com/articles/last-chance-auction-the-greatest-collection-of-vintage-cartier-watches-final-sale-at-sothebys-abu-dhabi",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Les Lalanne Take Over the Breuer: Sotheby's Announces First-Ever Dedicated Auction",
-          "url": "https://www.sothebys.com/articles/les-lalanne-take-over-the-breuer-sothebys-announces-first-ever-dedicated-auction",
           "status": "institutional_page_link_unverified_date"
         }
       ],
