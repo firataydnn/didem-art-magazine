@@ -1,14 +1,26 @@
 {
   "schema": 1,
-  "count": 913,
+  "count": 925,
   "possible_duplicates": 2,
   "items": [
     {
-      "id": "66f195037005b880f18a",
-      "title": "The Most Expensive Works by Paul Cezanne Ever Sold at Auction",
-      "url": "https://www.artnews.com/list/art-news/artists/paul-cezanne-most-expensive-works-ever-auctioned-1234809632/",
+      "id": "0ee54b6b9711e69a21f6",
+      "title": "Zendaya Wears an Off-the-Mannequin Dress From the Brooklyn Museum’s Iris Van Herpen Exhibition",
+      "url": "https://www.artnews.com/art-news/news/zendaya-wears-off-the-mannequin-dress-from-brooklyn-museums-1234810744/",
       "source": "ARTnews",
-      "published": "2026-12-14T10:00:00+00:00",
+      "published": "2026-12-15T18:52:54+00:00",
+      "priority_score": 11,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "d30ca0877dcc95fd0e0d",
+      "title": "4,000-Year-Old Egyptian Hippo Figurine to Hit the Auction Block in February During Sotheby’s Masters Week",
+      "url": "https://www.artnews.com/art-news/news/4000-year-old-egyptian-hippo-figurine-auction-sothebys-masters-week-1234810777/",
+      "source": "ARTnews",
+      "published": "2026-12-15T21:28:53+00:00",
       "priority_score": 10,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -16,11 +28,23 @@
       "publication_approved": false
     },
     {
-      "id": "999394bfbf43ff093f0c",
-      "title": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
-      "url": "https://www.artnews.com/art-news/market/sothebys-achieves-record-design-total-with-276-7-m-2026-1234810620/",
+      "id": "8eb31cddb9c1d2cbcdad",
+      "title": "David Letterman’s Favorite Artist Is Gerhard Richter, And Other Things We Learned From His New Museum Appearance",
+      "url": "https://www.artnews.com/art-news/news/david-letterman-favorite-artist-gerhard-richter-new-museum-1234810787/",
       "source": "ARTnews",
-      "published": "2026-12-14T21:14:54+00:00",
+      "published": "2026-12-15T22:32:07+00:00",
+      "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "907536d3ffaaa40c21f8",
+      "title": "Maine’s Colby College Museum Taps Max Weintraub to Be Director",
+      "url": "https://www.artnews.com/art-news/news/max-weintraub-director-colby-college-museum-1234810719/",
+      "source": "ARTnews",
+      "published": "2026-12-15T19:00:00+00:00",
       "priority_score": 9,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -40,24 +64,12 @@
       "publication_approved": false
     },
     {
-      "id": "02baac6842630311aa7e",
-      "title": "Andrea Carlson Challenges Historical Narratives and Landscapes in ‘A Constant Sky’",
-      "url": "https://www.thisiscolossal.com/2026/12/andrea-carlson-a-constant-sky-paintings/",
-      "source": "Colossal",
-      "published": "2026-12-14T19:02:21+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "31595247fdcdecfd70a4",
-      "title": "Beeple’s Next Generation of Robots Just Wants You to Feel Good About Yourself",
-      "url": "https://www.artnews.com/art-news/market/beeple-regular-humans-robots-art-basel-qatar-2027-1234810504/",
+      "id": "66f195037005b880f18a",
+      "title": "The Most Expensive Works by Paul Cezanne Ever Sold at Auction",
+      "url": "https://www.artnews.com/list/art-news/artists/paul-cezanne-most-expensive-works-ever-auctioned-1234809632/",
       "source": "ARTnews",
-      "published": "2026-12-14T12:00:00+00:00",
-      "priority_score": 7,
+      "published": "2026-12-14T10:00:00+00:00",
+      "priority_score": 8,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -76,11 +88,11 @@
       "publication_approved": false
     },
     {
-      "id": "677b19448778236e945a",
-      "title": "Guggenheim Abu Dhabi Used Valuable Resources at the Expense of the Brand, Bayeux Tapestry Fuels Plans to Forensically Test William the Conqueror’s Remains, and More:Morning Links for December 14, 2026",
-      "url": "https://www.artnews.com/art-news/news/art-news-morning-links-for-december-14-2026-1234810573/",
+      "id": "2e98cbbac26b7683969c",
+      "title": "For Its 50th Anniversary, Christie’s Will Hold May Auctions in New York’s Iconic Rainbow Room",
+      "url": "https://www.artnews.com/art-news/market/christies-rainbow-room-may-auctions-50th-anniversary-1234810765/",
       "source": "ARTnews",
-      "published": "2026-12-14T13:30:00+00:00",
+      "published": "2026-12-15T20:41:45+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -88,11 +100,11 @@
       "publication_approved": false
     },
     {
-      "id": "2860f66b7d342a722872",
-      "title": "In an Era of Digital Abundance and AI, ‘Analog’ Follows the Photographers Returning to Film",
-      "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
+      "id": "376ca952e3619f5f63cf",
+      "title": "Glowing Boulders Merge with Modern Tech in ENESS’ Otherworldly Installations",
+      "url": "https://www.thisiscolossal.com/2026/12/eness-immersive-inflatable-public-installations-technology/",
       "source": "Colossal",
-      "published": "2026-12-14T22:48:00+00:00",
+      "published": "2026-12-15T17:08:09+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -100,11 +112,11 @@
       "publication_approved": false
     },
     {
-      "id": "f1c6eb15e561bb25a1d7",
-      "title": "Incoming House Sub-Committee Chair: ‘No Question’ Democrats Will Hold Hearings on Smithsonian Interference",
-      "url": "https://www.artnews.com/art-news/news/democrats-congress-hearings-smithsonian-1234810577/",
+      "id": "ed3fc41b908960327eda",
+      "title": "Human Rights Groups and Family Implore Trump to Free Imprisoned Artist Gao Zhen During Talks with Chinese President Xi",
+      "url": "https://www.artnews.com/art-news/news/imprisoned-artist-gao-zhen-trump-xi-g20-talks-1234810735/",
       "source": "ARTnews",
-      "published": "2026-12-14T17:48:34+00:00",
+      "published": "2026-12-15T19:14:44+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -124,11 +136,11 @@
       "publication_approved": false
     },
     {
-      "id": "e11e6dbc9797b023d4f5",
-      "title": "New Louvre Director Takes to ‘60 Minutes’ to Talk Security Upgrades As He Trots the Globe to Raise Funds",
-      "url": "https://www.artnews.com/art-news/news/louvre-director-60-minutes-security-upgrades-interview-1234810578/",
+      "id": "999394bfbf43ff093f0c",
+      "title": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
+      "url": "https://www.artnews.com/art-news/market/sothebys-achieves-record-design-total-with-276-7-m-2026-1234810620/",
       "source": "ARTnews",
-      "published": "2026-12-14T17:37:01+00:00",
+      "published": "2026-12-14T21:14:54+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -136,11 +148,11 @@
       "publication_approved": false
     },
     {
-      "id": "49c34599abf1bc32cd00",
-      "title": "Senate Democrats Say They Will Investigate Trump’s Use of $300 M. TikTok Fund to Pay for Triumphal Arch",
-      "url": "https://www.artnews.com/art-news/news/senate-democrats-investigate-trump-arch-1234810601/",
+      "id": "5f42c409981c9da8ec74",
+      "title": "Sotheby’s UK Filings Shed New Light on Abu Dhabi’s $909 M. Investment",
+      "url": "https://www.artnews.com/art-news/market/sothebys-abu-dhabi-adq-investment-financial-filings-1234810739/",
       "source": "ARTnews",
-      "published": "2026-12-14T20:50:43+00:00",
+      "published": "2026-12-15T18:01:44+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -148,11 +160,11 @@
       "publication_approved": false
     },
     {
-      "id": "450befa29a1caeb8ed00",
-      "title": "Submerged Bronze Age Structures Found off the Mediterranean Coast in Israel",
-      "url": "https://www.artnews.com/art-news/news/submerged-bronze-age-structures-found-mediterranean-coast-1234810593/",
+      "id": "c37d8238916e0d40c09a",
+      "title": "Ukraine Says Moscow-Linked Priests Smuggled $1.1 M. in Scythian Gold to Spain",
+      "url": "https://www.artnews.com/art-news/news/ukraine-scythian-gold-smuggled-1234810772/",
       "source": "ARTnews",
-      "published": "2026-12-14T19:02:03+00:00",
+      "published": "2026-12-15T22:11:28+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -172,11 +184,35 @@
       "publication_approved": false
     },
     {
-      "id": "3c4ebf2b690b0840154c",
-      "title": "Visit the Planet’s Most Striking Terrain with the Landscape Photographer of the Year",
-      "url": "https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest/",
+      "id": "de0713c19faf4c02fada",
+      "title": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
+      "url": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/",
+      "source": "ARTnews",
+      "published": "2026-12-15T22:23:47+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "9ff9ee56f1dee71e4082",
+      "title": "With Help from UNESCO, French Couple Returns Four Looted Objects to Cambodia",
+      "url": "https://www.artnews.com/art-news/news/unesco-french-couple-returns-four-looted-objects-cambodia-1234810748/",
+      "source": "ARTnews",
+      "published": "2026-12-15T18:32:24+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "5e9b998003e2059bf283",
+      "title": "Zim&Zou Illuminate a Snowy Christmas Village Made Entirely of Paper",
+      "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
       "source": "Colossal",
-      "published": "2026-12-14T14:48:16+00:00",
+      "published": "2026-12-15T19:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -213,18 +249,6 @@
       "url": "https://www.artnews.com/art-news/news/villa-dominguez-jewish-museum-open-clash-local-government-1234803039/",
       "source": "ARTnews",
       "published": "2026-10-20T14:28:22+00:00",
-      "priority_score": 6,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "5f475bd767974f554e91",
-      "title": "Konstantin Chaykin Brings Mythology and Watchmaking Together in New Auction Artworks",
-      "url": "https://www.artnews.com/art-news/sponsored-content/konstantin-chaykin-mythology-watchmaking-auction-artworks-1234809710/",
-      "source": "ARTnews",
-      "published": "2026-12-08T21:30:00+00:00",
       "priority_score": 6,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -280,18 +304,6 @@
       "publication_approved": false
     },
     {
-      "id": "dfe8b444b4334e565680",
-      "title": "The Toronto Biennial Keeps the Beat, Nearly In Time",
-      "url": "https://www.artnews.com/art-news/reviews/things-fall-apart-toronoto-biennial-1234808659/",
-      "source": "ARTnews",
-      "published": "2026-12-08T20:28:55+00:00",
-      "priority_score": 6,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "67f05df2d64d608ea51f",
       "title": "Van Gogh Slashes Auction Record at Sotheby’s, Selling for $190.4 M.",
       "url": "https://www.artnews.com/art-news/market/van-gogh-auction-record-sothebys-chataigniers-en-fleurs-2026-1234806413/",
@@ -340,6 +352,18 @@
       "publication_approved": false
     },
     {
+      "id": "02baac6842630311aa7e",
+      "title": "Andrea Carlson Challenges Historical Narratives and Landscapes in ‘A Constant Sky’",
+      "url": "https://www.thisiscolossal.com/2026/12/andrea-carlson-a-constant-sky-paintings/",
+      "source": "Colossal",
+      "published": "2026-12-14T19:02:21+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "962b4f7c97e8b8f053bd",
       "title": "Art Basel Miami Beach Opens With Familiar Art, a Slow Pace, and a Different Kind of Buyer",
       "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/",
@@ -364,6 +388,18 @@
       "publication_approved": false
     },
     {
+      "id": "31595247fdcdecfd70a4",
+      "title": "Beeple’s Next Generation of Robots Just Wants You to Feel Good About Yourself",
+      "url": "https://www.artnews.com/art-news/market/beeple-regular-humans-robots-art-basel-qatar-2027-1234810504/",
+      "source": "ARTnews",
+      "published": "2026-12-14T12:00:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "8e222e07501b09c2ffe4",
       "title": "Christie’s Reports Record $8.5 B. in Sales in 2026 as Art Market Recovery Gains Ground",
       "url": "https://www.artnews.com/art-news/market/christies-2026-year-end-sales-results-art-market-recovery-1234810296/",
@@ -376,11 +412,35 @@
       "publication_approved": false
     },
     {
-      "id": "2983ec64726bb091ebf9",
-      "title": "Germany’s Federal Government Returns Nazi-Looted Drawing to Original Owners’ Heirs",
-      "url": "https://www.artnews.com/art-news/news/germany-returns-nazi-looted-drawing-to-heirs-berlin-dealer-1234810447/",
+      "id": "677b19448778236e945a",
+      "title": "Guggenheim Abu Dhabi Used Valuable Resources at the Expense of the Brand, Bayeux Tapestry Fuels Plans to Forensically Test William the Conqueror’s Remains, and More:Morning Links for December 14, 2026",
+      "url": "https://www.artnews.com/art-news/news/art-news-morning-links-for-december-14-2026-1234810573/",
       "source": "ARTnews",
-      "published": "2026-12-11T23:00:10+00:00",
+      "published": "2026-12-14T13:30:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "2860f66b7d342a722872",
+      "title": "In an Era of Digital Abundance and AI, ‘Analog’ Follows the Photographers Returning to Film",
+      "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
+      "source": "Colossal",
+      "published": "2026-12-14T22:48:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "f1c6eb15e561bb25a1d7",
+      "title": "Incoming House Sub-Committee Chair: ‘No Question’ Democrats Will Hold Hearings on Smithsonian Interference",
+      "url": "https://www.artnews.com/art-news/news/democrats-congress-hearings-smithsonian-1234810577/",
+      "source": "ARTnews",
+      "published": "2026-12-14T17:48:34+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -412,6 +472,18 @@
       "publication_approved": false
     },
     {
+      "id": "e11e6dbc9797b023d4f5",
+      "title": "New Louvre Director Takes to ‘60 Minutes’ to Talk Security Upgrades As He Trots the Globe to Raise Funds",
+      "url": "https://www.artnews.com/art-news/news/louvre-director-60-minutes-security-upgrades-interview-1234810578/",
+      "source": "ARTnews",
+      "published": "2026-12-14T17:37:01+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "d3b7ce550d3e67875608",
       "title": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
       "url": "https://www.artnews.com/art-news/market/princess-diana-revenge-dress-sothebys-record-fashion-1234810113/",
@@ -424,11 +496,11 @@
       "publication_approved": false
     },
     {
-      "id": "8f2f856b4e0402c3684c",
-      "title": "Sotheby’s $41.6 M. Lalanne Sale Caps a Record Year for the Artists",
-      "url": "https://www.artnews.com/art-news/market/sothebys-les-lalanne-auction-record-2026-1234809853/",
+      "id": "49c34599abf1bc32cd00",
+      "title": "Senate Democrats Say They Will Investigate Trump’s Use of $300 M. TikTok Fund to Pay for Triumphal Arch",
+      "url": "https://www.artnews.com/art-news/news/senate-democrats-investigate-trump-arch-1234810601/",
       "source": "ARTnews",
-      "published": "2026-12-08T20:20:18+00:00",
+      "published": "2026-12-14T20:50:43+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -436,11 +508,11 @@
       "publication_approved": false
     },
     {
-      "id": "7865bcceb4e7bc17c032",
-      "title": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
-      "url": "https://www.artnews.com/art-in-america/features/stephen-shore-unhinged-mental-image-nypl-1234810360/",
+      "id": "450befa29a1caeb8ed00",
+      "title": "Submerged Bronze Age Structures Found off the Mediterranean Coast in Israel",
+      "url": "https://www.artnews.com/art-news/news/submerged-bronze-age-structures-found-mediterranean-coast-1234810593/",
       "source": "ARTnews",
-      "published": "2026-12-11T23:22:05+00:00",
+      "published": "2026-12-14T19:02:03+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -465,6 +537,18 @@
       "url": "https://www.artnews.com/art-news/news/vienna-actionism-museum-ceases-exhibition-program-1234805741/",
       "source": "ARTnews",
       "published": "2026-11-12T19:49:05+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3c4ebf2b690b0840154c",
+      "title": "Visit the Planet’s Most Striking Terrain with the Landscape Photographer of the Year",
+      "url": "https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest/",
+      "source": "Colossal",
+      "published": "2026-12-14T14:48:16+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -724,6 +808,18 @@
       "publication_approved": false
     },
     {
+      "id": "5f475bd767974f554e91",
+      "title": "Konstantin Chaykin Brings Mythology and Watchmaking Together in New Auction Artworks",
+      "url": "https://www.artnews.com/art-news/sponsored-content/konstantin-chaykin-mythology-watchmaking-auction-artworks-1234809710/",
+      "source": "ARTnews",
+      "published": "2026-12-08T21:30:00+00:00",
+      "priority_score": 4,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "0223fcf40201da038a89",
       "title": "Liverpool Biennial Announces Artist List and ‘Age of Magical Thinking’ Theme",
       "url": "https://www.artnews.com/art-news/news/liverpool-biennial-artist-list-theme-1234805590/",
@@ -873,6 +969,18 @@
       "url": "https://www.artnews.com/list/art-news/market/gustav-klimt-most-expensive-works-sold-at-auction-1234801492/",
       "source": "ARTnews",
       "published": "2026-11-18T02:44:37+00:00",
+      "priority_score": 4,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "dfe8b444b4334e565680",
+      "title": "The Toronto Biennial Keeps the Beat, Nearly In Time",
+      "url": "https://www.artnews.com/art-news/reviews/things-fall-apart-toronoto-biennial-1234808659/",
+      "source": "ARTnews",
+      "published": "2026-12-08T20:28:55+00:00",
       "priority_score": 4,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1528,18 +1636,6 @@
       "publication_approved": false
     },
     {
-      "id": "fedc4901b6eef76f03f8",
-      "title": "El Anatsui, Ugo Rondinone, and Monika Sosnowska Among 12 New Monumental Public Commissions for Riyadh",
-      "url": "https://www.artnews.com/art-news/news/riyadh-commissions-el-anatsui-ugo-rondinone-1234809841/",
-      "source": "ARTnews",
-      "published": "2026-12-08T18:14:31+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "730c57a2cc8f893558e2",
       "title": "Emmanuel Macron Fires President of Marseille’s MuCEM After Official Investigations Put the Institution ‘at Risk’",
       "url": "https://www.artnews.com/art-news/news/emmanuel-macron-fires-president-marseilles-mucem-museum-1234810421/",
@@ -1617,18 +1713,6 @@
       "url": "https://www.artnews.com/art-news/news/report-details-minor-damage-bayeux-tapestry-following-journey-1234808106/",
       "source": "ARTnews",
       "published": "2026-11-27T16:21:49+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "794c65f9fede2137e5d8",
-      "title": "Findings at 1,500-Year-Old Royal Tombs and Burial Pit in Guatemala Hint at ‘Hostile Takeover’ of the Maya",
-      "url": "https://www.artnews.com/art-news/news/intact-royal-tombs-discovery-guatemala-cremation-pit-1234809852/",
-      "source": "ARTnews",
-      "published": "2026-12-08T20:48:38+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1773,6 +1857,18 @@
       "url": "https://www.artnews.com/art-news/news/german-museum-transforms-collection-galleries-into-gym-1234808112/",
       "source": "ARTnews",
       "published": "2026-11-27T18:23:54+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "2983ec64726bb091ebf9",
+      "title": "Germany’s Federal Government Returns Nazi-Looted Drawing to Original Owners’ Heirs",
+      "url": "https://www.artnews.com/art-news/news/germany-returns-nazi-looted-drawing-to-heirs-berlin-dealer-1234810447/",
+      "source": "ARTnews",
+      "published": "2026-12-11T23:00:10+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1996,18 +2092,6 @@
       "publication_approved": false
     },
     {
-      "id": "3e1422e10594b324c453",
-      "title": "Looking Back at 30 Years of AIDS Activism Through ‘Day With(out) Art’",
-      "url": "https://www.thisiscolossal.com/2026/12/visual-aids-day-without-art-book/",
-      "source": "Colossal",
-      "published": "2026-12-08T20:11:46+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "fc018f4570e7b3cae848",
       "title": "Louvre, Picasso Museum, Musée d’Orsay Will Close Saturday In Anticipation of Hard-Left Groups Targeting Public Buildings, Says Interior Minister",
       "url": "https://www.artnews.com/art-news/news/louvre-picasso-museum-musee-dorsay-will-close-saturday-paris-protests-1234803645/",
@@ -2097,18 +2181,6 @@
       "url": "https://www.artnews.com/art-news/news/museum-wiesbaden-human-remains-restitution-indonesia-1234804669/",
       "source": "ARTnews",
       "published": "2026-11-04T19:53:10+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "c7a64cfd6f241c0e2efe",
-      "title": "NASA’s Nancy Grace Roman Telescope Unveils Its First Billion-Pixel Images of Space",
-      "url": "https://www.thisiscolossal.com/2026/12/nasa-nancy-grace-roman-telescope-first-images/",
-      "source": "Colossal",
-      "published": "2026-12-08T16:43:26+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2260,35 +2332,11 @@
       "publication_approved": false
     },
     {
-      "id": "15bb563d6c7e7ae22808",
-      "title": "Pioneer Works Founder Dustin Yellin Pledges to Give $85,000 Palantir Fee to Charity",
-      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-dustin-yellin-fee-charity-1234809830/",
-      "source": "ARTnews",
-      "published": "2026-12-08T18:05:34+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "95361a523c7ffbd841b6",
       "title": "Pioneer Works’ Canceled Book Fair Rebrands as Playback, Secures New Venue in Red Hook",
       "url": "https://www.artnews.com/art-news/news/pioneer-works-cancelled-book-fair-press-play-playback-1234810250/",
       "source": "ARTnews",
       "published": "2026-12-10T19:39:19+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "46e6d3efa812414bdaff",
-      "title": "President of South Africa Pledges to Repatriate Artifacts and Remains Inherited from Country’s Colonial Past",
-      "url": "https://www.artnews.com/art-news/news/south-africaa-president-cyril-ramaphosa-pledges-repatriate-artifacts-colonial-past-1234809960/",
-      "source": "ARTnews",
-      "published": "2026-12-08T20:50:15+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2325,18 +2373,6 @@
       "url": "https://www.artnews.com/art-news/news/national-museum-of-colombia-protests-1234802997/",
       "source": "ARTnews",
       "published": "2026-10-19T19:19:36+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "43cfa5ad96a321e22a61",
-      "title": "Ratur’s Monumental Still-Life Murals Nod to Nature, Place, and Cultural Identity",
-      "url": "https://www.thisiscolossal.com/2026/12/ratur-monumental-still-life-murals/",
-      "source": "Colossal",
-      "published": "2026-12-08T17:17:43+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2428,6 +2464,18 @@
       "publication_approved": false
     },
     {
+      "id": "8f2f856b4e0402c3684c",
+      "title": "Sotheby’s $41.6 M. Lalanne Sale Caps a Record Year for the Artists",
+      "url": "https://www.artnews.com/art-news/market/sothebys-les-lalanne-auction-record-2026-1234809853/",
+      "source": "ARTnews",
+      "published": "2026-12-08T20:20:18+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "48493356daa59ffa7cc3",
       "title": "Sotheby’s Brought in $58 M. with Seven Auctions During Abu Dhabi Collectors’ Week",
       "url": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440/",
@@ -2476,6 +2524,18 @@
       "publication_approved": false
     },
     {
+      "id": "7865bcceb4e7bc17c032",
+      "title": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
+      "url": "https://www.artnews.com/art-in-america/features/stephen-shore-unhinged-mental-image-nypl-1234810360/",
+      "source": "ARTnews",
+      "published": "2026-12-11T23:22:05+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "d3fccb0ec711b42a9a29",
       "title": "Studio Museum Announces New Artists-in-Residence",
       "url": "https://hyperallergic.com/studio-museum-announces-new-artists-in-residence/",
@@ -2500,18 +2560,6 @@
       "publication_approved": false
     },
     {
-      "id": "838415fbfc188e0e66e3",
-      "title": "Takashi Murakami Debuts New Watch Brand Time Objects With ‘Skull Flowers’ Tourbillon",
-      "url": "https://www.artnews.com/art-news/news/takashi-murakami-watch-brand-time-objects-1234809950/",
-      "source": "ARTnews",
-      "published": "2026-12-08T20:45:13+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "16d072516cded9a20ef9",
       "title": "The 2026 Northern Lights Photographer of the Year Winners Capture a World Aglow",
       "url": "https://www.thisiscolossal.com/2026/12/2026-northern-lights-photographer-of-the-year-winners/",
@@ -2529,18 +2577,6 @@
       "url": "https://www.artnews.com/list/art-news/market/art-basel-paris-2026-best-booths-1234803335/",
       "source": "ARTnews",
       "published": "2026-10-22T04:30:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "63378ac69a301d0da8ec",
-      "title": "The Best Digital Art of 2026, According to Curators, Artists, and Critics",
-      "url": "https://www.artnews.com/list/art-news/artists/best-digital-art-2026-according-to-curators-artists-critics-1234809871/",
-      "source": "ARTnews",
-      "published": "2026-12-08T21:26:50+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2625,30 +2661,6 @@
       "url": "https://www.artnews.com/art-news/artists/thelma-golden-to-step-down-director-studio-museum-in-harlem-1234807621/",
       "source": "ARTnews",
       "published": "2026-11-24T21:52:47+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "d073b18a0a66e4baa6fe",
-      "title": "Through Ethereal Paintings, Ian Beck Balances Dappled Light and Soft Shadows",
-      "url": "https://www.thisiscolossal.com/2026/12/ian-beck-paintings/",
-      "source": "Colossal",
-      "published": "2026-12-07T23:01:30+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "39136595e372dd1d2f29",
-      "title": "Trump Plans to Spend $300 Million TikTok Settlement on Triumphal Arch, Ballroom and Other Construction Projects",
-      "url": "https://www.artnews.com/art-news/news/trump-plans-spend-300-million-tiktok-settlement-interiors-1234809807/",
-      "source": "ARTnews",
-      "published": "2026-12-08T18:13:24+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -5152,6 +5164,18 @@
       "publication_approved": false
     },
     {
+      "id": "fedc4901b6eef76f03f8",
+      "title": "El Anatsui, Ugo Rondinone, and Monika Sosnowska Among 12 New Monumental Public Commissions for Riyadh",
+      "url": "https://www.artnews.com/art-news/news/riyadh-commissions-el-anatsui-ugo-rondinone-1234809841/",
+      "source": "ARTnews",
+      "published": "2026-12-08T18:14:31+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "2d7ca89166389b951841",
       "title": "El Greco Masterpiece Gets Its Colors Back After More Than 400 Years",
       "url": "https://www.artnews.com/art-news/news/el-greco-martyrdom-saint-maurice-restoration-1234807093/",
@@ -5325,6 +5349,18 @@
       "url": "https://hyperallergic.com/fernando-calvillo-beloved-fixture-of-oklahomas-art-community-dies-in-train-crash-in-spain/",
       "source": "Hyperallergic",
       "published": "2026-11-03T22:05:07+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "794c65f9fede2137e5d8",
+      "title": "Findings at 1,500-Year-Old Royal Tombs and Burial Pit in Guatemala Hint at ‘Hostile Takeover’ of the Maya",
+      "url": "https://www.artnews.com/art-news/news/intact-royal-tombs-discovery-guatemala-cremation-pit-1234809852/",
+      "source": "ARTnews",
+      "published": "2026-12-08T20:48:38+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -7012,6 +7048,18 @@
       "publication_approved": false
     },
     {
+      "id": "3e1422e10594b324c453",
+      "title": "Looking Back at 30 Years of AIDS Activism Through ‘Day With(out) Art’",
+      "url": "https://www.thisiscolossal.com/2026/12/visual-aids-day-without-art-book/",
+      "source": "Colossal",
+      "published": "2026-12-08T20:11:46+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "77d3afa30758a6e6adef",
       "title": "Louis Vuitton Launches Three Fragrances as Part of Expansive Keith Haring Collection",
       "url": "https://www.artnews.com/art-news/news/louis-vuitton-keith-haring-fragrances-1234806425/",
@@ -7672,6 +7720,18 @@
       "publication_approved": false
     },
     {
+      "id": "c7a64cfd6f241c0e2efe",
+      "title": "NASA’s Nancy Grace Roman Telescope Unveils Its First Billion-Pixel Images of Space",
+      "url": "https://www.thisiscolossal.com/2026/12/nasa-nancy-grace-roman-telescope-first-images/",
+      "source": "Colossal",
+      "published": "2026-12-08T16:43:26+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "3dc75730dcea00fd350e",
       "title": "NFL COLOR FIELD Program to Debut With Jammie Holmes Artwork Before First Football Game in France",
       "url": "https://www.artnews.com/art-news/news/nfl-color-field-jammie-holmes-paris-1234803226/",
@@ -8200,6 +8260,18 @@
       "publication_approved": false
     },
     {
+      "id": "15bb563d6c7e7ae22808",
+      "title": "Pioneer Works Founder Dustin Yellin Pledges to Give $85,000 Palantir Fee to Charity",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-dustin-yellin-fee-charity-1234809830/",
+      "source": "ARTnews",
+      "published": "2026-12-08T18:05:34+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "fa8fc047046c90200fb5",
       "title": "Pioneer Works’s ‘Unacceptable’ Palantir Party Denounced by Dozens of Artists in Open Letter",
       "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-party-artists-open-letter-1234809456/",
@@ -8313,6 +8385,18 @@
       "url": "https://www.artnews.com/art-news/news/trump-proclamation-seeks-oval-office-national-monument-1234804961/",
       "source": "ARTnews",
       "published": "2026-11-06T20:57:36+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "46e6d3efa812414bdaff",
+      "title": "President of South Africa Pledges to Repatriate Artifacts and Remains Inherited from Country’s Colonial Past",
+      "url": "https://www.artnews.com/art-news/news/south-africaa-president-cyril-ramaphosa-pledges-repatriate-artifacts-colonial-past-1234809960/",
+      "source": "ARTnews",
+      "published": "2026-12-08T20:50:15+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -8481,6 +8565,18 @@
       "url": "https://www.artnews.com/art-news/news/mca-chicago-guthman-gift-rashid-johnson-christopher-wool-1234806296/",
       "source": "ARTnews",
       "published": "2026-11-17T13:59:12+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "43cfa5ad96a321e22a61",
+      "title": "Ratur’s Monumental Still-Life Murals Nod to Nature, Place, and Cultural Identity",
+      "url": "https://www.thisiscolossal.com/2026/12/ratur-monumental-still-life-murals/",
+      "source": "Colossal",
+      "published": "2026-12-08T17:17:43+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -9268,6 +9364,18 @@
       "publication_approved": false
     },
     {
+      "id": "838415fbfc188e0e66e3",
+      "title": "Takashi Murakami Debuts New Watch Brand Time Objects With ‘Skull Flowers’ Tourbillon",
+      "url": "https://www.artnews.com/art-news/news/takashi-murakami-watch-brand-time-objects-1234809950/",
+      "source": "ARTnews",
+      "published": "2026-12-08T20:45:13+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "4c3d679e16304d1c2d14",
       "title": "Take a ‘Heat Check’ in Jorge Mañes Rubio’s Game of Basketball Made of Glass",
       "url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/",
@@ -9525,6 +9633,18 @@
       "url": "https://www.artnews.com/list/art-news/market/1-54-london-2026-best-booths-1234802855/",
       "source": "ARTnews",
       "published": "2026-10-17T15:27:18+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "63378ac69a301d0da8ec",
+      "title": "The Best Digital Art of 2026, According to Curators, Artists, and Critics",
+      "url": "https://www.artnews.com/list/art-news/artists/best-digital-art-2026-according-to-curators-artists-critics-1234809871/",
+      "source": "ARTnews",
+      "published": "2026-12-08T21:26:50+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -9976,6 +10096,18 @@
       "publication_approved": false
     },
     {
+      "id": "d073b18a0a66e4baa6fe",
+      "title": "Through Ethereal Paintings, Ian Beck Balances Dappled Light and Soft Shadows",
+      "url": "https://www.thisiscolossal.com/2026/12/ian-beck-paintings/",
+      "source": "Colossal",
+      "published": "2026-12-07T23:01:30+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "aeda45dcbaebd662db05",
       "title": "Timeless Totemic Figures by Izumi Kato Coexist in an Otherworldly Aquatic Realm",
       "url": "https://www.thisiscolossal.com/2026/10/izumi-kato-paintings-sculptures/",
@@ -10089,6 +10221,18 @@
       "url": "https://www.artnews.com/art-news/news/trump-convenes-final-review-for-triumphal-arch-1234804804/",
       "source": "ARTnews",
       "published": "2026-11-05T21:33:18+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "39136595e372dd1d2f29",
+      "title": "Trump Plans to Spend $300 Million TikTok Settlement on Triumphal Arch, Ballroom and Other Construction Projects",
+      "url": "https://www.artnews.com/art-news/news/trump-plans-spend-300-million-tiktok-settlement-interiors-1234809807/",
+      "source": "ARTnews",
+      "published": "2026-12-08T18:13:24+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
