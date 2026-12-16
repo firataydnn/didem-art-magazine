@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T07:00:58.206547+00:00",
+  "generated_at": "2026-12-16T18:58:58.047503+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -234,6 +234,11 @@
       "status": "reachable",
       "candidates": [
         {
+          "title": "Type: story Category: Press Release Sotheby's Projects Record 2026 Sales of $9.7 Billion",
+          "url": "https://www.sothebys.com/articles/sothebys-projects-record-2026-sales-of-9-7-billion-1",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Type: story Category: Press Release 4-Inch Ancient Egyptian Figure of a Hippopotamus at Sotheby's New York this February | Est. $1.5-2.5 million",
           "url": "https://www.sothebys.com/articles/4-inch-ancient-egyptian-figure-of-a-hippopotamus-at-sothebys-new-york-this-february-est-1-5-2-5-million",
           "status": "institutional_page_link_unverified_date"
@@ -276,11 +281,6 @@
         {
           "title": "Type: story Category: Press Release Sotheby's Important Watches Auction Achieves $33.5M | Second Highest Total for a Watches Sale at Sotheby's New York",
           "url": "https://www.sothebys.com/articles/sothebys-important-watches-auction-achieves-33-5m-second-highest-total-for-a-watches-sale-at-sothebys-new-york",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Sotheby's Collectors' Week in Abu Dhabi Now Open",
-          "url": "https://www.sothebys.com/en/articles/sothebys-collectors-week-in-abu-dhabi-now-open",
           "status": "institutional_page_link_unverified_date"
         }
       ],
