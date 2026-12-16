@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 925,
+  "count": 928,
   "possible_duplicates": 2,
   "items": [
     {
@@ -21,6 +21,18 @@
       "url": "https://www.artnews.com/art-news/news/4000-year-old-egyptian-hippo-figurine-auction-sothebys-masters-week-1234810777/",
       "source": "ARTnews",
       "published": "2026-12-15T21:28:53+00:00",
+      "priority_score": 10,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "220b079a72a36672c2db",
+      "title": "Investigation Uncovers Suspected Fake Banksys Sold by Auction Houses, Brazilian Artist Emmanuel Nassar Has Died, Leaning Tower of Pisa Is Straightening, and More: Morning Links for December 16, 2026",
+      "url": "https://www.artnews.com/art-news/news/art-news-banksy-pisa-tower-morning-links-december-16-1234810866/",
+      "source": "ARTnews",
+      "published": "2026-12-16T12:30:00+00:00",
       "priority_score": 10,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -136,6 +148,18 @@
       "publication_approved": false
     },
     {
+      "id": "fda8d6b9dba6da77711a",
+      "title": "Painter Sues Hallmark over Christmas Movie, Alleging That His Artwork Was Used Without Permission",
+      "url": "https://www.artnews.com/art-news/news/painter-sues-hallmark-christmas-movie-portrait-1234810872/",
+      "source": "ARTnews",
+      "published": "2026-12-16T14:35:11+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "999394bfbf43ff093f0c",
       "title": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M.",
       "url": "https://www.artnews.com/art-news/market/sothebys-achieves-record-design-total-with-276-7-m-2026-1234810620/",
@@ -153,6 +177,18 @@
       "url": "https://www.artnews.com/art-news/market/sothebys-abu-dhabi-adq-investment-financial-filings-1234810739/",
       "source": "ARTnews",
       "published": "2026-12-15T18:01:44+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "53e5e9e9855e64c869c5",
+      "title": "Take the Colossal Reader Survey and Enter to Win a $100 Colossal Shop Gift Card",
+      "url": "https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/",
+      "source": "Colossal",
+      "published": "2026-12-16T14:45:34+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -249,30 +285,6 @@
       "url": "https://www.artnews.com/art-news/news/villa-dominguez-jewish-museum-open-clash-local-government-1234803039/",
       "source": "ARTnews",
       "published": "2026-10-20T14:28:22+00:00",
-      "priority_score": 6,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "cc6d2ce76323d05e07de",
-      "title": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
-      "url": "https://www.artnews.com/art-news/news/mark-leckey-british-pavilion-2028-venice-biennale-1234810078/",
-      "source": "ARTnews",
-      "published": "2026-12-09T15:55:59+00:00",
-      "priority_score": 6,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "3f083f55bf10622f5f6d",
-      "title": "Mark Leckey Selected to Represent Britain at 2028 Venice Biennale, Frank Miller, Legendary Comic-Book Creator, Has Died at 69, and More: Morning Links for December 9, 2026",
-      "url": "https://www.artnews.com/art-news/news/frank-miller-comic-book-creator-died-at-69-morning-links-1234810082/",
-      "source": "ARTnews",
-      "published": "2026-12-09T14:25:00+00:00",
       "priority_score": 6,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -849,6 +861,30 @@
       "url": "https://www.artnews.com/art-news/news/lorna-simpson-2027-wolfgang-hahn-prize-1234805680/",
       "source": "ARTnews",
       "published": "2026-11-12T20:54:31+00:00",
+      "priority_score": 4,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "cc6d2ce76323d05e07de",
+      "title": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
+      "url": "https://www.artnews.com/art-news/news/mark-leckey-british-pavilion-2028-venice-biennale-1234810078/",
+      "source": "ARTnews",
+      "published": "2026-12-09T15:55:59+00:00",
+      "priority_score": 4,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3f083f55bf10622f5f6d",
+      "title": "Mark Leckey Selected to Represent Britain at 2028 Venice Biennale, Frank Miller, Legendary Comic-Book Creator, Has Died at 69, and More: Morning Links for December 9, 2026",
+      "url": "https://www.artnews.com/art-news/news/frank-miller-comic-book-creator-died-at-69-morning-links-1234810082/",
+      "source": "ARTnews",
+      "published": "2026-12-09T14:25:00+00:00",
       "priority_score": 4,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2212,18 +2248,6 @@
       "publication_approved": false
     },
     {
-      "id": "f8d2b554f9ee86dc0a22",
-      "title": "Netflix’s Basquiat Documentary Doesn’t Want You to Know the Full Truth",
-      "url": "https://www.artnews.com/art-news/reviews/netflix-basquiat-documentary-jean-michel-review-1234809894/",
-      "source": "ARTnews",
-      "published": "2026-12-09T10:00:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "d66ee348c598a6f073a2",
       "title": "New Eames Museum in California Funded in Part by Trump Appointee",
       "url": "https://www.artnews.com/art-news/news/eames-museum-funding-joe-gebbia-trump-appointee-1234804508/",
@@ -2560,18 +2584,6 @@
       "publication_approved": false
     },
     {
-      "id": "16d072516cded9a20ef9",
-      "title": "The 2026 Northern Lights Photographer of the Year Winners Capture a World Aglow",
-      "url": "https://www.thisiscolossal.com/2026/12/2026-northern-lights-photographer-of-the-year-winners/",
-      "source": "Colossal",
-      "published": "2026-12-09T15:59:57+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "d1d80d7e68c6b81bb76d",
       "title": "The Best Booths at Art Basel Paris, From Tar Paintings to a Falling Knife",
       "url": "https://www.artnews.com/list/art-news/market/art-basel-paris-2026-best-booths-1234803335/",
@@ -2589,18 +2601,6 @@
       "url": "https://www.artnews.com/list/art-news/market/art-basel-paris-2026-public-program-best-works-1234803248/",
       "source": "ARTnews",
       "published": "2026-10-21T16:05:56+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "63511a0b4ded512913fe",
-      "title": "The Defining Artworks of 2026",
-      "url": "https://www.artnews.com/list/art-news/news/2026-defining-artworks-1234809482/",
-      "source": "ARTnews",
-      "published": "2026-12-09T12:41:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2637,18 +2637,6 @@
       "url": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/",
       "source": "ARTnews",
       "published": "2026-11-28T10:00:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "1ce36a70646c5e07e2b9",
-      "title": "The Pollock-Krasner Foundation’s 2026 Grants, Totaling $2.5 M., Recognize Judith Bernstein and Taryn Simon with Namesake Awards",
-      "url": "https://www.artnews.com/art-news/news/the-pollock-krasner-foundations-2026-grants-totaling-2-5-m-recognize-judith-bernstein-and-taryn-simon-with-namesake-awards-1234809595/",
-      "source": "ARTnews",
-      "published": "2026-12-09T15:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2805,18 +2793,6 @@
       "url": "https://www.artnews.com/art-news/market/yayoi-kusama-infinity-net-painting-record-sale-sothebys-1234806198/",
       "source": "ARTnews",
       "published": "2026-11-17T02:08:25+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "cdec74da274c4a48c6f0",
-      "title": "Your Winter Guide: 19 Art World Highlights Not to Miss",
-      "url": "https://www.artnews.com/list/art-in-america/columns/winter-guide-art-world-datebook-1234809732/",
-      "source": "ARTnews",
-      "published": "2026-12-09T15:39:35+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -7804,6 +7780,18 @@
       "publication_approved": false
     },
     {
+      "id": "f8d2b554f9ee86dc0a22",
+      "title": "Netflix’s Basquiat Documentary Doesn’t Want You to Know the Full Truth",
+      "url": "https://www.artnews.com/art-news/reviews/netflix-basquiat-documentary-jean-michel-review-1234809894/",
+      "source": "ARTnews",
+      "published": "2026-12-09T10:00:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "0a41ad5935e062d07ead",
       "title": "New Archaeological Discoveries Made at Etruscan Necropolis in Italy",
       "url": "https://www.artnews.com/art-news/news/archeological-discoveries-made-etruscan-necropolis-italy-1234805290/",
@@ -9508,6 +9496,18 @@
       "publication_approved": false
     },
     {
+      "id": "16d072516cded9a20ef9",
+      "title": "The 2026 Northern Lights Photographer of the Year Winners Capture a World Aglow",
+      "url": "https://www.thisiscolossal.com/2026/12/2026-northern-lights-photographer-of-the-year-winners/",
+      "source": "Colossal",
+      "published": "2026-12-09T15:59:57+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "36126ea32f0e94d2433d",
       "title": "The 98-Year-Old Pop Art Queen Behind an Iconic Lichtenstein Billboard",
       "url": "https://hyperallergic.com/the-98-year-old-pop-art-queen-behind-an-iconic-lichtenstein-billboard/",
@@ -9712,6 +9712,18 @@
       "publication_approved": false
     },
     {
+      "id": "63511a0b4ded512913fe",
+      "title": "The Defining Artworks of 2026",
+      "url": "https://www.artnews.com/list/art-news/news/2026-defining-artworks-1234809482/",
+      "source": "ARTnews",
+      "published": "2026-12-09T12:41:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "b0eae59539ef4359167b",
       "title": "The Ebullient Ecofeminism of Carolina Caycedo",
       "url": "https://hyperallergic.com/the-ebullient-ecofeminism-of-carolina-caycedo/",
@@ -9885,6 +9897,18 @@
       "url": "https://www.thisiscolossal.com/2026/11/paper-trail-animal-don-hertzfeldt/",
       "source": "Colossal",
       "published": "2026-11-16T18:47:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "1ce36a70646c5e07e2b9",
+      "title": "The Pollock-Krasner Foundation’s 2026 Grants, Totaling $2.5 M., Recognize Judith Bernstein and Taryn Simon with Namesake Awards",
+      "url": "https://www.artnews.com/art-news/news/the-pollock-krasner-foundations-2026-grants-totaling-2-5-m-recognize-judith-bernstein-and-taryn-simon-with-namesake-awards-1234809595/",
+      "source": "ARTnews",
+      "published": "2026-12-09T15:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -10821,6 +10845,18 @@
       "url": "https://hyperallergic.com/your-midterm-guide-to-voting-for-the-arts/",
       "source": "Hyperallergic",
       "published": "2026-11-03T11:00:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "cdec74da274c4a48c6f0",
+      "title": "Your Winter Guide: 19 Art World Highlights Not to Miss",
+      "url": "https://www.artnews.com/list/art-in-america/columns/winter-guide-art-world-datebook-1234809732/",
+      "source": "ARTnews",
+      "published": "2026-12-09T15:39:35+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",

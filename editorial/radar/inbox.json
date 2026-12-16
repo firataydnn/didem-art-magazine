@@ -2,6 +2,45 @@
   "schema": 1,
   "items": [
     {
+      "id": "fda8d6b9dba6da77711a",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Painter Sues Hallmark over Christmas Movie, Alleging That His Artwork Was Used Without Permission",
+      "url": "https://www.artnews.com/art-news/news/painter-sues-hallmark-christmas-movie-portrait-1234810872/",
+      "published": "2026-12-16T14:35:11+00:00",
+      "summary": "Michael Shane Neal has previously painted George H. W. Bush, John Lewis, and others.",
+      "discovered": "2026-12-16T16:04:59.731673+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "220b079a72a36672c2db",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Investigation Uncovers Suspected Fake Banksys Sold by Auction Houses, Brazilian Artist Emmanuel Nassar Has Died, Leaning Tower of Pisa Is Straightening, and More: Morning Links for December 16, 2026",
+      "url": "https://www.artnews.com/art-news/news/art-news-banksy-pisa-tower-morning-links-december-16-1234810866/",
+      "published": "2026-12-16T12:30:00+00:00",
+      "summary": "Here's what we're reading this morning.",
+      "discovered": "2026-12-16T16:04:59.731673+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "53e5e9e9855e64c869c5",
+      "source": "Colossal",
+      "category": "gorsel-kultur",
+      "title": "Take the Colossal Reader Survey and Enter to Win a $100 Colossal Shop Gift Card",
+      "url": "https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/",
+      "published": "2026-12-16T14:45:34+00:00",
+      "summary": "It only takes one to two minutes to complete. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Take the Colossal Reader Survey and Enter to Win a $100 Colossal Shop Gift Card appeared first on Colossal .",
+      "discovered": "2026-12-16T16:04:59.731673+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "8eb31cddb9c1d2cbcdad",
       "source": "ARTnews",
       "category": "sanat-basini",
