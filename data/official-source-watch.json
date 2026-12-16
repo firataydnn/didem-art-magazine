@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T12:46:43.614475+00:00",
+  "generated_at": "2026-12-16T07:00:58.206547+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -234,6 +234,11 @@
       "status": "reachable",
       "candidates": [
         {
+          "title": "Type: story Category: Press Release 4-Inch Ancient Egyptian Figure of a Hippopotamus at Sotheby's New York this February | Est. $1.5-2.5 million",
+          "url": "https://www.sothebys.com/articles/4-inch-ancient-egyptian-figure-of-a-hippopotamus-at-sothebys-new-york-this-february-est-1-5-2-5-million",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Type: story Category: Press Release Sotheby's December Design Sales Total Historic $73 Million in New York, Capping a Record-Breaking Year",
           "url": "https://www.sothebys.com/articles/sothebys-december-design-sales-total-historic-73-million-in-new-york-capping-a-record-breaking-year",
           "status": "institutional_page_link_unverified_date"
@@ -269,18 +274,13 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
+          "title": "Type: story Category: Press Release Sotheby's Important Watches Auction Achieves $33.5M | Second Highest Total for a Watches Sale at Sotheby's New York",
+          "url": "https://www.sothebys.com/articles/sothebys-important-watches-auction-achieves-33-5m-second-highest-total-for-a-watches-sale-at-sothebys-new-york",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Type: story Category: Press Release Sotheby's Collectors' Week in Abu Dhabi Now Open",
           "url": "https://www.sothebys.com/en/articles/sothebys-collectors-week-in-abu-dhabi-now-open",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release TADEJ POGAČAR's Historic Colnago Bikes Come To Auction at Sotheby's Abu Dhabi",
-          "url": "https://www.sothebys.com/articles/tadej-pogacars-historic-colnago-bikes-come-to-auction-at-sothebys-abu-dhabi",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Last Chance Auction - The Greatest Collection of Vintage Cartier Watches: Final Sale at Sotheby's Abu Dhabi",
-          "url": "https://www.sothebys.com/articles/last-chance-auction-the-greatest-collection-of-vintage-cartier-watches-final-sale-at-sothebys-abu-dhabi",
           "status": "institutional_page_link_unverified_date"
         }
       ],
