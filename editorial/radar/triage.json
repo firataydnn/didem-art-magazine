@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 940,
+  "count": 941,
   "possible_duplicates": 2,
   "items": [
     {
@@ -88,12 +88,12 @@
       "publication_approved": false
     },
     {
-      "id": "66f195037005b880f18a",
-      "title": "The Most Expensive Works by Paul Cezanne Ever Sold at Auction",
-      "url": "https://www.artnews.com/list/art-news/artists/paul-cezanne-most-expensive-works-ever-auctioned-1234809632/",
+      "id": "b59bdd522bf2b946d139",
+      "title": "A Jörg Immendorff Retrospective Pairs Orgiastic Canvases with Existential Questions",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/jorg-immendorff-retrospective-dusseldorf-kunstpalast-1234810984/",
       "source": "ARTnews",
-      "published": "2026-12-14T10:00:00+00:00",
-      "priority_score": 8,
+      "published": "2026-12-17T10:00:00+00:00",
+      "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -357,6 +357,18 @@
       "url": "https://www.artnews.com/art-news/news/sothebys-hedreen-auction-proceeds-will-repay-loan-not-fund-university-museum-report-1234805958/",
       "source": "ARTnews",
       "published": "2026-11-13T21:36:03+00:00",
+      "priority_score": 6,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "66f195037005b880f18a",
+      "title": "The Most Expensive Works by Paul Cezanne Ever Sold at Auction",
+      "url": "https://www.artnews.com/list/art-news/artists/paul-cezanne-most-expensive-works-ever-auctioned-1234809632/",
+      "source": "ARTnews",
+      "published": "2026-12-14T10:00:00+00:00",
       "priority_score": 6,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",

@@ -2,6 +2,19 @@
   "schema": 1,
   "items": [
     {
+      "id": "b59bdd522bf2b946d139",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "A Jörg Immendorff Retrospective Pairs Orgiastic Canvases with Existential Questions",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/jorg-immendorff-retrospective-dusseldorf-kunstpalast-1234810984/",
+      "published": "2026-12-17T10:00:00+00:00",
+      "summary": "The show offers an occasion to reflect on questions that are genuinely timeless.",
+      "discovered": "2026-12-17T11:45:46.505076+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "7490535645157a575231",
       "source": "ARTnews",
       "category": "sanat-basini",
