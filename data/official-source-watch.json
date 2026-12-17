@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T08:33:07.051711+00:00",
+  "generated_at": "2026-12-17T16:40:20.663417+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -150,8 +150,8 @@
           "status": "institutional_page_link_unverified_date"
         },
         {
-          "title": "Exposition inaugurale A truly immense journey 28 novembre 2026 - 10 janvier 2028 KANAL-Centre Pompidou, Bruxelles (Belgique) Communiqué de presse",
-          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/a-truly-immense-journey",
+          "title": "Exposition Cezanne et nous 23 septembre 2026 - 17 janvier 2027 Grand Palais | Galerie 3 et 4 Communiqué de presse",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/espace-presse/cezanne-et-nous",
           "status": "institutional_page_link_unverified_date"
         }
       ],
@@ -234,6 +234,16 @@
       "status": "reachable",
       "candidates": [
         {
+          "title": "Type: story Category: Press Release Sotheby's To Offer The Most Valuable Collection of American Whiskey Ever To Come To Auction",
+          "url": "https://www.sothebys.com/articles/sothebys-to-offer-the-most-valuable-collection-of-american-whiskey-ever-to-come-to-auction",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Type: story Category: Press Release From Fabergé to Russian Paintings, A La Vieille Russie Sale Achieves $23 Million at Sotheby's New York",
+          "url": "https://www.sothebys.com/articles/from-faberge-to-russian-paintings-a-la-vieille-russie-sale-achieves-23-million-at-sothebys-new-york",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
           "title": "Type: story Category: Press Release Sotheby's Projects Record 2026 Sales of $9.7 Billion",
           "url": "https://www.sothebys.com/articles/sothebys-projects-record-2026-sales-of-9-7-billion-1",
           "status": "institutional_page_link_unverified_date"
@@ -272,16 +282,6 @@
           "title": "Type: story Category: Press Release A Champion Result: DeLorenzo Sale Achieves $10M, 100% Sold at Sotheby's",
           "url": "https://www.sothebys.com/articles/a-champion-result-delorenzo-sale-achieves-10m-100-sold-at-sothebys",
           "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Les Lalanne Rule the Concrete Jungle: $41.6M Sale Caps Record $133.4M Year at Sotheby's",
-          "url": "https://www.sothebys.com/articles/les-lalanne-rule-the-concrete-jungle-41-6m-sale-caps-record-133-4m-year-at-sothebys",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Type: story Category: Press Release Sotheby's Important Watches Auction Achieves $33.5M | Second Highest Total for a Watches Sale at Sotheby's New York",
-          "url": "https://www.sothebys.com/articles/sothebys-important-watches-auction-achieves-33-5m-second-highest-total-for-a-watches-sale-at-sothebys-new-york",
-          "status": "institutional_page_link_unverified_date"
         }
       ],
       "page_title": "Press | Art Sales, Auctions and Evaluations | Sotheby'sChevron"
@@ -291,9 +291,15 @@
       "url": "https://press.christies.com/section/press-releases/?lang=eng",
       "region": "GLOBAL",
       "access": "public",
-      "status": "failed",
-      "candidates": [],
-      "error": "URLError: <urlopen error timed out>"
+      "status": "reachable",
+      "candidates": [
+        {
+          "title": "If you need any assistance with registering, please contact us",
+          "url": "https://press.christies.com/section/press-team/?lang=eng",
+          "status": "institutional_page_link_unverified_date"
+        }
+      ],
+      "page_title": "Christie's Press Releases | Latest Auction News"
     },
     {
       "name": "İstanbul Modern",
@@ -324,9 +330,20 @@
       "url": "https://www.labiennale.org/en/news",
       "region": "ITALY",
       "access": "public",
-      "status": "failed",
-      "candidates": [],
-      "error": "URLError: <urlopen error timed out>"
+      "status": "reachable",
+      "candidates": [
+        {
+          "title": "Exhibitions and activities",
+          "url": "https://www.labiennale.org/en/asac/exhibitions-and-activities",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Virtual Exhibitions",
+          "url": "https://www.labiennale.org/en/asac/virtual-exhibitiions",
+          "status": "institutional_page_link_unverified_date"
+        }
+      ],
+      "page_title": "News"
     },
     {
       "name": "Tate",
@@ -336,8 +353,8 @@
       "status": "reachable",
       "candidates": [
         {
-          "title": "Exhibitions Frida: The Making of an Icon Tate Modern Until 3 Jan 2027 Free for Members",
-          "url": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
+          "title": "Exhibitions Vanessa Bell & Duncan Grant: Inside Bloomsbury Tate Britain Until 11 Apr 2027 Free for Members",
+          "url": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
           "status": "institutional_page_link_unverified_date"
         },
         {
