@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T01:26:39.490736+00:00",
+  "generated_at": "2026-12-17T08:33:07.051711+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -291,15 +291,9 @@
       "url": "https://press.christies.com/section/press-releases/?lang=eng",
       "region": "GLOBAL",
       "access": "public",
-      "status": "reachable",
-      "candidates": [
-        {
-          "title": "If you need any assistance with registering, please contact us",
-          "url": "https://press.christies.com/section/press-team/?lang=eng",
-          "status": "institutional_page_link_unverified_date"
-        }
-      ],
-      "page_title": "Christie's Press Releases | Latest Auction News"
+      "status": "failed",
+      "candidates": [],
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "name": "İstanbul Modern",
@@ -330,20 +324,9 @@
       "url": "https://www.labiennale.org/en/news",
       "region": "ITALY",
       "access": "public",
-      "status": "reachable",
-      "candidates": [
-        {
-          "title": "Exhibitions and activities",
-          "url": "https://www.labiennale.org/en/asac/exhibitions-and-activities",
-          "status": "institutional_page_link_unverified_date"
-        },
-        {
-          "title": "Virtual Exhibitions",
-          "url": "https://www.labiennale.org/en/asac/virtual-exhibitiions",
-          "status": "institutional_page_link_unverified_date"
-        }
-      ],
-      "page_title": "News"
+      "status": "failed",
+      "candidates": [],
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "name": "Tate",
