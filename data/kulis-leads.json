@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T22:12:57.800313+00:00",
-  "source_generated_at": "2026-12-17T22:12:38.395094+00:00",
+  "generated_at": "2026-12-18T01:31:20.308550+00:00",
+  "source_generated_at": "2026-12-18T01:30:45.728611+00:00",
   "notice": "Kulis aday bağlantıları. Metin, iddia, alıntı ve fotoğraf henüz ATELIER tarafından doğrulanmadı. Otomatik haber yayınlamaz.",
   "items": [
     {
@@ -62,7 +62,7 @@
       "source": "ARTnews",
       "published_at": "2026-12-16T22:17:19+00:00",
       "category": "KOLEKSİYONERLER",
-      "priority": 12,
+      "priority": 11,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
       "article_approved": false,
@@ -219,6 +219,19 @@
       "published_at": "2026-12-15T10:37:42+00:00",
       "category": "MÜZAYEDE MASASI",
       "priority": 10,
+      "editorial_status": "source_link_requires_review",
+      "source_verified": false,
+      "article_approved": false,
+      "image_rights": "not_cleared",
+      "note": "Publisher headline only. Not an independently checked art gossip report."
+    },
+    {
+      "title": "At the Jewish Museum, Ruth Patir Is More Than the Artist Who Closed Israel’s Venice Pavilion",
+      "url": "https://www.artnews.com/art-news/reviews/jewish-museum-ruth-patir-closed-israel-venice-pavilion-1234811051/",
+      "source": "ARTnews",
+      "published_at": "2026-12-17T22:10:35+00:00",
+      "category": "FUAR KORİDORU",
+      "priority": 9,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
       "article_approved": false,
@@ -395,19 +408,6 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
-      "url": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/",
-      "source": "ARTnews",
-      "published_at": "2026-12-15T22:23:47+00:00",
-      "category": "GALERİ KULİSİ",
-      "priority": 8,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
       "title": "Nan Goldin’s ‘Nationwide Street Gallery’ Rolls Out Across the UK",
       "url": "https://ocula.com/magazine/art-news/nan-goldin-billboards-uk-hayward-gallery/",
       "source": "Ocula",
@@ -447,10 +447,10 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "Maine’s Colby College Museum Taps Max Weintraub to Be Director",
-      "url": "https://www.artnews.com/art-news/news/max-weintraub-director-colby-college-museum-1234810719/",
+      "title": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
+      "url": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/",
       "source": "ARTnews",
-      "published_at": "2026-12-15T19:00:00+00:00",
+      "published_at": "2026-12-15T22:23:47+00:00",
       "category": "GALERİ KULİSİ",
       "priority": 7,
       "editorial_status": "source_link_requires_review",
@@ -460,11 +460,11 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "Exhibiting in grandma’s house: new Taiwanese art fair pairs international contemporary art with local heritage",
-      "url": "https://www.theartnewspaper.com/2026/12/15/exhibiting-grandmas-house-new-taiwanese-art-fair-pairs-international-contemporary-art-local-heritage",
-      "source": "The Art Newspaper",
-      "published_at": "2026-12-15T12:37:58+00:00",
-      "category": "FUAR KORİDORU",
+      "title": "Maine’s Colby College Museum Taps Max Weintraub to Be Director",
+      "url": "https://www.artnews.com/art-news/news/max-weintraub-director-colby-college-museum-1234810719/",
+      "source": "ARTnews",
+      "published_at": "2026-12-15T19:00:00+00:00",
+      "category": "GALERİ KULİSİ",
       "priority": 7,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
