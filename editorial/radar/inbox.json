@@ -2,6 +2,32 @@
   "schema": 1,
   "items": [
     {
+      "id": "bf2f322825c316f8294e",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
+      "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/",
+      "published": "2026-12-19T10:00:00+00:00",
+      "summary": "A curator, author, and MacArthur “Genius,” whose memoir is out now, singles out a revelatory artist.",
+      "discovered": "2026-12-19T10:51:39.313796+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "55e91cc3b1d63fbb577e",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Belgian Authorities Seize Thousands of Artworks in Suspected International Forgery Ring",
+      "url": "https://www.artnews.com/art-news/news/picasso-fake-artworks-belgium-forgery-investigation-1234811273/",
+      "published": "2026-12-18T21:36:29+00:00",
+      "summary": "Belgian authorities seized thousands of artworks in an investigation into a suspected forgery network spanning several countries.",
+      "discovered": "2026-12-19T10:51:39.313796+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "9e5ab22b423802ab6c36",
       "source": "ARTnews",
       "category": "sanat-basini",

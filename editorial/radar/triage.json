@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 968,
+  "count": 970,
   "possible_duplicates": 2,
   "items": [
     {
@@ -16,48 +16,12 @@
       "publication_approved": false
     },
     {
-      "id": "3d8aae3e791419c9ac27",
-      "title": "At the Jewish Museum, Ruth Patir Is More Than the Artist Who Closed Israel’s Venice Pavilion",
-      "url": "https://www.artnews.com/art-news/reviews/jewish-museum-ruth-patir-closed-israel-venice-pavilion-1234811051/",
-      "source": "ARTnews",
-      "published": "2026-12-17T22:10:35+00:00",
-      "priority_score": 9,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "521272fc592483e91611",
       "title": "Guggenheim Museum Lays Off 14 Percent of Staff Days After Abu Dhabi Museum Opening",
       "url": "https://www.artnews.com/art-news/news/guggenheim-museum-layoffs-abu-dhabi-opening-1234811211/",
       "source": "ARTnews",
       "published": "2026-12-18T18:19:56+00:00",
       "priority_score": 9,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "7aeffc5205c16cfe8506",
-      "title": "MoMA Store Employee Sues Museum, Alleging Disability Discrimination",
-      "url": "https://www.artnews.com/art-news/news/moma-store-employee-sues-museum-disability-discrimination-1234811113/",
-      "source": "ARTnews",
-      "published": "2026-12-17T22:35:55+00:00",
-      "priority_score": 9,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "d30ca0877dcc95fd0e0d",
-      "title": "4,000-Year-Old Egyptian Hippo Figurine to Hit the Auction Block in February During Sotheby’s Masters Week",
-      "url": "https://www.artnews.com/art-news/news/4000-year-old-egyptian-hippo-figurine-auction-sothebys-masters-week-1234810777/",
-      "source": "ARTnews",
-      "published": "2026-12-15T21:28:53+00:00",
-      "priority_score": 8,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -112,6 +76,30 @@
       "publication_approved": false
     },
     {
+      "id": "3d8aae3e791419c9ac27",
+      "title": "At the Jewish Museum, Ruth Patir Is More Than the Artist Who Closed Israel’s Venice Pavilion",
+      "url": "https://www.artnews.com/art-news/reviews/jewish-museum-ruth-patir-closed-israel-venice-pavilion-1234811051/",
+      "source": "ARTnews",
+      "published": "2026-12-17T22:10:35+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "55e91cc3b1d63fbb577e",
+      "title": "Belgian Authorities Seize Thousands of Artworks in Suspected International Forgery Ring",
+      "url": "https://www.artnews.com/art-news/news/picasso-fake-artworks-belgium-forgery-investigation-1234811273/",
+      "source": "ARTnews",
+      "published": "2026-12-18T21:36:29+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "f8dfb733f5f0ca76d73d",
       "title": "California College of the Arts Staff Vote to Authorize a Strike Over ‘Outrageous’ Conditions",
       "url": "https://www.artnews.com/art-news/news/california-college-of-the-arts-staff-vote-to-authorize-a-strike-over-outrageous-conditions-1234811168/",
@@ -124,47 +112,11 @@
       "publication_approved": false
     },
     {
-      "id": "8eb31cddb9c1d2cbcdad",
-      "title": "David Letterman’s Favorite Artist Is Gerhard Richter, And Other Things We Learned From His New Museum Appearance",
-      "url": "https://www.artnews.com/art-news/news/david-letterman-favorite-artist-gerhard-richter-new-museum-1234810787/",
-      "source": "ARTnews",
-      "published": "2026-12-15T22:32:07+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "98ec081a5903b58d9ba2",
       "title": "Drawing Center's Laura Hoptman Wins Curatorial Excellence Award",
       "url": "https://hyperallergic.com/drawing-centers-laura-hoptman-wins-curatorial-excellence-award/",
       "source": "Hyperallergic",
       "published": "2026-11-19T22:36:49+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "13633a3f0cd4a87130a7",
-      "title": "Far From London, Devon and Cornwall’s Art Scenes Continue to Thrive Despite Financial Pressures",
-      "url": "https://www.artnews.com/art-news/artists/tate-st-ives-devon-cornwalls-art-scenes-challenges-1234810795/",
-      "source": "ARTnews",
-      "published": "2026-12-18T10:40:00+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "a4278bdb367b5eddee2b",
-      "title": "Franz West, Art History’s Mama’s Boy",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/franz-west-jubilee-wien-city-albertina-modern-meyer-keiner-studio-vienna-1234811026/",
-      "source": "ARTnews",
-      "published": "2026-12-18T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -225,6 +177,30 @@
       "url": "https://www.artnews.com/art-news/news/mackenzie-scott-donation-first-americans-museum-1234811046/",
       "source": "ARTnews",
       "published": "2026-12-17T17:55:03+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7aeffc5205c16cfe8506",
+      "title": "MoMA Store Employee Sues Museum, Alleging Disability Discrimination",
+      "url": "https://www.artnews.com/art-news/news/moma-store-employee-sues-museum-disability-discrimination-1234811113/",
+      "source": "ARTnews",
+      "published": "2026-12-17T22:35:55+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "bf2f322825c316f8294e",
+      "title": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
+      "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/",
+      "source": "ARTnews",
+      "published": "2026-12-19T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -316,12 +292,12 @@
       "publication_approved": false
     },
     {
-      "id": "73328c303caf4ce69722",
-      "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
-      "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
-      "source": "Colossal",
-      "published": "2026-12-17T22:03:59+00:00",
-      "priority_score": 7,
+      "id": "d30ca0877dcc95fd0e0d",
+      "title": "4,000-Year-Old Egyptian Hippo Figurine to Hit the Auction Block in February During Sotheby’s Masters Week",
+      "url": "https://www.artnews.com/art-news/news/4000-year-old-egyptian-hippo-figurine-auction-sothebys-masters-week-1234810777/",
+      "source": "ARTnews",
+      "published": "2026-12-15T21:28:53+00:00",
+      "priority_score": 6,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -520,11 +496,47 @@
       "publication_approved": false
     },
     {
+      "id": "8eb31cddb9c1d2cbcdad",
+      "title": "David Letterman’s Favorite Artist Is Gerhard Richter, And Other Things We Learned From His New Museum Appearance",
+      "url": "https://www.artnews.com/art-news/news/david-letterman-favorite-artist-gerhard-richter-new-museum-1234810787/",
+      "source": "ARTnews",
+      "published": "2026-12-15T22:32:07+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "1731d68333dbcd46dc83",
       "title": "El Museo del Barrio’s Director Will Step Down After a Decade",
       "url": "https://www.artnews.com/art-news/news/patrick-charpenel-el-museo-del-barrio-director-steps-down-1234810933/",
       "source": "ARTnews",
       "published": "2026-12-16T19:00:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "13633a3f0cd4a87130a7",
+      "title": "Far From London, Devon and Cornwall’s Art Scenes Continue to Thrive Despite Financial Pressures",
+      "url": "https://www.artnews.com/art-news/artists/tate-st-ives-devon-cornwalls-art-scenes-challenges-1234810795/",
+      "source": "ARTnews",
+      "published": "2026-12-18T10:40:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "a4278bdb367b5eddee2b",
+      "title": "Franz West, Art History’s Mama’s Boy",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/franz-west-jubilee-wien-city-albertina-modern-meyer-keiner-studio-vienna-1234811026/",
+      "source": "ARTnews",
+      "published": "2026-12-18T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -760,18 +772,6 @@
       "publication_approved": false
     },
     {
-      "id": "c37d8238916e0d40c09a",
-      "title": "Ukraine Says Moscow-Linked Priests Smuggled $1.1 M. in Scythian Gold to Spain",
-      "url": "https://www.artnews.com/art-news/news/ukraine-scythian-gold-smuggled-1234810772/",
-      "source": "ARTnews",
-      "published": "2026-12-15T22:11:28+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "5a0a6435370c07a1ec0c",
       "title": "Vienna Actionism Museum to Cease Exhibition Program Following Controversial Otto Muehl Show",
       "url": "https://www.artnews.com/art-news/news/vienna-actionism-museum-ceases-exhibition-program-1234805741/",
@@ -784,11 +784,11 @@
       "publication_approved": false
     },
     {
-      "id": "de0713c19faf4c02fada",
-      "title": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
-      "url": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/",
+      "id": "c8fa42899d41cac6633f",
+      "title": "‘Art of Manga’ Will Open at The Broad Next Year, Fridericianum Names Co-Directors for First Time, and More: Industry Moves for December 17, 2026",
+      "url": "https://www.artnews.com/art-news/market/art-of-manga-broad-la-fridericianum-directors-industry-moves-1234811078/",
       "source": "ARTnews",
-      "published": "2026-12-15T22:23:47+00:00",
+      "published": "2026-12-17T19:33:16+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -796,11 +796,11 @@
       "publication_approved": false
     },
     {
-      "id": "c8fa42899d41cac6633f",
-      "title": "‘Art of Manga’ Will Open at The Broad Next Year, Fridericianum Names Co-Directors for First Time, and More: Industry Moves for December 17, 2026",
-      "url": "https://www.artnews.com/art-news/market/art-of-manga-broad-la-fridericianum-directors-industry-moves-1234811078/",
-      "source": "ARTnews",
-      "published": "2026-12-17T19:33:16+00:00",
+      "id": "73328c303caf4ce69722",
+      "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
+      "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
+      "source": "Colossal",
+      "published": "2026-12-17T22:03:59+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2092,18 +2092,6 @@
       "publication_approved": false
     },
     {
-      "id": "2983ec64726bb091ebf9",
-      "title": "Germany’s Federal Government Returns Nazi-Looted Drawing to Original Owners’ Heirs",
-      "url": "https://www.artnews.com/art-news/news/germany-returns-nazi-looted-drawing-to-heirs-berlin-dealer-1234810447/",
-      "source": "ARTnews",
-      "published": "2026-12-11T23:00:10+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "37a73e1885590c10a5e5",
       "title": "Glasgow Museum Removes Mummified Head ‘as a Mark of Respect,’ Prompting Conservative Backlash",
       "url": "https://www.artnews.com/art-news/news/scottish-museum-removes-mummified-egyptian-head-backlash-1234803528/",
@@ -2596,18 +2584,6 @@
       "publication_approved": false
     },
     {
-      "id": "243920ec79317a1bad3d",
-      "title": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
-      "url": "https://www.artnews.com/art-news/market/saber-sale-sothebys-doubts-napoleon-attribution-1234810452/",
-      "source": "ARTnews",
-      "published": "2026-12-11T22:51:53+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "258c03e7e536905d0b4f",
       "title": "Scientists Say They’ve Rediscovered How the Romans Made the British Museum’s Color-Shifting Lycurgus Cup",
       "url": "https://www.artnews.com/art-news/news/british-museum-roman-color-changing-glass-1234803825/",
@@ -2697,18 +2673,6 @@
       "url": "https://www.artnews.com/art-news/market/sothebys-abu-dhabi-adq-investment-financial-filings-1234810739/",
       "source": "ARTnews",
       "published": "2026-12-15T18:01:44+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "7865bcceb4e7bc17c032",
-      "title": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
-      "url": "https://www.artnews.com/art-in-america/features/stephen-shore-unhinged-mental-image-nypl-1234810360/",
-      "source": "ARTnews",
-      "published": "2026-12-11T23:22:05+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2860,6 +2824,18 @@
       "publication_approved": false
     },
     {
+      "id": "c37d8238916e0d40c09a",
+      "title": "Ukraine Says Moscow-Linked Priests Smuggled $1.1 M. in Scythian Gold to Spain",
+      "url": "https://www.artnews.com/art-news/news/ukraine-scythian-gold-smuggled-1234810772/",
+      "source": "ARTnews",
+      "published": "2026-12-15T22:11:28+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "98c39dbf197d71427eb7",
       "title": "V&A Museum Staff Set to Strike Across All Four London Sites",
       "url": "https://hyperallergic.com/v-a-museum-staff-set-to-strike-across-all-four-london-sites/",
@@ -2949,6 +2925,18 @@
       "url": "https://www.artnews.com/art-news/market/whitney-museum-de-kooning-yellow-river-christies-auction-1234805966/",
       "source": "ARTnews",
       "published": "2026-11-13T22:36:56+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "de0713c19faf4c02fada",
+      "title": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
+      "url": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/",
+      "source": "ARTnews",
+      "published": "2026-12-15T22:23:47+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -5949,6 +5937,18 @@
       "url": "https://www.artnews.com/art-news/news/renoir-print-reattributed-authentic-1234805572/",
       "source": "ARTnews",
       "published": "2026-11-11T20:26:48+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "2983ec64726bb091ebf9",
+      "title": "Germany’s Federal Government Returns Nazi-Looted Drawing to Original Owners’ Heirs",
+      "url": "https://www.artnews.com/art-news/news/germany-returns-nazi-looted-drawing-to-heirs-berlin-dealer-1234810447/",
+      "source": "ARTnews",
+      "published": "2026-12-11T23:00:10+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -9232,6 +9232,18 @@
       "publication_approved": false
     },
     {
+      "id": "243920ec79317a1bad3d",
+      "title": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
+      "url": "https://www.artnews.com/art-news/market/saber-sale-sothebys-doubts-napoleon-attribution-1234810452/",
+      "source": "ARTnews",
+      "published": "2026-12-11T22:51:53+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "1a6e45d12202ae5a0de2",
       "title": "Sacred Trees Yield Hundreds of Clay Tiles in RojoNegro’s Tribute to Indigenous Knowledge",
       "url": "https://www.thisiscolossal.com/2026/12/rojonegro-la-asamblea-del-barro-public-sculpture/",
@@ -9645,6 +9657,18 @@
       "url": "https://hyperallergic.com/spirits-against-the-patriarchy/",
       "source": "Hyperallergic",
       "published": "2026-10-21T20:32:21+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7865bcceb4e7bc17c032",
+      "title": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
+      "url": "https://www.artnews.com/art-in-america/features/stephen-shore-unhinged-mental-image-nypl-1234810360/",
+      "source": "ARTnews",
+      "published": "2026-12-11T23:22:05+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
