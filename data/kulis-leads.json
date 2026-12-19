@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T01:23:37.219855+00:00",
-  "source_generated_at": "2026-12-19T01:23:20.285771+00:00",
+  "generated_at": "2026-12-19T08:01:35.951679+00:00",
+  "source_generated_at": "2026-12-19T08:01:19.204646+00:00",
   "notice": "Kulis aday bağlantıları. Metin, iddia, alıntı ve fotoğraf henüz ATELIER tarafından doğrulanmadı. Otomatik haber yayınlamaz.",
   "items": [
     {
@@ -434,19 +434,6 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "Nan Goldin’s ‘Nationwide Street Gallery’ Rolls Out Across the UK",
-      "url": "https://ocula.com/magazine/art-news/nan-goldin-billboards-uk-hayward-gallery/",
-      "source": "Ocula",
-      "published_at": "2026-12-15T15:28:00+00:00",
-      "category": "GALERİ KULİSİ",
-      "priority": 7,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
       "title": "Aric Chen Exits as Director of the Zaha Hadid Foundation",
       "url": "https://www.artforum.com/news/aric-chen-to-exit-zaha-hadid-foundation-1234766175/",
       "source": "Artforum",
@@ -465,6 +452,19 @@
       "source": "Artforum",
       "published_at": "2026-12-17T16:05:12+00:00",
       "category": "KOLEKSİYONERLER",
+      "priority": 6,
+      "editorial_status": "source_link_requires_review",
+      "source_verified": false,
+      "article_approved": false,
+      "image_rights": "not_cleared",
+      "note": "Publisher headline only. Not an independently checked art gossip report."
+    },
+    {
+      "title": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
+      "url": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/",
+      "source": "ARTnews",
+      "published_at": "2026-12-15T22:23:47+00:00",
+      "category": "GALERİ KULİSİ",
       "priority": 6,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
