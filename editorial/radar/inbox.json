@@ -2,6 +2,19 @@
   "schema": 1,
   "items": [
     {
+      "id": "e92b022d36200b3f46ea",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "John Berger’s Little-Known Art Takes Over Two Museums",
+      "url": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556/",
+      "published": "2026-12-20T10:00:00+00:00",
+      "summary": "“Far from dragging politics into art,” Berger said, “art has dragged me into politics.”",
+      "discovered": "2026-12-20T10:55:07.981278+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "bf2f322825c316f8294e",
       "source": "ARTnews",
       "category": "sanat-basini",
