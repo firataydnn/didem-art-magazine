@@ -508,18 +508,6 @@
       "publication_approved": false
     },
     {
-      "id": "1ad5a6808c0390706860",
-      "title": "Miu Miu Cancels LACMA Film Event After Trustee’s Epstein Ties, Price of Visiting Da Vinci’s ‘Last Supper’ to Jump, and More: Morning Links for December 17, 2026",
-      "url": "https://www.artnews.com/art-news/news/miu-miu-cancels-lacma-film-event-price-da-vinci-last-supper-1234810998/",
-      "source": "ARTnews",
-      "published": "2026-12-17T15:58:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "bf2f322825c316f8294e",
       "title": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
       "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/",
@@ -561,18 +549,6 @@
       "url": "https://www.artnews.com/art-news/market/sothebys-achieves-record-design-total-with-276-7-m-2026-1234810620/",
       "source": "ARTnews",
       "published": "2026-12-14T21:14:54+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "7d395ddd9677d9286b39",
-      "title": "Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings",
-      "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/",
-      "source": "Colossal",
-      "published": "2026-12-17T14:22:33+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2296,6 +2272,18 @@
       "publication_approved": false
     },
     {
+      "id": "1ad5a6808c0390706860",
+      "title": "Miu Miu Cancels LACMA Film Event After Trustee’s Epstein Ties, Price of Visiting Da Vinci’s ‘Last Supper’ to Jump, and More: Morning Links for December 17, 2026",
+      "url": "https://www.artnews.com/art-news/news/miu-miu-cancels-lacma-film-event-price-da-vinci-last-supper-1234810998/",
+      "source": "ARTnews",
+      "published": "2026-12-17T15:58:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "d7a80d03351479bf48bc",
       "title": "Museum Organizations Call Bipartisan Infrastruture Bill a ‘Sweeping Assault’ on Historic and Sacred Places",
       "url": "https://www.artnews.com/art-news/news/bipartisan-bill-museums-sweeping-assault-historic-places-1234805501/",
@@ -2661,6 +2649,18 @@
       "url": "https://www.artnews.com/art-news/news/submerged-bronze-age-structures-found-mediterranean-coast-1234810593/",
       "source": "ARTnews",
       "published": "2026-12-14T19:02:03+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7d395ddd9677d9286b39",
+      "title": "Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings",
+      "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/",
+      "source": "Colossal",
+      "published": "2026-12-17T14:22:33+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
