@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T23:09:08.159119+00:00",
+  "generated_at": "2026-12-20T05:14:48.076254+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -291,15 +291,9 @@
       "url": "https://press.christies.com/section/press-releases/?lang=eng",
       "region": "GLOBAL",
       "access": "public",
-      "status": "reachable",
-      "candidates": [
-        {
-          "title": "If you need any assistance with registering, please contact us",
-          "url": "https://press.christies.com/section/press-team/?lang=eng",
-          "status": "institutional_page_link_unverified_date"
-        }
-      ],
-      "page_title": "Christie's Press Releases | Latest Auction News"
+      "status": "failed",
+      "candidates": [],
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "name": "İstanbul Modern",
