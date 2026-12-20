@@ -76,35 +76,11 @@
       "publication_approved": false
     },
     {
-      "id": "cded7caec28e93db2a71",
-      "title": "MacKenzie Scott Donated $8.5 M. to First Americans Museum in Oklahoma City",
-      "url": "https://www.artnews.com/art-news/news/mackenzie-scott-donation-first-americans-museum-1234811046/",
-      "source": "ARTnews",
-      "published": "2026-12-17T17:55:03+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "7aeffc5205c16cfe8506",
       "title": "MoMA Store Employee Sues Museum, Alleging Disability Discrimination",
       "url": "https://www.artnews.com/art-news/news/moma-store-employee-sues-museum-disability-discrimination-1234811113/",
       "source": "ARTnews",
       "published": "2026-12-17T22:35:55+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "6ef7dad3e89dba4df757",
-      "title": "Trump Eyes Washington’s Red Cross HQ for ‘Trump Library Museum’ or White House Expansion",
-      "url": "https://www.artnews.com/art-news/news/trump-red-cross-hq-trump-library-museum-white-house-1234811012/",
-      "source": "ARTnews",
-      "published": "2026-12-17T16:40:32+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -352,18 +328,6 @@
       "publication_approved": false
     },
     {
-      "id": "286d2d9ab7b661992771",
-      "title": "Banksy Claims New Mural on Side of Welsh Vape Shop",
-      "url": "https://www.artnews.com/art-news/news/banksy-new-mural-newport-wales-vape-shop-1234811086/",
-      "source": "ARTnews",
-      "published": "2026-12-17T20:34:10+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "55e91cc3b1d63fbb577e",
       "title": "Belgian Authorities Seize Thousands of Artworks in Suspected International Forgery Ring",
       "url": "https://www.artnews.com/art-news/news/picasso-fake-artworks-belgium-forgery-investigation-1234811273/",
@@ -424,35 +388,11 @@
       "publication_approved": false
     },
     {
-      "id": "2f9c7e3cdc8179223317",
-      "title": "Guadalupe Maravilla Transforms a New York Cathedral into a Glowing Sanctuary for Healing",
-      "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
-      "source": "Colossal",
-      "published": "2026-12-17T20:09:10+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "0109a58d5bab516a8311",
       "title": "How Alex Da Corte Reimagined Marisol’s ‘The Party’ as a Stop-Motion Animation Opera",
       "url": "https://www.artnews.com/art-news/artists/alex-da-corte-stop-motion-animation-opera-the-party-marisol-1234811076/",
       "source": "ARTnews",
       "published": "2026-12-18T14:00:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "05c18e221a0b5d314150",
-      "title": "Justin Sun Sues Art Dealers Who Brokered Disputed Giacometti Deal With David Geffen",
-      "url": "https://www.artnews.com/art-news/market/justin-sun-david-cole-tunkl-lawsuit-giacometti-geffen-1234811079/",
-      "source": "ARTnews",
-      "published": "2026-12-17T20:09:05+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -477,6 +417,18 @@
       "url": "https://www.artnews.com/art-news/news/ideas-tackle-arts-affordability-crisis-report-new-york-1234811185/",
       "source": "ARTnews",
       "published": "2026-12-18T19:07:27+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "cded7caec28e93db2a71",
+      "title": "MacKenzie Scott Donated $8.5 M. to First Americans Museum in Oklahoma City",
+      "url": "https://www.artnews.com/art-news/news/mackenzie-scott-donation-first-americans-museum-1234811046/",
+      "source": "ARTnews",
+      "published": "2026-12-17T17:55:03+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -580,23 +532,11 @@
       "publication_approved": false
     },
     {
-      "id": "31579a5a0b2da764e556",
-      "title": "Ticket Prices for Leonardo’s ‘Last Supper’ to Jump 67 Percent in 2027",
-      "url": "https://www.artnews.com/art-news/news/last-supper-ticket-prices-increase-january-1234811083/",
+      "id": "6ef7dad3e89dba4df757",
+      "title": "Trump Eyes Washington’s Red Cross HQ for ‘Trump Library Museum’ or White House Expansion",
+      "url": "https://www.artnews.com/art-news/news/trump-red-cross-hq-trump-library-museum-white-house-1234811012/",
       "source": "ARTnews",
-      "published": "2026-12-17T20:32:13+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "e453a04dd57e6d3e31ea",
-      "title": "Tom Sachs Sued over Nike Collaboration’s Use of ‘Ten Bullets’ Design",
-      "url": "https://www.artnews.com/art-news/news/tom-sachs-sued-nike-ten-bullets-john-furgason-1234810978/",
-      "source": "ARTnews",
-      "published": "2026-12-17T17:14:51+00:00",
+      "published": "2026-12-17T16:40:32+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -621,18 +561,6 @@
       "url": "https://www.artnews.com/art-news/artists/who-is-the-author-of-bianca-censori-10-foot-tall-ai-robot-1234811154/",
       "source": "ARTnews",
       "published": "2026-12-18T15:43:34+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "c8fa42899d41cac6633f",
-      "title": "‘Art of Manga’ Will Open at The Broad Next Year, Fridericianum Names Co-Directors for First Time, and More: Industry Moves for December 17, 2026",
-      "url": "https://www.artnews.com/art-news/market/art-of-manga-broad-la-fridericianum-directors-industry-moves-1234811078/",
-      "source": "ARTnews",
-      "published": "2026-12-17T19:33:16+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1516,6 +1444,18 @@
       "publication_approved": false
     },
     {
+      "id": "286d2d9ab7b661992771",
+      "title": "Banksy Claims New Mural on Side of Welsh Vape Shop",
+      "url": "https://www.artnews.com/art-news/news/banksy-new-mural-newport-wales-vape-shop-1234811086/",
+      "source": "ARTnews",
+      "published": "2026-12-17T20:34:10+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "31595247fdcdecfd70a4",
       "title": "Beeple’s Next Generation of Robots Just Wants You to Feel Good About Yourself",
       "url": "https://www.artnews.com/art-news/market/beeple-regular-humans-robots-art-basel-qatar-2027-1234810504/",
@@ -1996,6 +1936,18 @@
       "publication_approved": false
     },
     {
+      "id": "2f9c7e3cdc8179223317",
+      "title": "Guadalupe Maravilla Transforms a New York Cathedral into a Glowing Sanctuary for Healing",
+      "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
+      "source": "Colossal",
+      "published": "2026-12-17T20:09:10+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "677b19448778236e945a",
       "title": "Guggenheim Abu Dhabi Used Valuable Resources at the Expense of the Brand, Bayeux Tapestry Fuels Plans to Forensically Test William the Conqueror’s Remains, and More:Morning Links for December 14, 2026",
       "url": "https://www.artnews.com/art-news/news/art-news-morning-links-for-december-14-2026-1234810573/",
@@ -2121,6 +2073,18 @@
       "url": "https://www.artnews.com/art-news/news/julia-stoschek-collection-selfish-in-bed-20th-anniversary-1234805311/",
       "source": "ARTnews",
       "published": "2026-11-10T14:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "05c18e221a0b5d314150",
+      "title": "Justin Sun Sues Art Dealers Who Brokered Disputed Giacometti Deal With David Geffen",
+      "url": "https://www.artnews.com/art-news/market/justin-sun-david-cole-tunkl-lawsuit-giacometti-geffen-1234811079/",
+      "source": "ARTnews",
+      "published": "2026-12-17T20:09:05+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2776,6 +2740,30 @@
       "publication_approved": false
     },
     {
+      "id": "31579a5a0b2da764e556",
+      "title": "Ticket Prices for Leonardo’s ‘Last Supper’ to Jump 67 Percent in 2027",
+      "url": "https://www.artnews.com/art-news/news/last-supper-ticket-prices-increase-january-1234811083/",
+      "source": "ARTnews",
+      "published": "2026-12-17T20:32:13+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "e453a04dd57e6d3e31ea",
+      "title": "Tom Sachs Sued over Nike Collaboration’s Use of ‘Ten Bullets’ Design",
+      "url": "https://www.artnews.com/art-news/news/tom-sachs-sued-nike-ten-bullets-john-furgason-1234810978/",
+      "source": "ARTnews",
+      "published": "2026-12-17T17:14:51+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "83f06e8d4187c64b243f",
       "title": "Trump Allies Scheme to Enable Approval of Lincoln Memorial Promenade Before Democrats Take Control of Congress",
       "url": "https://www.artnews.com/art-news/news/trump-allies-scheme-approval-lincoln-memorial-promenade-1234810951/",
@@ -3021,6 +3009,18 @@
       "url": "https://www.artnews.com/art-news/news/zohran-mamdani-studio-museum-in-harlem-taylor-simmons-1234802962/",
       "source": "ARTnews",
       "published": "2026-10-19T17:52:47+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "c8fa42899d41cac6633f",
+      "title": "‘Art of Manga’ Will Open at The Broad Next Year, Fridericianum Names Co-Directors for First Time, and More: Industry Moves for December 17, 2026",
+      "url": "https://www.artnews.com/art-news/market/art-of-manga-broad-la-fridericianum-directors-industry-moves-1234811078/",
+      "source": "ARTnews",
+      "published": "2026-12-17T19:33:16+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
