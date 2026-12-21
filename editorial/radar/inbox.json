@@ -2,6 +2,19 @@
   "schema": 1,
   "items": [
     {
+      "id": "ed49ff601cceded2b0ca",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Yayoi Kusama Was Extraordinarily Popular, But Her Contributions to Art History Are Still Overlooked",
+      "url": "https://www.artnews.com/art-in-america/columns/yayoi-kusama-appreciation-popular-overlooked-archive-1234811215/",
+      "published": "2026-12-21T10:00:00+00:00",
+      "summary": "She kept a meticulous archive that could change how we think about postwar art.",
+      "discovered": "2026-12-21T13:11:54.132738+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "e92b022d36200b3f46ea",
       "source": "ARTnews",
       "category": "sanat-basini",
