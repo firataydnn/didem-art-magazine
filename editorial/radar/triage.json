@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 985,
+  "count": 986,
   "possible_duplicates": 2,
   "items": [
     {
@@ -160,6 +160,18 @@
       "publication_approved": false
     },
     {
+      "id": "e450711dd4f745b23404",
+      "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
+      "url": "https://www.artnews.com/art-news/news/the-year-in-conflict-war-in-iran-and-ukraine-art-1234811321/",
+      "source": "ARTnews",
+      "published": "2026-12-22T10:00:00+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "ef092e6edb8fbd3b7fb4",
       "title": "Video Artist Pipilotti Rist Wins MIT’s $100,000 Arts Award",
       "url": "https://www.artnews.com/art-news/news/pipilotti-rist-wins-mit-arts-award-1234806214/",
@@ -189,18 +201,6 @@
       "url": "https://www.artnews.com/art-in-america/columns/guggenheim-spiral-abu-dhabi-melissa-chiu-westermann-1234811380/",
       "source": "ARTnews",
       "published": "2026-12-21T16:51:34+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "ed49ff601cceded2b0ca",
-      "title": "Yayoi Kusama Was Extraordinarily Popular, But Her Contributions to Art History Are Still Overlooked",
-      "url": "https://www.artnews.com/art-in-america/columns/yayoi-kusama-appreciation-popular-overlooked-archive-1234811215/",
-      "source": "ARTnews",
-      "published": "2026-12-21T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -508,18 +508,6 @@
       "publication_approved": false
     },
     {
-      "id": "bf2f322825c316f8294e",
-      "title": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
-      "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/",
-      "source": "ARTnews",
-      "published": "2026-12-19T10:00:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "fb2f96a41da36397b491",
       "title": "The Brooklyn Museum Announces 2026 Acquisitions, Including Works by Amedeo Modigliani, Rachel Harrison, and More",
       "url": "https://www.artnews.com/list/art-news/news/brooklyn-museum-announces-2026-acquisitions-1234810812/",
@@ -549,6 +537,18 @@
       "url": "https://www.artnews.com/art-news/news/vienna-actionism-museum-ceases-exhibition-program-1234805741/",
       "source": "ARTnews",
       "published": "2026-11-12T19:49:05+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "ed49ff601cceded2b0ca",
+      "title": "Yayoi Kusama Was Extraordinarily Popular, But Her Contributions to Art History Are Still Overlooked",
+      "url": "https://www.artnews.com/art-in-america/columns/yayoi-kusama-appreciation-popular-overlooked-archive-1234811215/",
+      "source": "ARTnews",
+      "published": "2026-12-21T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2373,6 +2373,18 @@
       "url": "https://www.artnews.com/art-news/news/newark-museum-of-art-david-drake-ownership-transfer-1234805709/",
       "source": "ARTnews",
       "published": "2026-11-12T17:57:59+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "bf2f322825c316f8294e",
+      "title": "Nicole R. Fleetwood Names One Artwork That Still Astonishes Her",
+      "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/",
+      "source": "ARTnews",
+      "published": "2026-12-19T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
