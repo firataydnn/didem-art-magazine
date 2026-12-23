@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T02:31:56.493420+00:00",
-  "source_generated_at": "2026-12-23T02:31:35.799804+00:00",
+  "generated_at": "2026-12-23T11:35:44.949278+00:00",
+  "source_generated_at": "2026-12-23T11:35:28.562224+00:00",
   "notice": "Kulis aday bağlantıları. Metin, iddia, alıntı ve fotoğraf henüz ATELIER tarafından doğrulanmadı. Otomatik haber yayınlamaz.",
   "items": [
     {
@@ -70,6 +70,19 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
+      "title": "London Mayor Sadiq Khan—a new British Museum trustee—calls for Parthenon Marbles sharing deal",
+      "url": "https://www.theartnewspaper.com/2026/12/23/london-mayor-sadiq-khana-new-british-museum-trusteecalls-for-parthenon-marbles-sharing-deal",
+      "source": "The Art Newspaper",
+      "published_at": "2026-12-23T10:18:35+00:00",
+      "category": "SANAT & GÜÇ",
+      "priority": 9,
+      "editorial_status": "source_link_requires_review",
+      "source_verified": false,
+      "article_approved": false,
+      "image_rights": "not_cleared",
+      "note": "Publisher headline only. Not an independently checked art gossip report."
+    },
+    {
       "title": "Fate of American Red Cross’s Tiffany Windows Could Hang in the Balance If Trump Deal Goes Through",
       "url": "https://www.artnews.com/art-news/news/trump-red-cross-headquarters-purchase-tiffany-windows-1234811485/",
       "source": "ARTnews",
@@ -88,7 +101,7 @@
       "source": "ARTnews",
       "published_at": "2026-12-22T10:00:00+00:00",
       "category": "FUAR KORİDORU",
-      "priority": 9,
+      "priority": 8,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
       "article_approved": false,
@@ -109,37 +122,11 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "What’s Ahead for the Art Market in 2027?",
-      "url": "https://news.artnet.com/multimedia/art-market-minute-dec-21-2851701",
-      "source": "Artnet",
-      "published_at": "2026-12-21T09:22:14+00:00",
-      "category": "SANAT & GÜÇ",
-      "priority": 8,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
       "title": "Christie’s to Auction Yves Saint Laurent’s Collection During Couture Week",
       "url": "https://www.artnews.com/art-news/news/christies-auction-yves-saint-laurent-collection-couture-1234811180/",
       "source": "ARTnews",
       "published_at": "2026-12-18T18:17:09+00:00",
       "category": "KOLEKSİYONERLER",
-      "priority": 8,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
-      "title": "Why record auction results pale in comparison to tech money surge",
-      "url": "https://www.theartnewspaper.com/2026/12/18/why-record-auction-results-still-pale-in-comparison-to-latest-tech-money-surge",
-      "source": "The Art Newspaper",
-      "published_at": "2026-12-18T09:23:01+00:00",
-      "category": "MÜZAYEDE MASASI",
       "priority": 8,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
@@ -174,6 +161,32 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
+      "title": "What’s Ahead for the Art Market in 2027?",
+      "url": "https://news.artnet.com/multimedia/art-market-minute-dec-21-2851701",
+      "source": "Artnet",
+      "published_at": "2026-12-21T09:22:14+00:00",
+      "category": "SANAT & GÜÇ",
+      "priority": 7,
+      "editorial_status": "source_link_requires_review",
+      "source_verified": false,
+      "article_approved": false,
+      "image_rights": "not_cleared",
+      "note": "Publisher headline only. Not an independently checked art gossip report."
+    },
+    {
+      "title": "Why record auction results pale in comparison to tech money surge",
+      "url": "https://www.theartnewspaper.com/2026/12/18/why-record-auction-results-still-pale-in-comparison-to-latest-tech-money-surge",
+      "source": "The Art Newspaper",
+      "published_at": "2026-12-18T09:23:01+00:00",
+      "category": "MÜZAYEDE MASASI",
+      "priority": 7,
+      "editorial_status": "source_link_requires_review",
+      "source_verified": false,
+      "article_approved": false,
+      "image_rights": "not_cleared",
+      "note": "Publisher headline only. Not an independently checked art gossip report."
+    },
+    {
       "title": "‘Nota Bene’ Talks Shop With Collector-Influencer Jeff Magid",
       "url": "https://news.artnet.com/multimedia/artnet-airwaves-nota-bene-2850792",
       "source": "Artnet",
@@ -192,19 +205,6 @@
       "source": "ARTnews",
       "published_at": "2026-12-17T21:00:52+00:00",
       "category": "KOLEKSİYONERLER",
-      "priority": 7,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
-      "title": "Surrealist but sweet: Frieze founder launches brand for art-loving chocoholics",
-      "url": "https://www.theartnewspaper.com/2026/12/17/frieze-founder-launches-brand-for-art-loving-chocoholics-meret",
-      "source": "The Art Newspaper",
-      "published_at": "2026-12-17T15:44:53+00:00",
-      "category": "FUAR KORİDORU",
       "priority": 7,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
@@ -374,32 +374,6 @@
       "source": "Artnet",
       "published_at": "2026-12-17T17:42:37+00:00",
       "category": "GALERİ KULİSİ",
-      "priority": 4,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
-      "title": "Chief Justice John Roberts Names National Air and Space Museum Director as Acting Smithsonian Secretary",
-      "url": "https://www.artnews.com/art-news/news/acting-smithsonian-secretary-named-christopher-u-browne-1234811001/",
-      "source": "ARTnews",
-      "published_at": "2026-12-17T15:36:37+00:00",
-      "category": "GALERİ KULİSİ",
-      "priority": 4,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
-      "title": "Art Dubai Introduces New Booth Fee Model",
-      "url": "https://news.artnet.com/artnet-bulletin/art-dubai-booth-fees-2850461",
-      "source": "Artnet",
-      "published_at": "2026-12-17T14:59:00+00:00",
-      "category": "FUAR KORİDORU",
       "priority": 4,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
