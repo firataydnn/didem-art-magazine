@@ -2,6 +2,19 @@
   "schema": 1,
   "items": [
     {
+      "id": "33efee5a7429e015f71d",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Are Humans the Only Artistic Animals?",
+      "url": "https://www.artnews.com/art-in-america/features/aki-inomata-squirrels-beavers-parakeet-1234811524/",
+      "published": "2026-12-23T10:00:00+00:00",
+      "summary": "How the Japanese artist Aki Inomata learns from other creative creatures.",
+      "discovered": "2026-12-23T12:27:41.754837+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "349df8c21cbc58912b83",
       "source": "ARTnews",
       "category": "sanat-basini",

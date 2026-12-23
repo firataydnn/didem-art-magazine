@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 997,
+  "count": 998,
   "possible_duplicates": 2,
   "items": [
     {
@@ -34,6 +34,18 @@
       "source": "ARTnews",
       "published": "2026-12-22T17:01:58+00:00",
       "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "33efee5a7429e015f71d",
+      "title": "Are Humans the Only Artistic Animals?",
+      "url": "https://www.artnews.com/art-in-america/features/aki-inomata-squirrels-beavers-parakeet-1234811524/",
+      "source": "ARTnews",
+      "published": "2026-12-23T10:00:00+00:00",
+      "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -153,18 +165,6 @@
       "url": "https://www.artnews.com/list/art-news/market/the-year-in-asia-art-market-1234811259/",
       "source": "ARTnews",
       "published": "2026-12-22T12:57:00+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "e450711dd4f745b23404",
-      "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
-      "url": "https://www.artnews.com/art-news/news/the-year-in-conflict-war-in-iran-and-ukraine-art-1234811321/",
-      "source": "ARTnews",
-      "published": "2026-12-22T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -436,18 +436,6 @@
       "publication_approved": false
     },
     {
-      "id": "8eb31cddb9c1d2cbcdad",
-      "title": "David Letterman’s Favorite Artist Is Gerhard Richter, And Other Things We Learned From His New Museum Appearance",
-      "url": "https://www.artnews.com/art-news/news/david-letterman-favorite-artist-gerhard-richter-new-museum-1234810787/",
-      "source": "ARTnews",
-      "published": "2026-12-15T22:32:07+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "df76d7356d6be79d12cb",
       "title": "Decade-Long Legal Dispute Over Alphonse Mucha’s ‘Slav Epic’ Comes to an End",
       "url": "https://www.artnews.com/art-news/news/alphonse-mucha-slav-epic-prague-legal-dispute-settlement-1234811355/",
@@ -465,18 +453,6 @@
       "url": "https://www.artnews.com/art-news/news/guggenheim-museum-layoffs-abu-dhabi-opening-1234811211/",
       "source": "ARTnews",
       "published": "2026-12-18T18:19:56+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "e92b022d36200b3f46ea",
-      "title": "John Berger’s Little-Known Art Takes Over Two Museums",
-      "url": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556/",
-      "source": "ARTnews",
-      "published": "2026-12-20T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -585,6 +561,18 @@
       "url": "https://www.artnews.com/art-news/news/dune-part-three-guild-navigator-sarcophagus-met-museum-1234811349/",
       "source": "ARTnews",
       "published": "2026-12-21T15:39:59+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "e450711dd4f745b23404",
+      "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
+      "url": "https://www.artnews.com/art-news/news/the-year-in-conflict-war-in-iran-and-ukraine-art-1234811321/",
+      "source": "ARTnews",
+      "published": "2026-12-22T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1732,6 +1720,18 @@
       "publication_approved": false
     },
     {
+      "id": "8eb31cddb9c1d2cbcdad",
+      "title": "David Letterman’s Favorite Artist Is Gerhard Richter, And Other Things We Learned From His New Museum Appearance",
+      "url": "https://www.artnews.com/art-news/news/david-letterman-favorite-artist-gerhard-richter-new-museum-1234810787/",
+      "source": "ARTnews",
+      "published": "2026-12-15T22:32:07+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "b78d6463009e6adf4419",
       "title": "Dealers Scramble to Get Works Out of Paris After Surprise Art Basel Announcement",
       "url": "https://www.artnews.com/art-news/market/art-basel-paris-closure-protests-dealers-respond-1234803592/",
@@ -2157,6 +2157,18 @@
       "url": "https://www.artnews.com/art-news/market/frieze-abu-dhabi-inaugural-edition-preview-1234806639/",
       "source": "ARTnews",
       "published": "2026-11-18T19:30:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "e92b022d36200b3f46ea",
+      "title": "John Berger’s Little-Known Art Takes Over Two Museums",
+      "url": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556/",
+      "source": "ARTnews",
+      "published": "2026-12-20T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2968,18 +2980,6 @@
       "publication_approved": false
     },
     {
-      "id": "c37d8238916e0d40c09a",
-      "title": "Ukraine Says Moscow-Linked Priests Smuggled $1.1 M. in Scythian Gold to Spain",
-      "url": "https://www.artnews.com/art-news/news/ukraine-scythian-gold-smuggled-1234810772/",
-      "source": "ARTnews",
-      "published": "2026-12-15T22:11:28+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "98c39dbf197d71427eb7",
       "title": "V&A Museum Staff Set to Strike Across All Four London Sites",
       "url": "https://hyperallergic.com/v-a-museum-staff-set-to-strike-across-all-four-london-sites/",
@@ -3069,18 +3069,6 @@
       "url": "https://www.artnews.com/art-news/artists/who-is-the-author-of-bianca-censori-10-foot-tall-ai-robot-1234811154/",
       "source": "ARTnews",
       "published": "2026-12-18T15:43:34+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "de0713c19faf4c02fada",
-      "title": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
-      "url": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/",
-      "source": "ARTnews",
-      "published": "2026-12-15T22:23:47+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -11140,6 +11128,18 @@
       "publication_approved": false
     },
     {
+      "id": "c37d8238916e0d40c09a",
+      "title": "Ukraine Says Moscow-Linked Priests Smuggled $1.1 M. in Scythian Gold to Spain",
+      "url": "https://www.artnews.com/art-news/news/ukraine-scythian-gold-smuggled-1234810772/",
+      "source": "ARTnews",
+      "published": "2026-12-15T22:11:28+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "b60fb2b1ca266cc688c9",
       "title": "University of Connecticut Offers a Funded MFA in Studio Art",
       "url": "https://hyperallergic.com/university-of-connecticut-offers-a-fully-funded-mfa-in-studio-art/",
@@ -11469,6 +11469,18 @@
       "url": "https://www.artnews.com/art-news/news/van-eyck-s-arnolfini-portrait-possibly-self-portrait-essay-1234806231/",
       "source": "ARTnews",
       "published": "2026-11-16T22:20:21+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "de0713c19faf4c02fada",
+      "title": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
+      "url": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/",
+      "source": "ARTnews",
+      "published": "2026-12-15T22:23:47+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
