@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 1008,
+  "count": 1012,
   "possible_duplicates": 2,
   "items": [
     {
@@ -52,6 +52,18 @@
       "publication_approved": false
     },
     {
+      "id": "adf3b3650a85781a4397",
+      "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
+      "url": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:00:00+00:00",
+      "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "1afa3c6a47e700abcec3",
       "title": "Ukraine Evacuates 783 Museum Artifacts to the Louvre and Other European Museums",
       "url": "https://www.artnews.com/art-news/news/ukraine-evacuates-783-museum-artefacts-louvre-iceland-1234811590/",
@@ -64,11 +76,11 @@
       "publication_approved": false
     },
     {
-      "id": "33efee5a7429e015f71d",
-      "title": "Are Humans the Only Artistic Animals?",
-      "url": "https://www.artnews.com/art-in-america/features/aki-inomata-squirrels-beavers-parakeet-1234811524/",
+      "id": "e704d244f9a737360d28",
+      "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
       "source": "ARTnews",
-      "published": "2026-12-23T10:00:00+00:00",
+      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -93,6 +105,18 @@
       "url": "https://www.artnews.com/art-news/news/erwin-wurm-controversy-austria-portrait-wolfgang-sobotka-1234811567/",
       "source": "ARTnews",
       "published": "2026-12-23T14:56:43+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7ba939dbc20645844b3c",
+      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
+      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:30:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -208,6 +232,18 @@
       "publication_approved": false
     },
     {
+      "id": "4b7a01933cbc4e44303d",
+      "title": "The Year in Black Art: Six New York Exhibitions",
+      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:00:00+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "d1d01bf8494a7686bde7",
       "title": "UK Museum Reclassifies Pre-Raphaelite Copy as a True Rossetti",
       "url": "https://www.artnews.com/art-news/news/rossetti-painting-reattributed-fitzwilliam-museum-copy-1234811358/",
@@ -226,18 +262,6 @@
       "source": "ARTnews",
       "published": "2026-11-16T20:37:01+00:00",
       "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "eeea3034e377e7c1e4e9",
-      "title": "Auction Houses Chase Younger Collectors With Pop Culture, Diamonds, and Film-Style Marketing",
-      "url": "https://www.artnews.com/art-news/market/collectors-super-provenance-luxury-at-auction-houses-1234810924/",
-      "source": "ARTnews",
-      "published": "2026-12-16T22:17:19+00:00",
-      "priority_score": 6,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -381,6 +405,18 @@
       "url": "https://www.artnews.com/art-news/artists/monuments-artnews-awards-2026-best-thematic-museum-show-1234805839/",
       "source": "ARTnews",
       "published": "2026-11-14T22:50:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "33efee5a7429e015f71d",
+      "title": "Are Humans the Only Artistic Animals?",
+      "url": "https://www.artnews.com/art-in-america/features/aki-inomata-squirrels-beavers-parakeet-1234811524/",
+      "source": "ARTnews",
+      "published": "2026-12-23T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -712,18 +748,6 @@
       "publication_approved": false
     },
     {
-      "id": "ed49ff601cceded2b0ca",
-      "title": "Yayoi Kusama Was Extraordinarily Popular, But Her Contributions to Art History Are Still Overlooked",
-      "url": "https://www.artnews.com/art-in-america/columns/yayoi-kusama-appreciation-popular-overlooked-archive-1234811215/",
-      "source": "ARTnews",
-      "published": "2026-12-21T10:00:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "0ee54b6b9711e69a21f6",
       "title": "Zendaya Wears an Off-the-Mannequin Dress From the Brooklyn Museum’s Iris Van Herpen Exhibition",
       "url": "https://www.artnews.com/art-news/news/zendaya-wears-off-the-mannequin-dress-from-brooklyn-museums-1234810744/",
@@ -813,6 +837,18 @@
       "url": "https://www.artnews.com/art-news/news/artist-and-filmmaker-clement-cogitore-to-represent-france-at-the-2028-venice-biennale-1234808618/",
       "source": "ARTnews",
       "published": "2026-12-02T20:21:08+00:00",
+      "priority_score": 4,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "eeea3034e377e7c1e4e9",
+      "title": "Auction Houses Chase Younger Collectors With Pop Culture, Diamonds, and Film-Style Marketing",
+      "url": "https://www.artnews.com/art-news/market/collectors-super-provenance-luxury-at-auction-houses-1234810924/",
+      "source": "ARTnews",
+      "published": "2026-12-16T22:17:19+00:00",
       "priority_score": 4,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1329,18 +1365,6 @@
       "url": "https://www.artnews.com/art-news/news/chilean-fashion-museum-buyer-princess-diana-revenge-dress-1234810235/",
       "source": "ARTnews",
       "published": "2026-12-10T19:12:36+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "b59bdd522bf2b946d139",
-      "title": "A Jörg Immendorff Retrospective Pairs Orgiastic Canvases with Existential Questions",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/jorg-immendorff-retrospective-dusseldorf-kunstpalast-1234810984/",
-      "source": "ARTnews",
-      "published": "2026-12-17T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2440,18 +2464,6 @@
       "publication_approved": false
     },
     {
-      "id": "7490535645157a575231",
-      "title": "Miu Miu Cancels LACMA Film Event After Report Reveals Trustee’s Ties to Jeffrey Epstein",
-      "url": "https://www.artnews.com/art-news/news/lacma-film-events-canceled-steve-tisch-jeffrey-epstein-1234810980/",
-      "source": "ARTnews",
-      "published": "2026-12-16T23:08:02+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "1ad5a6808c0390706860",
       "title": "Miu Miu Cancels LACMA Film Event After Trustee’s Epstein Ties, Price of Visiting Da Vinci’s ‘Last Supper’ to Jump, and More: Morning Links for December 17, 2026",
       "url": "https://www.artnews.com/art-news/news/miu-miu-cancels-lacma-film-event-price-da-vinci-last-supper-1234810998/",
@@ -3088,6 +3100,18 @@
       "publication_approved": false
     },
     {
+      "id": "ed49ff601cceded2b0ca",
+      "title": "Yayoi Kusama Was Extraordinarily Popular, But Her Contributions to Art History Are Still Overlooked",
+      "url": "https://www.artnews.com/art-in-america/columns/yayoi-kusama-appreciation-popular-overlooked-archive-1234811215/",
+      "source": "ARTnews",
+      "published": "2026-12-21T10:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "d5d575d59da721e98387",
       "title": "Yayoi Kusama ‘Infinity Net’ Painting Sells for $15.1 M. at Sotheby’s, Setting a Record",
       "url": "https://www.artnews.com/art-news/market/yayoi-kusama-infinity-net-painting-record-sale-sothebys-1234806198/",
@@ -3333,6 +3357,18 @@
       "url": "https://www.artnews.com/art-news/news/bronze-statue-orpheus-stolen-park-grenoble-france-1234809007/",
       "source": "ARTnews",
       "published": "2026-12-03T18:16:16+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "b59bdd522bf2b946d139",
+      "title": "A Jörg Immendorff Retrospective Pairs Orgiastic Canvases with Existential Questions",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/jorg-immendorff-retrospective-dusseldorf-kunstpalast-1234810984/",
+      "source": "ARTnews",
+      "published": "2026-12-17T10:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -8145,6 +8181,18 @@
       "url": "https://www.artnews.com/art-news/news/miquel-navarro-sculptor-dead-1234804567/",
       "source": "ARTnews",
       "published": "2026-11-03T18:55:48+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7490535645157a575231",
+      "title": "Miu Miu Cancels LACMA Film Event After Report Reveals Trustee’s Ties to Jeffrey Epstein",
+      "url": "https://www.artnews.com/art-news/news/lacma-film-events-canceled-steve-tisch-jeffrey-epstein-1234810980/",
+      "source": "ARTnews",
+      "published": "2026-12-16T23:08:02+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",

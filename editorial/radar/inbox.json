@@ -2,6 +2,58 @@
   "schema": 1,
   "items": [
     {
+      "id": "7ba939dbc20645844b3c",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
+      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
+      "published": "2026-12-24T10:30:00+00:00",
+      "summary": "The International Institute of St. Louis was one of the five key sites of Counterpublic, which recently closed.",
+      "discovered": "2026-12-24T12:35:46.486812+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "e704d244f9a737360d28",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "Kent Monkman’s campy paintings understand that identity is currency.",
+      "discovered": "2026-12-24T12:35:46.486812+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "4b7a01933cbc4e44303d",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "The Year in Black Art: Six New York Exhibitions",
+      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "Six New York exhibitions opened new conversations on the expansiveness of Black art and its critical discourse",
+      "discovered": "2026-12-24T12:35:46.486812+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "adf3b3650a85781a4397",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
+      "url": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "The Beninese French artist’s ritual-infused paintings and architectural installations expose the enduring legacy of colonialism and the violence hidden in plain sight.",
+      "discovered": "2026-12-24T12:35:46.486812+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "7691f8eb7a79af6b6ab6",
       "source": "ARTnews",
       "category": "sanat-basini",
