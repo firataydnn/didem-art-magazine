@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T00:28:42.508818+00:00",
-  "source_generated_at": "2026-12-24T00:28:22.906466+00:00",
+  "generated_at": "2026-12-24T08:57:52.384969+00:00",
+  "source_generated_at": "2026-12-24T08:57:29.881924+00:00",
   "notice": "Kulis aday bağlantıları. Metin, iddia, alıntı ve fotoğraf henüz ATELIER tarafından doğrulanmadı. Otomatik haber yayınlamaz.",
   "items": [
     {
@@ -244,19 +244,6 @@
       "source": "ARTnews",
       "published_at": "2026-12-18T18:17:09+00:00",
       "category": "KOLEKSİYONERLER",
-      "priority": 7,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
-      "title": "Why record auction results pale in comparison to tech money surge",
-      "url": "https://www.theartnewspaper.com/2026/12/18/why-record-auction-results-still-pale-in-comparison-to-latest-tech-money-surge",
-      "source": "The Art Newspaper",
-      "published_at": "2026-12-18T09:23:01+00:00",
-      "category": "MÜZAYEDE MASASI",
       "priority": 7,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
