@@ -16,18 +16,6 @@
       "publication_approved": false
     },
     {
-      "id": "adf3b3650a85781a4397",
-      "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
-      "url": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:00:00+00:00",
-      "priority_score": 9,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "4dc1c2f2d0ff4edb088a",
       "title": "Austrian Artist Erwin Wurm Wants to Buy Back Controversial Portrait, Palais de Tokyo’s Closure for Renovations Explained, Records Break at Modern Indian Art Auction, and More: Morning Links for December 23, 2026",
       "url": "https://www.artnews.com/art-news/news/erwin-wurm-wants-buy-back-controversial-portrait-1234811563/",
@@ -52,35 +40,11 @@
       "publication_approved": false
     },
     {
-      "id": "e704d244f9a737360d28",
-      "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:00:00+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "98ec081a5903b58d9ba2",
       "title": "Drawing Center's Laura Hoptman Wins Curatorial Excellence Award",
       "url": "https://hyperallergic.com/drawing-centers-laura-hoptman-wins-curatorial-excellence-award/",
       "source": "Hyperallergic",
       "published": "2026-11-19T22:36:49+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "7ba939dbc20645844b3c",
-      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
-      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:30:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -124,6 +88,18 @@
       "publication_approved": false
     },
     {
+      "id": "adf3b3650a85781a4397",
+      "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
+      "url": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:00:00+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "3db6ae0747d4eeaca33b",
       "title": "Sadiq Khan Is the First Mayor of London to Be Appointed Trustee of the British Museum",
       "url": "https://www.artnews.com/art-news/news/longon-mayor-sadiq-khan-appointed-trustee-british-museum-1234811492/",
@@ -141,18 +117,6 @@
       "url": "https://www.artnews.com/art-news/news/romanian-painting-ioan-andreescuauction-ownership-claim-1234811482/",
       "source": "ARTnews",
       "published": "2026-12-22T17:01:58+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "4b7a01933cbc4e44303d",
-      "title": "The Year in Black Art: Six New York Exhibitions",
-      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -340,11 +304,11 @@
       "publication_approved": false
     },
     {
-      "id": "3d8aae3e791419c9ac27",
-      "title": "At the Jewish Museum, Ruth Patir Is More Than the Artist Who Closed Israel’s Venice Pavilion",
-      "url": "https://www.artnews.com/art-news/reviews/jewish-museum-ruth-patir-closed-israel-venice-pavilion-1234811051/",
+      "id": "e704d244f9a737360d28",
+      "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
       "source": "ARTnews",
-      "published": "2026-12-17T22:10:35+00:00",
+      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -412,6 +376,18 @@
       "publication_approved": false
     },
     {
+      "id": "7ba939dbc20645844b3c",
+      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
+      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:30:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "61dcea6c107377b04b0b",
       "title": "John Waters, Judith Butler, and More Will Curate Cindy Sherman Survey in Milan",
       "url": "https://www.artnews.com/art-news/news/cindy-sherman-fondazione-prada-john-waters-judith-butler-1234811475/",
@@ -429,18 +405,6 @@
       "url": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/",
       "source": "ARTnews",
       "published": "2026-12-04T19:41:55+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "7aeffc5205c16cfe8506",
-      "title": "MoMA Store Employee Sues Museum, Alleging Disability Discrimination",
-      "url": "https://www.artnews.com/art-news/news/moma-store-employee-sues-museum-disability-discrimination-1234811113/",
-      "source": "ARTnews",
-      "published": "2026-12-17T22:35:55+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -544,11 +508,11 @@
       "publication_approved": false
     },
     {
-      "id": "e450711dd4f745b23404",
-      "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
-      "url": "https://www.artnews.com/art-news/news/the-year-in-conflict-war-in-iran-and-ukraine-art-1234811321/",
+      "id": "4b7a01933cbc4e44303d",
+      "title": "The Year in Black Art: Six New York Exhibitions",
+      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
       "source": "ARTnews",
-      "published": "2026-12-22T10:00:00+00:00",
+      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1540,6 +1504,18 @@
       "publication_approved": false
     },
     {
+      "id": "3d8aae3e791419c9ac27",
+      "title": "At the Jewish Museum, Ruth Patir Is More Than the Artist Who Closed Israel’s Venice Pavilion",
+      "url": "https://www.artnews.com/art-news/reviews/jewish-museum-ruth-patir-closed-israel-venice-pavilion-1234811051/",
+      "source": "ARTnews",
+      "published": "2026-12-17T22:10:35+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "402e25e12e8205cadbe9",
       "title": "Au Revoir, Art Basel Paris",
       "url": "https://hyperallergic.com/au-revoir-art-basel-paris/",
@@ -1840,18 +1816,6 @@
       "publication_approved": false
     },
     {
-      "id": "13633a3f0cd4a87130a7",
-      "title": "Far From London, Devon and Cornwall’s Art Scenes Continue to Thrive Despite Financial Pressures",
-      "url": "https://www.artnews.com/art-news/artists/tate-st-ives-devon-cornwalls-art-scenes-challenges-1234810795/",
-      "source": "ARTnews",
-      "published": "2026-12-18T10:40:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "9a45d1d6a77b1d16bc7c",
       "title": "Faurschou Ends Its Public Exhibition Program as Its New York Space Heads for Demolition",
       "url": "https://www.artnews.com/art-news/news/faurschou-foundation-ends-shows-sells-new-york-building-1234807321/",
@@ -1941,18 +1905,6 @@
       "url": "https://www.artnews.com/art-news/news/france-war-crimes-investigation-israeli-bombing-beirut-ali-cherri-1234804565/",
       "source": "ARTnews",
       "published": "2026-11-03T18:24:03+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "a4278bdb367b5eddee2b",
-      "title": "Franz West, Art History’s Mama’s Boy",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/franz-west-jubilee-wien-city-albertina-modern-meyer-keiner-studio-vienna-1234811026/",
-      "source": "ARTnews",
-      "published": "2026-12-18T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2337,6 +2289,18 @@
       "url": "https://www.artnews.com/art-news/news/milwaukee-art-museum-10-million-gift-quadracci-pavilion-1234803847/",
       "source": "ARTnews",
       "published": "2026-10-26T20:22:28+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7aeffc5205c16cfe8506",
+      "title": "MoMA Store Employee Sues Museum, Alleging Disability Discrimination",
+      "url": "https://www.artnews.com/art-news/news/moma-store-employee-sues-museum-disability-discrimination-1234811113/",
+      "source": "ARTnews",
+      "published": "2026-12-17T22:35:55+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2800,6 +2764,18 @@
       "publication_approved": false
     },
     {
+      "id": "e450711dd4f745b23404",
+      "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
+      "url": "https://www.artnews.com/art-news/news/the-year-in-conflict-war-in-iran-and-ukraine-art-1234811321/",
+      "source": "ARTnews",
+      "published": "2026-12-22T10:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "beaba353f86b4254f2f4",
       "title": "The ‘Manhattan Multiplier’: How the Borough President and New York’s Museums Turned $50 M. into $102.1 M.",
       "url": "https://www.artnews.com/art-news/news/manhattan-multiplier-borough-president-new-york-museums-1234811027/",
@@ -3033,18 +3009,6 @@
       "url": "https://www.artnews.com/art-news/news/zohran-mamdani-studio-museum-in-harlem-taylor-simmons-1234802962/",
       "source": "ARTnews",
       "published": "2026-10-19T17:52:47+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "73328c303caf4ce69722",
-      "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
-      "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
-      "source": "Colossal",
-      "published": "2026-12-17T22:03:59+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -5716,6 +5680,18 @@
       "publication_approved": false
     },
     {
+      "id": "13633a3f0cd4a87130a7",
+      "title": "Far From London, Devon and Cornwall’s Art Scenes Continue to Thrive Despite Financial Pressures",
+      "url": "https://www.artnews.com/art-news/artists/tate-st-ives-devon-cornwalls-art-scenes-challenges-1234810795/",
+      "source": "ARTnews",
+      "published": "2026-12-18T10:40:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "80dc31dd4b8635f9a1f5",
       "title": "Federal Judge Temporarily Blocks Construction of Trump’s Arch, Hours After it Gains Final Approval",
       "url": "https://www.artnews.com/art-news/news/federal-judge-temporarily-blocks-construction-of-trumps-arch-hours-after-it-gains-final-approval-1234804912/",
@@ -5937,6 +5913,18 @@
       "url": "https://www.artnews.com/art-news/market/industry-moves-november-11-2026-franklin-sirmans-warhol-1234805612/",
       "source": "ARTnews",
       "published": "2026-11-11T21:15:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "a4278bdb367b5eddee2b",
+      "title": "Franz West, Art History’s Mama’s Boy",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/franz-west-jubilee-wien-city-albertina-modern-meyer-keiner-studio-vienna-1234811026/",
+      "source": "ARTnews",
+      "published": "2026-12-18T10:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -11937,6 +11925,18 @@
       "url": "https://www.artnews.com/art-news/market/art-of-manga-broad-la-fridericianum-directors-industry-moves-1234811078/",
       "source": "ARTnews",
       "published": "2026-12-17T19:33:16+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "73328c303caf4ce69722",
+      "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
+      "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
+      "source": "Colossal",
+      "published": "2026-12-17T22:03:59+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
