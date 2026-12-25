@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T15:47:45.940008+00:00",
+  "generated_at": "2026-12-25T21:21:48.498522+00:00",
   "notice": "Primary source page monitoring only. Page changes are not verified publication events. Restricted press rooms must not be bypassed.",
   "sources": [
     {
@@ -350,9 +350,60 @@
       "url": "https://www.tate.org.uk/press/press-releases",
       "region": "UK",
       "access": "public",
-      "status": "failed",
-      "candidates": [],
-      "error": "TimeoutError: The read operation timed out"
+      "status": "reachable",
+      "candidates": [
+        {
+          "title": "Exhibitions Vanessa Bell & Duncan Grant: Inside Bloomsbury Tate Britain Until 11 Apr 2027 Free for Members",
+          "url": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Exhibitions Julio Le Parc: Light. Colour. Action. Tate Modern Until 3 May 2027 Free for Members",
+          "url": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Michael Rakowitz’s monumental sculpture of an Assyrian deity unveiled at Tate Modern",
+          "url": "https://www.tate.org.uk/press/press-releases/michael-rakowitzs-monumental-sculpture-of-an-assyrian-deity-unveiled-at-tate-modern",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Tate Publishing announces new suite of Monet titles to mark the artist’s centenary and accompany Tate Modern’s landmark exhibition in 2027",
+          "url": "https://www.tate.org.uk/press/press-releases/tate-publishing-announces-new-suite-of-monet-titles-to-mark-the-artists-centenary-and-accompany-tate-moderns-landmark-exhibition-in-2027",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Simeon Barclay wins Turner Prize 2026",
+          "url": "https://www.tate.org.uk/press/press-releases/simeon-barclay-wins-turner-prize-2026",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Tate Modern announces Monet-inspired menu by chef Henry Harris",
+          "url": "https://www.tate.org.uk/press/press-releases/tate-modern-announces-monet-inspired-menu-by-chef-henry-harris",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Ink: Life Upon Life: 22 April - 30 August 2027",
+          "url": "https://www.tate.org.uk/press/press-releases/ink-life-upon-life",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Tate Liverpool to reopen in autumn 2027 with landmark Surrealism exhibition",
+          "url": "https://www.tate.org.uk/press/press-releases/tate-liverpool-to-reopen-in-autumn-2027-with-landmark-surrealism-exhibition",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "Sonia Boyce: 26 March - 22 August 2027",
+          "url": "https://www.tate.org.uk/press/press-releases/sonia-boyce",
+          "status": "institutional_page_link_unverified_date"
+        },
+        {
+          "title": "The Art of Gifting from Tate Shops",
+          "url": "https://www.tate.org.uk/press/press-releases/the-art-of-gifting-from-tate-shops",
+          "status": "institutional_page_link_unverified_date"
+        }
+      ],
+      "page_title": "Press releases | Tate"
     }
   ]
 }
