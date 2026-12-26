@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T21:21:55.092196+00:00",
-  "source_generated_at": "2026-12-25T21:21:34.788844+00:00",
+  "generated_at": "2026-12-26T02:23:38.451656+00:00",
+  "source_generated_at": "2026-12-26T02:23:19.384092+00:00",
   "notice": "Kulis aday bağlantıları. Metin, iddia, alıntı ve fotoğraf henüz ATELIER tarafından doğrulanmadı. Otomatik haber yayınlamaz.",
   "items": [
     {
@@ -265,19 +265,6 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "Printed Matter Cancels 2027 LA Art Book Fair",
-      "url": "https://www.artforum.com/news/printed-matter-cancels-2027-los-angeles-art-book-fair-1234766501/",
-      "source": "Artforum",
-      "published_at": "2026-12-22T22:53:17+00:00",
-      "category": "FUAR KORİDORU",
-      "priority": 5,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
       "title": "Saint Louis Art Museum’s Impressionism Show Closes After Bird Enters Galleries",
       "url": "https://www.artnews.com/art-news/news/saint-louis-art-museum-impressionism-show-closed-bird-1234811346/",
       "source": "ARTnews",
@@ -297,6 +284,19 @@
       "published_at": "2026-12-21T09:22:14+00:00",
       "category": "SANAT & GÜÇ",
       "priority": 5,
+      "editorial_status": "source_link_requires_review",
+      "source_verified": false,
+      "article_approved": false,
+      "image_rights": "not_cleared",
+      "note": "Publisher headline only. Not an independently checked art gossip report."
+    },
+    {
+      "title": "Printed Matter Cancels 2027 LA Art Book Fair",
+      "url": "https://www.artforum.com/news/printed-matter-cancels-2027-los-angeles-art-book-fair-1234766501/",
+      "source": "Artforum",
+      "published_at": "2026-12-22T22:53:17+00:00",
+      "category": "FUAR KORİDORU",
+      "priority": 4,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
       "article_approved": false,
