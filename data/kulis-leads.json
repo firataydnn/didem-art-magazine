@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T01:39:49.226214+00:00",
-  "source_generated_at": "2026-12-27T01:39:33.373585+00:00",
+  "generated_at": "2026-12-27T08:57:36.847676+00:00",
+  "source_generated_at": "2026-12-27T08:57:20.294229+00:00",
   "notice": "Kulis aday bağlantıları. Metin, iddia, alıntı ve fotoğraf henüz ATELIER tarafından doğrulanmadı. Otomatik haber yayınlamaz.",
   "items": [
     {
@@ -10,7 +10,7 @@
       "source": "Artnet",
       "published_at": "2026-12-24T07:00:24+00:00",
       "category": "MÜZAYEDE MASASI",
-      "priority": 10,
+      "priority": 9,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
       "article_approved": false,
