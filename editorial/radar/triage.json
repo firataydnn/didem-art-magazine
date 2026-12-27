@@ -40,30 +40,6 @@
       "publication_approved": false
     },
     {
-      "id": "7fe257b30b7da48c1d81",
-      "title": "Our Most-Read Stories of 2026",
-      "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
-      "source": "ARTnews",
-      "published": "2026-12-26T10:00:00+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "adf3b3650a85781a4397",
-      "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
-      "url": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:00:00+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "ef092e6edb8fbd3b7fb4",
       "title": "Video Artist Pipilotti Rist Wins MIT’s $100,000 Arts Award",
       "url": "https://www.artnews.com/art-news/news/pipilotti-rist-wins-mit-arts-award-1234806214/",
@@ -232,30 +208,6 @@
       "publication_approved": false
     },
     {
-      "id": "e704d244f9a737360d28",
-      "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:00:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "7ba939dbc20645844b3c",
-      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
-      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:30:00+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "ab7d51de514d09259689",
       "title": "Manhattan D.A.’s Office Returns 24 Looted Antiquities, Many From the Metropolitan Museum of Art, to Six Countries",
       "url": "https://www.artnews.com/art-news/news/manhattan-da-returns-24-looted-antiquities-italy-greece-egypt-1234811509/",
@@ -280,11 +232,35 @@
       "publication_approved": false
     },
     {
+      "id": "7fe257b30b7da48c1d81",
+      "title": "Our Most-Read Stories of 2026",
+      "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
+      "source": "ARTnews",
+      "published": "2026-12-26T10:00:00+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "e0c861a2a02540562c99",
       "title": "Penn Museum’s New Egypt Galleries Make the Case for Human-Scaled History",
       "url": "https://www.artnews.com/art-news/reviews/penn-museums-new-egypt-galleries-human-scaled-history-1234811542/",
       "source": "ARTnews",
       "published": "2026-12-23T15:06:58+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "adf3b3650a85781a4397",
+      "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
+      "url": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -321,18 +297,6 @@
       "url": "https://www.artnews.com/art-news/news/romanian-painting-ioan-andreescuauction-ownership-claim-1234811482/",
       "source": "ARTnews",
       "published": "2026-12-22T17:01:58+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "4b7a01933cbc4e44303d",
-      "title": "The Year in Black Art: Six New York Exhibitions",
-      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1336,6 +1300,18 @@
       "publication_approved": false
     },
     {
+      "id": "e704d244f9a737360d28",
+      "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "3d8aae3e791419c9ac27",
       "title": "At the Jewish Museum, Ruth Patir Is More Than the Artist Who Closed Israel’s Venice Pavilion",
       "url": "https://www.artnews.com/art-news/reviews/jewish-museum-ruth-patir-closed-israel-venice-pavilion-1234811051/",
@@ -1876,6 +1852,18 @@
       "publication_approved": false
     },
     {
+      "id": "7ba939dbc20645844b3c",
+      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
+      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:30:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "7856725b248ba182e915",
       "title": "Hundreds Protest in Colombia After Far-Right President Removes Works From National Museum",
       "url": "https://hyperallergic.com/hundreds-protest-in-colombia-after-far-right-president-removes-works-from-national-museum/",
@@ -1917,18 +1905,6 @@
       "url": "https://www.artnews.com/art-news/market/frieze-abu-dhabi-inaugural-edition-preview-1234806639/",
       "source": "ARTnews",
       "published": "2026-11-18T19:30:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "e92b022d36200b3f46ea",
-      "title": "John Berger’s Little-Known Art Takes Over Two Museums",
-      "url": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556/",
-      "source": "ARTnews",
-      "published": "2026-12-20T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2661,6 +2637,18 @@
       "url": "https://www.artnews.com/list/art-news/market/the-year-in-asia-art-market-1234811259/",
       "source": "ARTnews",
       "published": "2026-12-22T12:57:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "4b7a01933cbc4e44303d",
+      "title": "The Year in Black Art: Six New York Exhibitions",
+      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -7161,6 +7149,18 @@
       "url": "https://www.artnews.com/art-news/news/jogen-chowdhury-indian-modernist-dead-1234803869/",
       "source": "ARTnews",
       "published": "2026-10-26T22:04:10+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "e92b022d36200b3f46ea",
+      "title": "John Berger’s Little-Known Art Takes Over Two Museums",
+      "url": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556/",
+      "source": "ARTnews",
+      "published": "2026-12-20T10:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
