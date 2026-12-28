@@ -2524,18 +2524,6 @@
       "publication_approved": false
     },
     {
-      "id": "6bbd6ce0f887f972a34c",
-      "title": "Systems Entwine in Raija Jokinen’s Poetic Flax Figures",
-      "url": "https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/",
-      "source": "Colossal",
-      "published": "2026-12-21T14:15:01+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "d1d80d7e68c6b81bb76d",
       "title": "The Best Booths at Art Basel Paris, From Tar Paintings to a Falling Knife",
       "url": "https://www.artnews.com/list/art-news/market/art-basel-paris-2026-best-booths-1234803335/",
@@ -2841,18 +2829,6 @@
       "url": "https://www.artnews.com/art-in-america/columns/guggenheim-spiral-abu-dhabi-melissa-chiu-westermann-1234811380/",
       "source": "ARTnews",
       "published": "2026-12-21T16:51:34+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "ed49ff601cceded2b0ca",
-      "title": "Yayoi Kusama Was Extraordinarily Popular, But Her Contributions to Art History Are Still Overlooked",
-      "url": "https://www.artnews.com/art-in-america/columns/yayoi-kusama-appreciation-popular-overlooked-archive-1234811215/",
-      "source": "ARTnews",
-      "published": "2026-12-21T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -10168,6 +10144,18 @@
       "publication_approved": false
     },
     {
+      "id": "6bbd6ce0f887f972a34c",
+      "title": "Systems Entwine in Raija Jokinen’s Poetic Flax Figures",
+      "url": "https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/",
+      "source": "Colossal",
+      "published": "2026-12-21T14:15:01+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "ba15fc23c7012a326552",
       "title": "TEFAF Maastricht Names 277 Exhibitors for 2027 Fair",
       "url": "https://www.artnews.com/art-news/news/tefaf-maastricht-2027-exhibitor-list-1234806213/",
@@ -11793,6 +11781,18 @@
       "url": "https://www.artnews.com/art-news/news/wyoming-art-dealer-false-native-american-heritage-1234806657/",
       "source": "ARTnews",
       "published": "2026-11-18T16:15:45+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "ed49ff601cceded2b0ca",
+      "title": "Yayoi Kusama Was Extraordinarily Popular, But Her Contributions to Art History Are Still Overlooked",
+      "url": "https://www.artnews.com/art-in-america/columns/yayoi-kusama-appreciation-popular-overlooked-archive-1234811215/",
+      "source": "ARTnews",
+      "published": "2026-12-21T10:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
