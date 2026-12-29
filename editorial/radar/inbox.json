@@ -2,6 +2,32 @@
   "schema": 1,
   "items": [
     {
+      "id": "d757d4445987cbc6f6f6",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Why a Generation of Artists Is Flocking to Feature Films",
+      "url": "https://www.artnews.com/art-in-america/features/artists-feature-films-andrew-norman-wilson-josh-kline-aria-dean-1234811824/",
+      "published": "2026-12-29T10:00:00+00:00",
+      "summary": "A generation of artists Is flocking to feature films.",
+      "discovered": "2026-12-29T13:41:10.115870+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
+      "id": "bf73f502f566b0e1d0ae",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "2026 Was a ‘Complicated’ Year for Africa’s Sprawling Art Market",
+      "url": "https://www.artnews.com/art-news/news/africa-art-market-2026-galleries-fairs-1234811518/",
+      "published": "2026-12-29T10:00:00+00:00",
+      "summary": "Collectors on the continent grew more passionate, even as galleries started to close.",
+      "discovered": "2026-12-29T13:41:10.115870+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "dcb2c928260c64952254",
       "source": "ARTnews",
       "category": "sanat-basini",

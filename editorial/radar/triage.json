@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 1019,
+  "count": 1021,
   "possible_duplicates": 2,
   "items": [
     {
@@ -34,6 +34,18 @@
       "source": "ARTnews",
       "published": "2026-12-23T18:10:09+00:00",
       "priority_score": 8,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "bf73f502f566b0e1d0ae",
+      "title": "2026 Was a ‘Complicated’ Year for Africa’s Sprawling Art Market",
+      "url": "https://www.artnews.com/art-news/news/africa-art-market-2026-galleries-fairs-1234811518/",
+      "source": "ARTnews",
+      "published": "2026-12-29T10:00:00+00:00",
+      "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -117,6 +129,18 @@
       "url": "https://www.artnews.com/art-news/news/pipilotti-rist-wins-mit-arts-award-1234806214/",
       "source": "ARTnews",
       "published": "2026-11-16T20:37:01+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "d757d4445987cbc6f6f6",
+      "title": "Why a Generation of Artists Is Flocking to Feature Films",
+      "url": "https://www.artnews.com/art-in-america/features/artists-feature-films-andrew-norman-wilson-josh-kline-aria-dean-1234811824/",
+      "source": "ARTnews",
+      "published": "2026-12-29T10:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -297,18 +321,6 @@
       "url": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/",
       "source": "ARTnews",
       "published": "2026-12-04T19:41:55+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "7fe257b30b7da48c1d81",
-      "title": "Our Most-Read Stories of 2026",
-      "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
-      "source": "ARTnews",
-      "published": "2026-12-26T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2272,6 +2284,18 @@
       "publication_approved": false
     },
     {
+      "id": "7fe257b30b7da48c1d81",
+      "title": "Our Most-Read Stories of 2026",
+      "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
+      "source": "ARTnews",
+      "published": "2026-12-26T10:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "fc7b9cc659090ada1296",
       "title": "Oxford University Museum Returns 39 Sets of Ancestral Remains to Naga People of India",
       "url": "https://www.artnews.com/art-news/news/pitt-rivers-museum-oxford-returns-naga-ancestral-remains-1234805458/",
@@ -2584,35 +2608,11 @@
       "publication_approved": false
     },
     {
-      "id": "6d1afba593d321bf2a6e",
-      "title": "The Year in Asia: Hong Kong Auctions Jump 35 Percent as Art Market Matures Beyond the Hype",
-      "url": "https://www.artnews.com/list/art-news/market/the-year-in-asia-art-market-1234811259/",
-      "source": "ARTnews",
-      "published": "2026-12-22T12:57:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "4b7a01933cbc4e44303d",
       "title": "The Year in Black Art: Six New York Exhibitions",
       "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
       "source": "ARTnews",
       "published": "2026-12-24T10:00:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "e450711dd4f745b23404",
-      "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
-      "url": "https://www.artnews.com/art-news/news/the-year-in-conflict-war-in-iran-and-ukraine-art-1234811321/",
-      "source": "ARTnews",
-      "published": "2026-12-22T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -10881,6 +10881,30 @@
       "url": "https://www.thisiscolossal.com/2026/10/wildlife-photographer-of-the-year-2026-winners/",
       "source": "Colossal",
       "published": "2026-10-15T15:35:07+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "6d1afba593d321bf2a6e",
+      "title": "The Year in Asia: Hong Kong Auctions Jump 35 Percent as Art Market Matures Beyond the Hype",
+      "url": "https://www.artnews.com/list/art-news/market/the-year-in-asia-art-market-1234811259/",
+      "source": "ARTnews",
+      "published": "2026-12-22T12:57:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "e450711dd4f745b23404",
+      "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
+      "url": "https://www.artnews.com/art-news/news/the-year-in-conflict-war-in-iran-and-ukraine-art-1234811321/",
+      "source": "ARTnews",
+      "published": "2026-12-22T10:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
