@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 1021,
+  "count": 1028,
   "possible_duplicates": 2,
   "items": [
     {
@@ -9,18 +9,42 @@
       "url": "https://www.artnews.com/art-news/news/girolamo-romanino-painting-seized-florida-museum-nazi-loot-christies-old-master-1234811810/",
       "source": "ARTnews",
       "published": "2026-12-28T17:57:31+00:00",
-      "priority_score": 12,
+      "priority_score": 10,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
       "publication_approved": false
     },
     {
-      "id": "eb09e7b011ab40e49017",
-      "title": "London Mayor Sadiq Khan Named British Museum Trustee, Calls For ‘Sharing’ Parthenon Marbles",
-      "url": "https://www.artnews.com/art-news/news/london-mayor-sadiq-khan-british-museum-trustee-parthenon-marbles-1234811826/",
+      "id": "ecb391c65446923cec66",
+      "title": "British Museum Chair Defends Taking Private Donations, and More: Morning Links for December 29, 2026",
+      "url": "https://www.artnews.com/art-news/news/british-museum-private-donations-morning-links-1234811871/",
       "source": "ARTnews",
-      "published": "2026-12-28T19:41:38+00:00",
+      "published": "2026-12-29T15:39:48+00:00",
+      "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "c60eab1b07a2e52e7e87",
+      "title": "British Museum Chair Defends Taking Private Sponsorships: ‘The Taxpayer’s Not Going to Cough Up’",
+      "url": "https://www.artnews.com/art-news/news/british-museum-chair-defends-private-sponsorships-taxpayers-not-coughing-up-1234811880/",
+      "source": "ARTnews",
+      "published": "2026-12-29T17:36:33+00:00",
+      "priority_score": 9,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7930a2ebbfaf3b49fc9d",
+      "title": "Russian Culture Campaign Features Art Looted from Kherson, Museum Says",
+      "url": "https://www.artnews.com/art-news/news/russian-culture-campaign-art-looted-kherson-museum-1234811905/",
+      "source": "ARTnews",
+      "published": "2026-12-29T20:56:49+00:00",
       "priority_score": 9,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -52,23 +76,11 @@
       "publication_approved": false
     },
     {
-      "id": "e1308c7ec29f71936e34",
-      "title": "Artists David Manzur, Velu Viswanathan, and Hassan Abdulrahman Ali Al Mulla Have Died, and More: Morning Links for December 28, 2026",
-      "url": "https://www.artnews.com/art-news/news/david-manzur-velu-viswanathan-and-hassan-abdulrahman-ali-al-mulla-dead-1234811800/",
+      "id": "8fd315394baeb3711cb1",
+      "title": "Craig Baldwin, Influential Underground Filmmaker, Had Died at 74",
+      "url": "https://www.artnews.com/art-news/news/craig-baldwin-experimental-filmmaker-had-died-at-74-1234811881/",
       "source": "ARTnews",
-      "published": "2026-12-28T16:00:32+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "a5c56c7dc017ad2e6151",
-      "title": "Cash-Strapped Newcastle City Council Owns Art Collection Worth Over $140 M.",
-      "url": "https://www.artnews.com/art-news/news/newcastle-owns-art-collection-worth-over-140m-1234811806/",
-      "source": "ARTnews",
-      "published": "2026-12-28T19:39:14+00:00",
+      "published": "2026-12-29T16:47:01+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -88,6 +100,18 @@
       "publication_approved": false
     },
     {
+      "id": "b4d9aba48547d52651d6",
+      "title": "Gianfranco Benedetti, Dealer Who Carried Arte Povera to the World, Has Died at 77",
+      "url": "https://www.artnews.com/art-news/news/gianfranco-benedetti-dealer-dead-1234811876/",
+      "source": "ARTnews",
+      "published": "2026-12-29T17:33:57+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "47cfdc84248b8bffc072",
       "title": "Laura Hoptman Wins CCS Bard’s 2027 Audrey Irmas Award for Curatorial Excellence",
       "url": "https://www.artnews.com/art-news/news/laura-hoptman-winner-2027-audrey-irmas-award-ccs-bard-1234806705/",
@@ -100,11 +124,11 @@
       "publication_approved": false
     },
     {
-      "id": "f9ba32b30550e5f9e628",
-      "title": "Sanaz Askari, Advisor and Curator of Sheikh Zayed’s Art Collection, Discusses the Middle East’s Art Market Boom",
-      "url": "https://www.artnews.com/art-news/news/sanaz-askari-sheikh-zayed-art-curator-middle-east-market-1234811767/",
+      "id": "eb09e7b011ab40e49017",
+      "title": "London Mayor Sadiq Khan Named British Museum Trustee, Calls For ‘Sharing’ Parthenon Marbles",
+      "url": "https://www.artnews.com/art-news/news/london-mayor-sadiq-khan-british-museum-trustee-parthenon-marbles-1234811826/",
       "source": "ARTnews",
-      "published": "2026-12-28T17:53:04+00:00",
+      "published": "2026-12-28T19:41:38+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -112,11 +136,23 @@
       "publication_approved": false
     },
     {
-      "id": "dcb2c928260c64952254",
-      "title": "Sotheby’s Hong Kong Maison Drew 1.6 Million Visitors in 2026, Asia Chairman Says",
-      "url": "https://www.artnews.com/art-news/market/sothebys-hong-kong-maison-visitors-nicolas-chow-1234811864/",
+      "id": "94bc205b8878f1c2d114",
+      "title": "New Details Reveal Deceptive Maneuvering Behind Trump’s Demolition of East Wing and D.C. Remake",
+      "url": "https://www.artnews.com/artnews/news/details-reveal-trumps-deceptive-maneuvering-to-demolish-east-wing-and-remake-d-c-1234811911/",
       "source": "ARTnews",
-      "published": "2026-12-28T22:32:41+00:00",
+      "published": "2026-12-29T22:34:12+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "d3b24454807499a8c438",
+      "title": "Sotheby’s Takes Out a $90 M. Loan on Its Breuer Building Headquarters",
+      "url": "https://www.artnews.com/art-news/news/sothebys-breuer-building-90-million-loan-1234811895/",
+      "source": "ARTnews",
+      "published": "2026-12-29T19:33:59+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -304,11 +340,23 @@
       "publication_approved": false
     },
     {
-      "id": "ab7d51de514d09259689",
-      "title": "Manhattan D.A.’s Office Returns 24 Looted Antiquities, Many From the Metropolitan Museum of Art, to Six Countries",
-      "url": "https://www.artnews.com/art-news/news/manhattan-da-returns-24-looted-antiquities-italy-greece-egypt-1234811509/",
+      "id": "e1308c7ec29f71936e34",
+      "title": "Artists David Manzur, Velu Viswanathan, and Hassan Abdulrahman Ali Al Mulla Have Died, and More: Morning Links for December 28, 2026",
+      "url": "https://www.artnews.com/art-news/news/david-manzur-velu-viswanathan-and-hassan-abdulrahman-ali-al-mulla-dead-1234811800/",
       "source": "ARTnews",
-      "published": "2026-12-22T18:55:29+00:00",
+      "published": "2026-12-28T16:00:32+00:00",
+      "priority_score": 5,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "a5c56c7dc017ad2e6151",
+      "title": "Cash-Strapped Newcastle City Council Owns Art Collection Worth Over $140 M.",
+      "url": "https://www.artnews.com/art-news/news/newcastle-owns-art-collection-worth-over-140m-1234811806/",
+      "source": "ARTnews",
+      "published": "2026-12-28T19:39:14+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -352,11 +400,11 @@
       "publication_approved": false
     },
     {
-      "id": "3db6ae0747d4eeaca33b",
-      "title": "Sadiq Khan Is the First Mayor of London to Be Appointed Trustee of the British Museum",
-      "url": "https://www.artnews.com/art-news/news/longon-mayor-sadiq-khan-appointed-trustee-british-museum-1234811492/",
+      "id": "f9ba32b30550e5f9e628",
+      "title": "Sanaz Askari, Advisor and Curator of Sheikh Zayed’s Art Collection, Discusses the Middle East’s Art Market Boom",
+      "url": "https://www.artnews.com/art-news/news/sanaz-askari-sheikh-zayed-art-curator-middle-east-market-1234811767/",
       "source": "ARTnews",
-      "published": "2026-12-22T17:43:01+00:00",
+      "published": "2026-12-28T17:53:04+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -364,11 +412,11 @@
       "publication_approved": false
     },
     {
-      "id": "053b65f6f592fcbbb106",
-      "title": "Sale of Record-Breaking Romanian Painting Under Dispute Over Ownership Claim",
-      "url": "https://www.artnews.com/art-news/news/romanian-painting-ioan-andreescuauction-ownership-claim-1234811482/",
+      "id": "dcb2c928260c64952254",
+      "title": "Sotheby’s Hong Kong Maison Drew 1.6 Million Visitors in 2026, Asia Chairman Says",
+      "url": "https://www.artnews.com/art-news/market/sothebys-hong-kong-maison-visitors-nicolas-chow-1234811864/",
       "source": "ARTnews",
-      "published": "2026-12-22T17:01:58+00:00",
+      "published": "2026-12-28T22:32:41+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1396,18 +1444,6 @@
       "publication_approved": false
     },
     {
-      "id": "d7b5b46a2c494d4b31c8",
-      "title": "Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology",
-      "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/",
-      "source": "Colossal",
-      "published": "2026-12-22T17:46:46+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "b27bb4514494dc10871d",
       "title": "Chanel Becomes Lead Sponsor of Hong Kong’s M+ Museum in Expanded Three-Year Deal",
       "url": "https://www.artnews.com/art-news/news/chanel-m-plus-hong-kong-museum-lead-partner-1234803225/",
@@ -1425,18 +1461,6 @@
       "url": "https://www.artnews.com/art-news/market/christies-2026-year-end-sales-results-art-market-recovery-1234810296/",
       "source": "ARTnews",
       "published": "2026-12-11T10:00:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "e71b7cb138af627d6246",
-      "title": "Christopher Dormoy’s ‘Round and Round’ Timelapse Embraces the Cyclical Seasons",
-      "url": "https://www.thisiscolossal.com/2026/12/christopher-dormoy-round-and-round-timelapse-ice-video/",
-      "source": "Colossal",
-      "published": "2026-12-22T14:43:50+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1641,18 +1665,6 @@
       "url": "https://hyperallergic.com/exhibition-as-living-archive-the-1950s-baghdad-modern-art-group-in-the-uae-today/",
       "source": "Hyperallergic",
       "published": "2026-11-03T21:53:14+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "3affc1ee7b1045ecba4a",
-      "title": "Fate of American Red Cross’s Tiffany Windows Could Hang in the Balance If Trump Deal Goes Through",
-      "url": "https://www.artnews.com/art-news/news/trump-red-cross-headquarters-purchase-tiffany-windows-1234811485/",
-      "source": "ARTnews",
-      "published": "2026-12-22T17:35:03+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1924,18 +1936,6 @@
       "publication_approved": false
     },
     {
-      "id": "61dcea6c107377b04b0b",
-      "title": "John Waters, Judith Butler, and More Will Curate Cindy Sherman Survey in Milan",
-      "url": "https://www.artnews.com/art-news/news/cindy-sherman-fondazione-prada-john-waters-judith-butler-1234811475/",
-      "source": "ARTnews",
-      "published": "2026-12-22T14:38:47+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "3beb6a6161a14f9c170c",
       "title": "Julia Stoschek Collection to Celebrate 20 Years with ‘Selfish in Bed’ Exhibition and Düsseldorf Reopening",
       "url": "https://www.artnews.com/art-news/news/julia-stoschek-collection-selfish-in-bed-20th-anniversary-1234805311/",
@@ -2068,6 +2068,18 @@
       "publication_approved": false
     },
     {
+      "id": "ab7d51de514d09259689",
+      "title": "Manhattan D.A.’s Office Returns 24 Looted Antiquities, Many From the Metropolitan Museum of Art, to Six Countries",
+      "url": "https://www.artnews.com/art-news/news/manhattan-da-returns-24-looted-antiquities-italy-greece-egypt-1234811509/",
+      "source": "ARTnews",
+      "published": "2026-12-22T18:55:29+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "0c44d645721823375f1d",
       "title": "Michelangelo’s Secret to Vibrant Colors of the Sistine Chapel Revealed, Sydney’s New Powerhouse Museum to Open Amid Controversy, and More: Morning Links for November 4, 2026",
       "url": "https://www.artnews.com/art-news/news/michelangelo-secret-to-vibrant-colors-of-the-sistine-chapel-1234804638/",
@@ -2188,18 +2200,6 @@
       "publication_approved": false
     },
     {
-      "id": "fe056d25445d74fe787e",
-      "title": "New Tomb Discovery in Egypt Linked to King Ramses II’s Wife and Son",
-      "url": "https://www.artnews.com/art-news/news/new-tomb-discovery-saqqara-egypt-king-ramses-ii-wife-son-1234811512/",
-      "source": "ARTnews",
-      "published": "2026-12-22T20:34:36+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "2f6d00fb424439d79743",
       "title": "New York City’s Transit System Has the State’s Greatest ‘Underground Museum.’ Here’s Why It’s Worth Visiting.",
       "url": "https://www.artnews.com/art-news/news/mta-arts-and-design-art-week-nyc-2026-1234806681/",
@@ -2308,18 +2308,6 @@
       "publication_approved": false
     },
     {
-      "id": "349df8c21cbc58912b83",
-      "title": "Picasso’s Guernica Is Worth €0 on the Reina Sofía’s Books",
-      "url": "https://www.artnews.com/art-news/news/reina-sofia-picasso-guernica-zero-euros-valuation-1234811517/",
-      "source": "ARTnews",
-      "published": "2026-12-22T20:59:29+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "5293f813bc57c74b4ac1",
       "title": "Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color",
       "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
@@ -2392,11 +2380,35 @@
       "publication_approved": false
     },
     {
+      "id": "3db6ae0747d4eeaca33b",
+      "title": "Sadiq Khan Is the First Mayor of London to Be Appointed Trustee of the British Museum",
+      "url": "https://www.artnews.com/art-news/news/longon-mayor-sadiq-khan-appointed-trustee-british-museum-1234811492/",
+      "source": "ARTnews",
+      "published": "2026-12-22T17:43:01+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "af00576a1b642356dcf6",
       "title": "Saint Louis Art Museum’s Impressionism Show Closes After Bird Enters Galleries",
       "url": "https://www.artnews.com/art-news/news/saint-louis-art-museum-impressionism-show-closed-bird-1234811346/",
       "source": "ARTnews",
       "published": "2026-12-21T14:47:08+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "053b65f6f592fcbbb106",
+      "title": "Sale of Record-Breaking Romanian Painting Under Dispute Over Ownership Claim",
+      "url": "https://www.artnews.com/art-news/news/romanian-painting-ioan-andreescuauction-ownership-claim-1234811482/",
+      "source": "ARTnews",
+      "published": "2026-12-22T17:01:58+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2721,18 +2733,6 @@
       "url": "https://www.artnews.com/art-news/news/mummified-cat-remains-vienna-1234806201/",
       "source": "ARTnews",
       "published": "2026-11-16T20:00:24+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "3b2e1ed899f327b9dc23",
-      "title": "Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings",
-      "url": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/",
-      "source": "Colossal",
-      "published": "2026-12-22T19:10:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -4708,6 +4708,18 @@
       "publication_approved": false
     },
     {
+      "id": "d7b5b46a2c494d4b31c8",
+      "title": "Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology",
+      "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/",
+      "source": "Colossal",
+      "published": "2026-12-22T17:46:46+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "68ba4bf5167ee67cd411",
       "title": "Carsten Höller’s Spiraling Silver Slides Appear in Mexico City as a Permanent Installation",
       "url": "https://www.artnews.com/art-news/news/carsten-hollers-slides-appear-mexico-city-installation-1234804936/",
@@ -4833,6 +4845,18 @@
       "url": "https://www.thisiscolossal.com/2026/12/christina-keith-ancestral-inheritance-paintings/",
       "source": "Colossal",
       "published": "2026-12-11T16:13:43+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "e71b7cb138af627d6246",
+      "title": "Christopher Dormoy’s ‘Round and Round’ Timelapse Embraces the Cyclical Seasons",
+      "url": "https://www.thisiscolossal.com/2026/12/christopher-dormoy-round-and-round-timelapse-ice-video/",
+      "source": "Colossal",
+      "published": "2026-12-22T14:43:50+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -5577,6 +5601,18 @@
       "url": "https://www.artnews.com/art-news/artists/tate-st-ives-devon-cornwalls-art-scenes-challenges-1234810795/",
       "source": "ARTnews",
       "published": "2026-12-18T10:40:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3affc1ee7b1045ecba4a",
+      "title": "Fate of American Red Cross’s Tiffany Windows Could Hang in the Balance If Trump Deal Goes Through",
+      "url": "https://www.artnews.com/art-news/news/trump-red-cross-headquarters-purchase-tiffany-windows-1234811485/",
+      "source": "ARTnews",
+      "published": "2026-12-22T17:35:03+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -7156,6 +7192,18 @@
       "publication_approved": false
     },
     {
+      "id": "61dcea6c107377b04b0b",
+      "title": "John Waters, Judith Butler, and More Will Curate Cindy Sherman Survey in Milan",
+      "url": "https://www.artnews.com/art-news/news/cindy-sherman-fondazione-prada-john-waters-judith-butler-1234811475/",
+      "source": "ARTnews",
+      "published": "2026-12-22T14:38:47+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "991b6f75a971fba5a167",
       "title": "Jonathan Knight’s Meditative Series ‘Exhale’ Invites Us to Slow Down and Practice Noticing",
       "url": "https://www.thisiscolossal.com/2026/10/jonathan-knight-exhale-seascape-photographs/",
@@ -8428,6 +8476,18 @@
       "publication_approved": false
     },
     {
+      "id": "fe056d25445d74fe787e",
+      "title": "New Tomb Discovery in Egypt Linked to King Ramses II’s Wife and Son",
+      "url": "https://www.artnews.com/art-news/news/new-tomb-discovery-saqqara-egypt-king-ramses-ii-wife-son-1234811512/",
+      "source": "ARTnews",
+      "published": "2026-12-22T20:34:36+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "1e02300325661a7bcb6a",
       "title": "New York Public Library Gets Over 250 Kiki Smith Prints, a Gift from the Artist’s Sister Seton Smith",
       "url": "https://www.artnews.com/art-news/news/new-york-public-library-kiki-smith-prints-gift-seton-smith-1234803245/",
@@ -8877,6 +8937,18 @@
       "url": "https://www.artnews.com/art-news/news/piaget-warhol-foundation-collaboration-art-week-nyc-2026-1234806880/",
       "source": "ARTnews",
       "published": "2026-11-19T19:17:06+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "349df8c21cbc58912b83",
+      "title": "Picasso’s Guernica Is Worth €0 on the Reina Sofía’s Books",
+      "url": "https://www.artnews.com/art-news/news/reina-sofia-picasso-guernica-zero-euros-valuation-1234811517/",
+      "source": "ARTnews",
+      "published": "2026-12-22T20:59:29+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -11505,6 +11577,18 @@
       "url": "https://www.artnews.com/art-in-america/features/walid-raad-icons-venice-biennale-paula-cooper-1234803667/",
       "source": "ARTnews",
       "published": "2026-10-25T09:00:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "3b2e1ed899f327b9dc23",
+      "title": "Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings",
+      "url": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/",
+      "source": "Colossal",
+      "published": "2026-12-22T19:10:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
