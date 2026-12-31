@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 1039,
+  "count": 1040,
   "possible_duplicates": 2,
   "items": [
     {
@@ -213,6 +213,18 @@
       "url": "https://www.artnews.com/art-news/news/saatchi-gallery-reports-loss-2025-financial-uncertainty-1234811958/",
       "source": "ARTnews",
       "published": "2026-12-30T17:56:51+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "527724f6f52682bb1500",
+      "title": "The Top 10 ARTnews Stories of 2026",
+      "url": "https://www.artnews.com/list/art-news/news/top-artnews-stories-2026-most-read-1234811987/",
+      "source": "ARTnews",
+      "published": "2026-12-31T12:12:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -453,18 +465,6 @@
       "url": "https://www.artnews.com/artnews/news/details-reveal-trumps-deceptive-maneuvering-to-demolish-east-wing-and-remake-d-c-1234811911/",
       "source": "ARTnews",
       "published": "2026-12-29T22:34:12+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "adf3b3650a85781a4397",
-      "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
-      "url": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1468,18 +1468,6 @@
       "publication_approved": false
     },
     {
-      "id": "e704d244f9a737360d28",
-      "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:00:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "3d8aae3e791419c9ac27",
       "title": "At the Jewish Museum, Ruth Patir Is More Than the Artist Who Closed Israel’s Venice Pavilion",
       "url": "https://www.artnews.com/art-news/reviews/jewish-museum-ruth-patir-closed-israel-venice-pavilion-1234811051/",
@@ -1960,18 +1948,6 @@
       "publication_approved": false
     },
     {
-      "id": "7ba939dbc20645844b3c",
-      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
-      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:30:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "7856725b248ba182e915",
       "title": "Hundreds Protest in Colombia After Far-Right President Removes Works From National Museum",
       "url": "https://hyperallergic.com/hundreds-protest-in-colombia-after-far-right-president-removes-works-from-national-museum/",
@@ -2440,6 +2416,18 @@
       "publication_approved": false
     },
     {
+      "id": "adf3b3650a85781a4397",
+      "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
+      "url": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:00:00+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
       "id": "3db6ae0747d4eeaca33b",
       "title": "Sadiq Khan Is the First Mayor of London to Be Appointed Trustee of the British Museum",
       "url": "https://www.artnews.com/art-news/news/longon-mayor-sadiq-khan-appointed-trustee-british-museum-1234811492/",
@@ -2661,18 +2649,6 @@
       "url": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/",
       "source": "ARTnews",
       "published": "2026-11-28T10:00:00+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "4b7a01933cbc4e44303d",
-      "title": "The Year in Black Art: Six New York Exhibitions",
-      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
-      "source": "ARTnews",
-      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -4389,6 +4365,18 @@
       "url": "https://www.artnews.com/art-news/news/has-the-myth-been-shattered-exhibition-the-broad-la-1234807846/",
       "source": "ARTnews",
       "published": "2026-11-26T15:30:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "e704d244f9a737360d28",
+      "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -6585,6 +6573,18 @@
       "url": "https://www.artnews.com/art-news/issue/how-dealer-art-world-satire-gallerist-natalie-portman-1234807899/",
       "source": "ARTnews",
       "published": "2026-11-30T15:07:49+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7ba939dbc20645844b3c",
+      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
+      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:30:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -11097,6 +11097,18 @@
       "url": "https://www.artnews.com/list/art-news/market/the-year-in-asia-art-market-1234811259/",
       "source": "ARTnews",
       "published": "2026-12-22T12:57:00+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "4b7a01933cbc4e44303d",
+      "title": "The Year in Black Art: Six New York Exhibitions",
+      "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
+      "source": "ARTnews",
+      "published": "2026-12-24T10:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",

@@ -2,6 +2,19 @@
   "schema": 1,
   "items": [
     {
+      "id": "527724f6f52682bb1500",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "The Top 10 ARTnews Stories of 2026",
+      "url": "https://www.artnews.com/list/art-news/news/top-artnews-stories-2026-most-read-1234811987/",
+      "published": "2026-12-31T12:12:00+00:00",
+      "summary": "From a Jeffrey Epstein guide to a Josh Kline Q&A, these are the articles you loved the most.",
+      "discovered": "2026-12-31T13:15:13.578687+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "8ed5bef83858f5822a0d",
       "source": "ARTnews",
       "category": "sanat-basini",
