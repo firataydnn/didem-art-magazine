@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T23:42:01.158223+00:00",
-  "source_generated_at": "2026-12-31T23:41:41.118375+00:00",
+  "generated_at": "2027-01-01T07:09:02.266972+00:00",
+  "source_generated_at": "2027-01-01T07:08:40.472195+00:00",
   "notice": "Kulis aday bağlantıları. Metin, iddia, alıntı ve fotoğraf henüz ATELIER tarafından doğrulanmadı. Otomatik haber yayınlamaz.",
   "items": [
     {
@@ -36,7 +36,7 @@
       "source": "Artnet",
       "published_at": "2026-12-31T05:00:39+00:00",
       "category": "KOLEKSİYONERLER",
-      "priority": 12,
+      "priority": 11,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
       "article_approved": false,
@@ -226,11 +226,11 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "Inside Burger Collection: Larissa de Souza: Levitation",
-      "url": "https://www.artasiapacific.com/issue/inside-burger-collection-larissa-de-souza-levitation/",
-      "source": "ArtAsiaPacific",
-      "published_at": "2026-12-31T05:21:57+00:00",
-      "category": "KOLEKSİYONERLER",
+      "title": "The Price of Vision: Hito Steyerl on How Markets See",
+      "url": "https://www.artforum.com/features/hito-steyerl-vector-perspective-1234767104/",
+      "source": "Artforum",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "category": "SANAT & GÜÇ",
       "priority": 7,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
@@ -291,12 +291,12 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "The Stars Align: Our Favorite Celebrity Art Encounters of 2026",
-      "url": "https://news.artnet.com/art-world/celebrities-art-interviews-2026-2829367",
-      "source": "Artnet",
-      "published_at": "2026-12-29T07:00:27+00:00",
+      "title": "Inside Burger Collection: Larissa de Souza: Levitation",
+      "url": "https://www.artasiapacific.com/issue/inside-burger-collection-larissa-de-souza-levitation/",
+      "source": "ArtAsiaPacific",
+      "published_at": "2026-12-31T05:21:57+00:00",
       "category": "KOLEKSİYONERLER",
-      "priority": 7,
+      "priority": 6,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
       "article_approved": false,
@@ -309,6 +309,19 @@
       "source": "Artforum",
       "published_at": "2026-12-30T17:32:25+00:00",
       "category": "FUAR KORİDORU",
+      "priority": 6,
+      "editorial_status": "source_link_requires_review",
+      "source_verified": false,
+      "article_approved": false,
+      "image_rights": "not_cleared",
+      "note": "Publisher headline only. Not an independently checked art gossip report."
+    },
+    {
+      "title": "The Stars Align: Our Favorite Celebrity Art Encounters of 2026",
+      "url": "https://news.artnet.com/art-world/celebrities-art-interviews-2026-2829367",
+      "source": "Artnet",
+      "published_at": "2026-12-29T07:00:27+00:00",
+      "category": "KOLEKSİYONERLER",
       "priority": 6,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
