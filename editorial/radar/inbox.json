@@ -2,6 +2,19 @@
   "schema": 1,
   "items": [
     {
+      "id": "27dd665e29f4320f79fc",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Works by Salvador Dalí, Diego Rivera, Frida Kahlo, and More Have Officially Entered the Public Domain",
+      "url": "https://www.artnews.com/list/art-news/news/public-domain-2027-artworks-1234812374/",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "Rio de Janeiro's Christ the Redeemer sculpture also joined alongside them.",
+      "discovered": "2027-01-01T13:46:25.749267+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "d0a91e0f9c68c72af3aa",
       "source": "ARTnews",
       "category": "sanat-basini",

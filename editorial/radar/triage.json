@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 1048,
+  "count": 1049,
   "possible_duplicates": 2,
   "items": [
     {
@@ -208,18 +208,6 @@
       "publication_approved": false
     },
     {
-      "id": "527724f6f52682bb1500",
-      "title": "The Top 10 ARTnews Stories of 2026",
-      "url": "https://www.artnews.com/list/art-news/news/top-artnews-stories-2026-most-read-1234811987/",
-      "source": "ARTnews",
-      "published": "2026-12-31T12:12:00+00:00",
-      "priority_score": 7,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
       "id": "0248cb2d2128681a4550",
       "title": "Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK",
       "url": "https://www.artnews.com/art-news/news/nnena-kalu-damehood-new-year-honours-1234812379/",
@@ -237,6 +225,18 @@
       "url": "https://www.artnews.com/art-news/news/pipilotti-rist-wins-mit-arts-award-1234806214/",
       "source": "ARTnews",
       "published": "2026-11-16T20:37:01+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "27dd665e29f4320f79fc",
+      "title": "Works by Salvador Dalí, Diego Rivera, Frida Kahlo, and More Have Officially Entered the Public Domain",
+      "url": "https://www.artnews.com/list/art-news/news/public-domain-2027-artworks-1234812374/",
+      "source": "ARTnews",
+      "published": "2027-01-01T13:00:00+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -357,18 +357,6 @@
       "url": "https://www.artnews.com/list/art-news/news/year-in-review-2026-european-art-scenes-1234811948/",
       "source": "ARTnews",
       "published": "2026-12-30T16:48:45+00:00",
-      "priority_score": 5,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "bf73f502f566b0e1d0ae",
-      "title": "2026 Was a ‘Complicated’ Year for Africa’s Sprawling Art Market",
-      "url": "https://www.artnews.com/art-news/news/africa-art-market-2026-galleries-fairs-1234811518/",
-      "source": "ARTnews",
-      "published": "2026-12-29T10:00:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -556,11 +544,11 @@
       "publication_approved": false
     },
     {
-      "id": "5a0a6435370c07a1ec0c",
-      "title": "Vienna Actionism Museum to Cease Exhibition Program Following Controversial Otto Muehl Show",
-      "url": "https://www.artnews.com/art-news/news/vienna-actionism-museum-ceases-exhibition-program-1234805741/",
+      "id": "527724f6f52682bb1500",
+      "title": "The Top 10 ARTnews Stories of 2026",
+      "url": "https://www.artnews.com/list/art-news/news/top-artnews-stories-2026-most-read-1234811987/",
       "source": "ARTnews",
-      "published": "2026-11-12T19:49:05+00:00",
+      "published": "2026-12-31T12:12:00+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -568,11 +556,11 @@
       "publication_approved": false
     },
     {
-      "id": "d757d4445987cbc6f6f6",
-      "title": "Why a Generation of Artists Is Flocking to Feature Films",
-      "url": "https://www.artnews.com/art-in-america/features/artists-feature-films-andrew-norman-wilson-josh-kline-aria-dean-1234811824/",
+      "id": "5a0a6435370c07a1ec0c",
+      "title": "Vienna Actionism Museum to Cease Exhibition Program Following Controversial Otto Muehl Show",
+      "url": "https://www.artnews.com/art-news/news/vienna-actionism-museum-ceases-exhibition-program-1234805741/",
       "source": "ARTnews",
-      "published": "2026-12-29T10:00:00+00:00",
+      "published": "2026-11-12T19:49:05+00:00",
       "priority_score": 5,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -1198,6 +1186,18 @@
       "source": "ARTnews",
       "published": "2026-12-07T21:19:02+00:00",
       "priority_score": 4,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "bf73f502f566b0e1d0ae",
+      "title": "2026 Was a ‘Complicated’ Year for Africa’s Sprawling Art Market",
+      "url": "https://www.artnews.com/art-news/news/africa-art-market-2026-galleries-fairs-1234811518/",
+      "source": "ARTnews",
+      "published": "2026-12-29T10:00:00+00:00",
+      "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
       "image_rights": "unverified",
@@ -2913,6 +2913,18 @@
       "url": "https://hyperallergic.com/why-is-the-whitney-museum-selling-a-de-kooning-painting/",
       "source": "Hyperallergic",
       "published": "2026-11-16T22:08:38+00:00",
+      "priority_score": 3,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "d757d4445987cbc6f6f6",
+      "title": "Why a Generation of Artists Is Flocking to Feature Films",
+      "url": "https://www.artnews.com/art-in-america/features/artists-feature-films-andrew-norman-wilson-josh-kline-aria-dean-1234811824/",
+      "source": "ARTnews",
+      "published": "2026-12-29T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
