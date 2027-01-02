@@ -2,6 +2,19 @@
   "schema": 1,
   "items": [
     {
+      "id": "5320146771da95019dc3",
+      "source": "ARTnews",
+      "category": "sanat-basini",
+      "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
+      "url": "https://www.artnews.com/art-news/news/van-gogh-starry-night-moma-splashed-paint-protest-1234812442/",
+      "published": "2027-01-02T01:31:34+00:00",
+      "summary": "The NYPD took an unidentified individual into custody.",
+      "discovered": "2027-01-02T12:23:22.850325+00:00",
+      "status": "new",
+      "image_status": "rights_pending",
+      "publication_approved": false
+    },
+    {
       "id": "27dd665e29f4320f79fc",
       "source": "ARTnews",
       "category": "sanat-basini",

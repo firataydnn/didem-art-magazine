@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 1049,
+  "count": 1050,
   "possible_duplicates": 2,
   "items": [
     {
@@ -105,6 +105,18 @@
       "url": "https://www.artnews.com/art-news/market/sharjah-museum-reopens-art-centrals-curators-industry-moves-1234812153/",
       "source": "ARTnews",
       "published": "2026-12-30T20:53:39+00:00",
+      "priority_score": 7,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "5320146771da95019dc3",
+      "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
+      "url": "https://www.artnews.com/art-news/news/van-gogh-starry-night-moma-splashed-paint-protest-1234812442/",
+      "source": "ARTnews",
+      "published": "2027-01-02T01:31:34+00:00",
       "priority_score": 7,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -2373,18 +2385,6 @@
       "url": "https://www.artnews.com/art-news/news/morning-links-october-16-norton-simon-museum-1234802810/",
       "source": "ARTnews",
       "published": "2026-10-16T23:59:51+00:00",
-      "priority_score": 3,
-      "possible_duplicate_of": null,
-      "editorial_status": "needs_human_review",
-      "image_rights": "unverified",
-      "publication_approved": false
-    },
-    {
-      "id": "7fe257b30b7da48c1d81",
-      "title": "Our Most-Read Stories of 2026",
-      "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
-      "source": "ARTnews",
-      "published": "2026-12-26T10:00:00+00:00",
       "priority_score": 3,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
@@ -8901,6 +8901,18 @@
       "url": "https://www.thisiscolossal.com/2026/12/our-favorite-stories-of-2026/",
       "source": "Colossal",
       "published": "2026-12-23T15:14:15+00:00",
+      "priority_score": 1,
+      "possible_duplicate_of": null,
+      "editorial_status": "needs_human_review",
+      "image_rights": "unverified",
+      "publication_approved": false
+    },
+    {
+      "id": "7fe257b30b7da48c1d81",
+      "title": "Our Most-Read Stories of 2026",
+      "url": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/",
+      "source": "ARTnews",
+      "published": "2026-12-26T10:00:00+00:00",
       "priority_score": 1,
       "possible_duplicate_of": null,
       "editorial_status": "needs_human_review",
