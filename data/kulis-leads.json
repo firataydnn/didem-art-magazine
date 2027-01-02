@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T23:48:57.964430+00:00",
-  "source_generated_at": "2027-01-01T23:48:41.873040+00:00",
+  "generated_at": "2027-01-02T06:40:12.813083+00:00",
+  "source_generated_at": "2027-01-02T06:39:53.555254+00:00",
   "notice": "Kulis aday bağlantıları. Metin, iddia, alıntı ve fotoğraf henüz ATELIER tarafından doğrulanmadı. Otomatik haber yayınlamaz.",
   "items": [
     {
@@ -36,7 +36,7 @@
       "source": "Artnet",
       "published_at": "2026-12-31T05:00:39+00:00",
       "category": "KOLEKSİYONERLER",
-      "priority": 11,
+      "priority": 10,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
       "article_approved": false,
@@ -161,19 +161,6 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "The Price of Vision: Hito Steyerl on How Markets See",
-      "url": "https://www.artforum.com/features/hito-steyerl-vector-perspective-1234767104/",
-      "source": "Artforum",
-      "published_at": "2027-01-01T05:00:00+00:00",
-      "category": "SANAT & GÜÇ",
-      "priority": 7,
-      "editorial_status": "source_link_requires_review",
-      "source_verified": false,
-      "article_approved": false,
-      "image_rights": "not_cleared",
-      "note": "Publisher headline only. Not an independently checked art gossip report."
-    },
-    {
       "title": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
       "url": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
       "source": "ARTnews",
@@ -239,11 +226,11 @@
       "note": "Publisher headline only. Not an independently checked art gossip report."
     },
     {
-      "title": "Inside Burger Collection: Larissa de Souza: Levitation",
-      "url": "https://www.artasiapacific.com/issue/inside-burger-collection-larissa-de-souza-levitation/",
-      "source": "ArtAsiaPacific",
-      "published_at": "2026-12-31T05:21:57+00:00",
-      "category": "KOLEKSİYONERLER",
+      "title": "The Price of Vision: Hito Steyerl on How Markets See",
+      "url": "https://www.artforum.com/features/hito-steyerl-vector-perspective-1234767104/",
+      "source": "Artforum",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "category": "SANAT & GÜÇ",
       "priority": 6,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
@@ -310,6 +297,19 @@
       "published_at": "2026-12-29T07:00:27+00:00",
       "category": "KOLEKSİYONERLER",
       "priority": 6,
+      "editorial_status": "source_link_requires_review",
+      "source_verified": false,
+      "article_approved": false,
+      "image_rights": "not_cleared",
+      "note": "Publisher headline only. Not an independently checked art gossip report."
+    },
+    {
+      "title": "Inside Burger Collection: Larissa de Souza: Levitation",
+      "url": "https://www.artasiapacific.com/issue/inside-burger-collection-larissa-de-souza-levitation/",
+      "source": "ArtAsiaPacific",
+      "published_at": "2026-12-31T05:21:57+00:00",
+      "category": "KOLEKSİYONERLER",
+      "priority": 5,
       "editorial_status": "source_link_requires_review",
       "source_verified": false,
       "article_approved": false,
